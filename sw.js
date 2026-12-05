@@ -1,0 +1,81 @@
+/* EngForge service worker — offline-first */
+const CACHE = 'engforge-v1';
+const ASSETS = [
+  './',
+  './index.html',
+  './css/app.css',
+  './js/app.js',
+  './js/store.js',
+  './js/tts.js',
+  './manifest.webmanifest',
+  './icons/icon.svg',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './fonts/cairo-arabic.woff2',
+  './fonts/cairo-latin.woff2',
+  './content/index.json',
+  './content/placement.json',
+  './content/starter.json',
+  './content/a1.json',
+  './content/a2.json',
+  './content/b1.json',
+  './content/b2.json',
+  './content/c1.json',
+  './content/c2.json'
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await Promise.all(ASSETS.map(async (u) => {
+      try { await cache.add(new Request(u, { cache: 'reload' })); } catch (err) { /* keep going */ }
+    }));
+    self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== location.origin) return;
+
+  if (req.mode === 'navigate') {
+    e.respondWith((async () => {
+      try {
+        const fresh = await fetch(req);
+        const cache = await caches.open(CACHE);
+        cache.put('./index.html', fresh.clone());
+        return fresh;
+      } catch (err) {
+        const cache = await caches.open(CACHE);
+        return (await cache.match('./index.html')) || (await cache.match('./')) || Response.error();
+      }
+    })());
+    return;
+  }
+
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    const hit = await cache.match(req, { ignoreSearch: true });
+    if (hit) {
+      fetch(req).then(res => { if (res && res.ok) cache.put(req, res.clone()); }).catch(() => {});
+      return hit;
+    }
+    try {
+      const res = await fetch(req);
+      if (res && res.ok) cache.put(req, res.clone());
+      return res;
+    } catch (err) {
+      return new Response('', { status: 504, statusText: 'offline' });
+    }
+  })());
+});
