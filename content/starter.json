@@ -1,0 +1,276 @@
+{
+  "id": "starter",
+  "code": "0",
+  "title": { "ar": "من الصفر", "en": "Starter" },
+  "desc": { "ar": "لو أول مرة تلمس إنجليزي، ابدأ هنا. الحروف، الأصوات، أول كلمات، أرقام، وتعريف بنفسك. كل الشرح بالعربي.", "en": "If this is your first time with English, start here: letters, sounds, first words, numbers and introducing yourself." },
+  "units": [
+    {
+      "id": "starter-u1",
+      "title": { "ar": "الحروف والأصوات", "en": "The alphabet and sounds" },
+      "sub": { "ar": "اتعلم الحروف، اتهجى اسمك، وعرف نفسك", "en": "Learn the letters, spell your name, introduce yourself" },
+      "situation": {
+        "ar": "أول حصة إنجليزي في مركز لغات في القاهرة. المدرسة كتبت الحروف على السبورة، وكل طالب بيتهجى اسمه بصوت عالي.",
+        "en": "First English class at a language centre in Cairo. The teacher writes the alphabet on the board and every student spells their name out loud."
+      },
+      "dialogue": [
+        ["Teacher", "Good morning, everyone.", "صباح الخير يا جماعة."],
+        ["Students", "Good morning, teacher.", "صباح الخير يا أستاذة."],
+        ["Teacher", "This is the English alphabet: A, B, C, D, E...", "ده الأبجدية الإنجليزية: A، B، C، D، E..."],
+        ["Teacher", "How do you spell your name?", "بتهجى اسمك إزاي؟"],
+        ["Omar", "O-M-A-R. Omar.", "O-M-A-R. عمر."],
+        ["Teacher", "Very good, Omar. Now, who is she?", "برافو يا عمر. دلوقتي، دي مين؟"],
+        ["Omar", "She is Sara. She is a student.", "دي سارة. هي طالبة."]
+      ],
+      "vocab": [
+        ["letter", "حرف", "n", "The letter A is the first letter."],
+        ["name", "اسم", "n", "My name is Omar."],
+        ["spell", "يتهجى", "v", "Spell your name, please."],
+        ["morning", "صباح", "n", "Good morning!"],
+        ["good", "كويس", "adj", "Good morning, teacher."],
+        ["teacher", "مدرس / مدرسة", "n", "She is a teacher."],
+        ["student", "طالب", "n", "I am a student."],
+        ["English", "إنجليزي", "n", "I learn English every day."]
+      ],
+      "grammar": {
+        "title": { "ar": "الحروف والضمائر مع to be", "en": "The alphabet and the verb to be" },
+        "ar": "الإنجليزي فيه 26 حرف. كل حرف له شكل كبير (capital) وشكل صغير (small):\nA a, B b, C c, D d, E e...\nالاسم بيبدأ بحرف كبير دايمًا: Omar, Sara, Cairo.\nالضمائر: I = أنا، you = انت/انتي، he = هو، she = هي، we = احنا، they = هم.\nومع الضمير بنستخدم to be:\nI am / You are / He is / She is / We are / They are.\nمثال: I am a student. She is a teacher.",
+        "en": "English has 26 letters. Each letter has a capital form and a small form: A a, B b, C c. Names always start with a capital letter. Pronouns: I, you, he, she, we, they. With to be: I am, you are, he is, she is, we are, they are.",
+        "table": [
+          ["الضمير", "to be", "مثال"],
+          ["I", "am", "I am Omar."],
+          ["You", "are", "You are a teacher."],
+          ["He / She", "is", "She is Sara."],
+          ["We / They", "are", "We are students."]
+        ],
+        "examples": [
+          ["I am Omar.", "أنا عمر."],
+          ["She is a teacher.", "هي مدرسة."],
+          ["We are students.", "احنا طلبة."]
+        ],
+        "tips": [
+          { "ar": "I بتتكتب بحرف كبير دايمًا، حتى في وسط الجملة. ده الحرف الوحيد في الإنجليزي اللي بيتعمل معاه كده.", "en": "I is always capital, even mid-sentence." }
+        ]
+      },
+      "questions": [
+        ["___ am a student.", ["I", "You", "He", "She"], 0, "كلمة am بتيجي مع I بس.", "am goes only with I."],
+        ["She ___ a teacher.", ["am", "is", "are", "be"], 1, "he / she / it معاهم is.", "he/she/it take is."],
+        ["___ are students.", ["I", "He", "She", "We"], 3, "are بتيجي مع we / they / you.", "are goes with we, they, you."],
+        ["The first letter of the English alphabet is ___.", ["A", "B", "C", "Z"], 0, "أول حرف هو A.", "A is the first letter."],
+        ["How do you ___ your name?", ["spell", "name", "letter", "good"], 0, "spell = يتهجى.", "spell = say the letters one by one."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب جملتين تعرّف بنفسك: اسمك وإنك طالب أو مبتدئ.", "en": "Write two sentences about yourself: your name and that you are a student." },
+          "hint": { "ar": "استخدم: My name is ... / I am a ...", "en": "Use: My name is ... / I am a ..." },
+          "sample": "My name is Omar. I am a student. I am from Cairo."
+        },
+        {
+          "prompt": { "ar": "اكتب اسمك حرف حرف زي ما المدرسة طلبت.", "en": "Spell your name letter by letter, like the teacher asked." },
+          "hint": { "ar": "مثال: S-A-R-A", "en": "Example: S-A-R-A" },
+          "sample": "S-A-R-A. Sara."
+        }
+      ]
+    },
+    {
+      "id": "starter-u2",
+      "title": { "ar": "أول كلمة: التحيات والتعريف", "en": "First words: greetings and introductions" },
+      "sub": { "ar": "تقول أهلاً، تعرف بنفسك، وتسأل انت منين", "en": "Say hello, introduce yourself, ask where someone is from" },
+      "situation": {
+        "ar": "في نادي لغات في القاهرة، عمر قابل سارة أول مرة قبل الحصة. وقفوا يتكلموا دقيقتين قبل ما المدرسة تدخل.",
+        "en": "At a language club in Cairo, Omar meets Sara for the first time before class. They chat for two minutes before the teacher arrives."
+      },
+      "dialogue": [
+        ["Sara", "Hello! I am Sara.", "أهلاً! أنا سارة."],
+        ["Omar", "Hi, Sara. I am Omar. Nice to meet you.", "أهلاً يا سارة. أنا عمر. تشرفت بمعرفتك."],
+        ["Sara", "Nice to meet you too. Where are you from?", "وأنا كمان. انت منين؟"],
+        ["Omar", "I am from Egypt. And you?", "أنا من مصر. وانتي؟"],
+        ["Sara", "I am from Spain. I am not Egyptian.", "أنا من إسبانيا. أنا مش مصرية."],
+        ["Omar", "Welcome to Cairo! Is this your first class?", "أهلاً بيكي في القاهرة! ده أول حصة ليكي؟"],
+        ["Sara", "Yes, it is. See you later!", "أيوه. أشوفك بعدين!"]
+      ],
+      "vocab": [
+        ["hello", "أهلاً", "excl", "Hello, I am Sara."],
+        ["hi", "أهلاً (غير رسمي)", "excl", "Hi, Omar!"],
+        ["goodbye", "مع السلامة", "excl", "Goodbye, see you tomorrow."],
+        ["please", "لو سمحت", "adv", "A coffee, please."],
+        ["thank you", "شكراً", "excl", "Thank you very much."],
+        ["sorry", "آسف", "adj", "Sorry, I am late."],
+        ["nice to meet you", "تشرفت بمعرفتك", "phrase", "Nice to meet you, Sara."],
+        ["welcome", "أهلاً بك", "excl", "Welcome to Cairo!"]
+      ],
+      "grammar": {
+        "title": { "ar": "my / your / his / her والسؤال Where are you from?", "en": "my / your / his / her and Where are you from?" },
+        "ar": "الملكية:\nmy = بتاعي، your = بتاعك، his = بتاعه، her = بتاعها.\nمثال: My name is Omar. Her name is Sara.\nالسؤال عن المكان:\nWhere are you from? — I am from Egypt.\nالنفي مع to be: بنحط not بعد الفعل:\nI am not a teacher. She is not from Spain.\nالاختصار: I'm / you're / he's / she's / isn't / aren't.",
+        "en": "Possessives: my, your, his, her. Question: Where are you from? Negative with to be: subject + am/is/are + not. Contractions: I'm, you're, he's, isn't.",
+        "table": [
+          ["الجملة", "النفي", "الاختصار"],
+          ["I am Egyptian.", "I am not Egyptian.", "I'm not Egyptian."],
+          ["You are late.", "You are not late.", "You aren't late."],
+          ["He is a teacher.", "He is not a teacher.", "He isn't a teacher."],
+          ["She is from Spain.", "She is not from Spain.", "She isn't from Spain."]
+        ],
+        "examples": [
+          ["Where are you from? — I am from Egypt.", "انت منين؟ — أنا من مصر."],
+          ["Her name is Sara and his name is Omar.", "اسمها سارة واسمه عمر."],
+          ["She isn't Egyptian.", "هي مش مصرية."]
+        ],
+        "tips": [
+          { "ar": "her للبنت و his للولد. لو غلطت فيهم الناس هتفهمك، بس هتبان غلطة واضحة، فخد بالك.", "en": "her for a woman, his for a man." }
+        ]
+      },
+      "questions": [
+        ["This is Sara. ___ name is Sara.", ["His", "Her", "My", "Your"], 1, "سارة بنت، فنستخدم her.", "Sara is a woman, so her."],
+        ["Where ___ you from?", ["is", "are", "am", "be"], 1, "you معاها are.", "you takes are."],
+        ["— Thank you. — You're ___.", ["welcome", "sorry", "goodbye", "hello"], 0, "الرد على الشكر: You're welcome.", "Reply to thanks: You're welcome."],
+        ["I ___ a teacher. I am a student.", ["am not", "is not", "are not", "not"], 0, "النفي مع I: am not.", "Negative with I: am not."],
+        ["Nice to ___ you.", ["meet", "name", "spell", "welcome"], 0, "التحية: Nice to meet you.", "The greeting is Nice to meet you."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل: اسمك، انت منين، وإنك بتتعلم إنجليزي.", "en": "Write 3 sentences: your name, where you are from, and that you are learning English." },
+          "hint": { "ar": "My name is ... / I am from ... / I am learning English.", "en": "My name is ... / I am from ... / I am learning English." },
+          "sample": "My name is Omar. I am from Egypt. I am learning English at a language club."
+        },
+        {
+          "prompt": { "ar": "اكتب رد على واحد قالك: Nice to meet you.", "en": "Write a reply to someone who says: Nice to meet you." },
+          "hint": { "ar": "الرد: Nice to meet you too.", "en": "Reply: Nice to meet you too." },
+          "sample": "Nice to meet you too. Where are you from?"
+        }
+      ]
+    },
+    {
+      "id": "starter-u3",
+      "title": { "ar": "الأرقام والوقت", "en": "Numbers, days and time" },
+      "sub": { "ar": "تقول رقمك، السعر، والساعة كام", "en": "Say your phone number, a price, and the time" },
+      "situation": {
+        "ar": "عمر دخل محل موبايلات يشتري خط جديد. البياع سأله عن رقمه، وقاله السعر، وعمر سأله المحل بيقفل الساعة كام.",
+        "en": "Omar walks into a phone shop to buy a new SIM card. The seller asks for his number, tells him the price, and Omar asks what time the shop closes."
+      },
+      "dialogue": [
+        ["Seller", "Good afternoon. Can I help you?", "مساء الخير. أقدر أساعدك؟"],
+        ["Omar", "Yes, please. I want a SIM card.", "أيوه لو سمحت. عايز خط."],
+        ["Seller", "What is your phone number?", "رقم تليفونك كام؟"],
+        ["Omar", "It is zero one zero, two three four five, six seven eight nine.", "هو صفر واحد صفر، اتنين تلاتة أربعة خمسة، ستة سبعة تمانية تسعة."],
+        ["Seller", "Thank you. That is fifty pounds.", "شكراً. ده بخمسين جنيه."],
+        ["Omar", "Here you are. What time do you close?", "اتفضل. بتقفلوا الساعة كام؟"],
+        ["Seller", "We close at nine o'clock.", "بنقفل الساعة تسعة."]
+      ],
+      "vocab": [
+        ["number", "رقم", "n", "What is your number?"],
+        ["phone", "تليفون", "n", "My phone is new."],
+        ["pound", "جنيه", "n", "It is fifty pounds."],
+        ["time", "وقت", "n", "What time is it?"],
+        ["hour", "ساعة (مدة)", "n", "I wait one hour."],
+        ["today", "النهارده", "adv", "Today is Monday."],
+        ["Monday", "يوم الاتنين", "n", "The class is on Monday."],
+        ["price", "سعر", "n", "The price is fifty pounds."]
+      ],
+      "grammar": {
+        "title": { "ar": "الأرقام والجمع والوقت", "en": "Numbers, plurals and telling the time" },
+        "ar": "الأرقام من 0 لـ 12: zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve.\nمن 13 لـ 19 بنزود teen: thirteen, fourteen, fifteen...\nالعشرات بنزود ty: twenty, thirty, forty, fifty...\nالجمع: بنزود s على الاسم: one pound → two pounds.\nالسؤال عن الوقت: What time is it? — It is nine o'clock.\nالسؤال عن السعر: How much is it? — It is fifty pounds.\nأيام الأسبوع: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+        "en": "Numbers 0-12, then -teen for 13-19, -ty for tens. Plural: add s. What time is it? It is nine o'clock. How much is it? Days: Sunday to Saturday.",
+        "table": [
+          ["الرقم", "بالإنجليزي", "ملاحظة"],
+          ["13", "thirteen", "-teen"],
+          ["30", "thirty", "-ty"],
+          ["100", "one hundred", "hundred"],
+          ["1st day", "Sunday", "أول يوم في الأسبوع في مصر"]
+        ],
+        "examples": [
+          ["What time is it? — It is ten o'clock.", "الساعة كام؟ — الساعة عشرة."],
+          ["Two pounds, please.", "اتنين جنيه لو سمحت."],
+          ["Today is Tuesday.", "النهارده الثلاثاء."]
+        ],
+        "tips": [
+          { "ar": "خد بالك من الفرق في النطق: thirteen (13) و thirty (30) بيتلخبطوا كتير. الأول آخره teen مشدد، والتاني آخره ty خفيف.", "en": "thirteen (13) vs thirty (30): the ending is stressed in -teen and weak in -ty." }
+        ]
+      },
+      "questions": [
+        ["Ten, twenty, ___, forty.", ["thirty", "thirteen", "three", "third"], 0, "بعد 20 بيجي 30 = thirty.", "After twenty comes thirty."],
+        ["Two ___ , please.", ["pound", "pounds", "poundes", "pounded"], 1, "الجمع: بنزود s.", "Plural adds s."],
+        ["What time ___ it?", ["is", "are", "am", "be"], 0, "it معاها is.", "it takes is."],
+        ["It is nine ___.", ["o'clock", "hour", "time", "day"], 0, "بنقول الساعة كام بـ o'clock.", "Use o'clock for the hour."],
+        ["How much ___ the SIM card?", ["is", "are", "am", "be"], 0, "السؤال عن سعر حاجة واحدة: is.", "One thing takes is."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب رقم تليفونك بالكلمات بالإنجليزي.", "en": "Write your phone number in English words." },
+          "hint": { "ar": "مثال: zero one zero, one two three...", "en": "Example: zero one zero, one two three..." },
+          "sample": "My phone number is zero one zero, one two three four five six seven eight nine."
+        },
+        {
+          "prompt": { "ar": "اكتب جملتين: النهارده إيه، والساعة كام دلوقتي.", "en": "Write two sentences: what day it is today and what time it is now." },
+          "hint": { "ar": "Today is ... / It is ... o'clock.", "en": "Today is ... / It is ... o'clock." },
+          "sample": "Today is Monday. It is seven o'clock in the evening."
+        }
+      ]
+    },
+    {
+      "id": "starter-u4",
+      "title": { "ar": "في البيت", "en": "At home" },
+      "sub": { "ar": "أوض، أثاث، و a / an / this / there is", "en": "Rooms, furniture, a / an / this / there is" },
+      "situation": {
+        "ar": "ندى أجرت شقة جديدة وعزمت عمر يشوفها. بيلفوا على الأوض وهي بتقول كل أوضة إيه.",
+        "en": "Nada has rented a new flat and invited Omar to see it. They walk through the rooms and she says what each one is."
+      },
+      "dialogue": [
+        ["Nada", "This is my flat.", "ده شقتي."],
+        ["Omar", "It is nice. What is this?", "حلوة. ده إيه؟"],
+        ["Nada", "This is the kitchen. That is the bedroom.", "دي المطبخ. وده أوضة النوم."],
+        ["Omar", "Where is the bathroom?", "الحمام فين؟"],
+        ["Nada", "It is there, next to the kitchen.", "هو هناك، جنب المطبخ."],
+        ["Omar", "You have a big table!", "عندك ترابيزة كبيرة!"],
+        ["Nada", "Yes, and there are two chairs.", "أيوه، وفيه كرسيين."]
+      ],
+      "vocab": [
+        ["flat", "شقة", "n", "This is my flat."],
+        ["kitchen", "مطبخ", "n", "The kitchen is small."],
+        ["bedroom", "أوضة نوم", "n", "That is the bedroom."],
+        ["bathroom", "حمام", "n", "Where is the bathroom?"],
+        ["table", "ترابيزة", "n", "You have a big table."],
+        ["chair", "كرسي", "n", "There are two chairs."],
+        ["door", "باب", "n", "Please close the door."],
+        ["window", "شباك", "n", "The window is open."]
+      ],
+      "grammar": {
+        "title": { "ar": "a / an و this / that و there is / there are", "en": "a / an, this / that, there is / there are" },
+        "ar": "a قبل الحرف الساكن: a table, a door.\nan قبل حرف متحرك (a, e, i, o, u): an apple, an hour.\nthis = ده / دي (حاجة قريبة).\nthat = ده / دي (حاجة بعيدة).\nthere is = فيه (حاجة واحدة).\nthere are = فيه (أكتر من واحدة).\nمثال: There is a table. There are two chairs.\nالسؤال: Where is the bathroom? — It is next to the kitchen.",
+        "en": "a before a consonant sound, an before a vowel sound. this = near, that = far. there is + singular, there are + plural.",
+        "table": [
+          ["الحالة", "الشكل", "مثال"],
+          ["حاجة واحدة", "there is", "There is a table."],
+          ["أكتر من واحدة", "there are", "There are two chairs."],
+          ["قريب", "this", "This is the kitchen."],
+          ["بعيد", "that", "That is the bedroom."]
+        ],
+        "examples": [
+          ["This is an apple.", "دي تفاحة."],
+          ["There is a window in the bedroom.", "فيه شباك في أوضة النوم."],
+          ["There are two doors.", "فيه بابين."]
+        ],
+        "tips": [
+          { "ar": "an بتتحكم في الصوت مش الحرف المكتوب. hour بتتنطق «آور» وبتدأ بصوت متحرك، فبنقول an hour.", "en": "an follows the sound, not the letter: an hour." }
+        ]
+      },
+      "questions": [
+        ["This is ___ apple.", ["a", "an", "the", "two"], 1, "apple بتبدأ بصوت متحرك، فنستخدم an.", "apple starts with a vowel sound: an."],
+        ["___ is my bedroom. (بعيد)", ["This", "That", "These", "Those"], 1, "that للحاجة البعيدة.", "that is for something far."],
+        ["There ___ two chairs in the kitchen.", ["is", "are", "be", "am"], 1, "اثنين = جمع، فنستخدم are.", "Two chairs is plural: are."],
+        ["There is ___ table in the kitchen.", ["a", "an", "two", "are"], 0, "table بصوت ساكن: a.", "table starts with a consonant sound: a."],
+        ["Where ___ the bathroom?", ["is", "are", "am", "be"], 0, "حمام واحد: is.", "One bathroom takes is."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اوصف أوضتك في 3 جمل: إيه اللي فيها وفين.", "en": "Describe your room in 3 sentences: what is in it and where." },
+          "hint": { "ar": "There is ... / There are ... / It is next to ...", "en": "There is ... / There are ... / It is next to ..." },
+          "sample": "This is my room. There is a bed and a table. There are two chairs next to the window."
+        },
+        {
+          "prompt": { "ar": "اكتب سؤال تسأل بيه صاحب الشقة عن الحمام.", "en": "Write the question you would ask about the bathroom." },
+          "hint": { "ar": "Where is ... ?", "en": "Where is ... ?" },
+          "sample": "Where is the bathroom, please?"
+        }
+      ]
+    }
+  ]
+}

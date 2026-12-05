@@ -1,0 +1,421 @@
+{
+  "id": "a2",
+  "code": "A2",
+  "title": { "ar": "ما قبل المتوسط", "en": "Elementary" },
+  "desc": { "ar": "ست مواقف: إيجار شقة، مكالمة وموعد، سفر بالقطار، أكل وصحة، مقابلة عمل، وحكاية من الماضي. هنا بتتعلم الماضي والمستقبل.", "en": "Six situations that add the past, the future and comparisons." },
+  "units": [
+    {
+      "id": "a2-u1",
+      "title": { "ar": "إيجار شقة", "en": "Renting a flat" },
+      "sub": { "ar": "تحكي عن البحث عن شقة بالماضي", "en": "Talking about a flat hunt in the past" },
+      "situation": {
+        "ar": "عمر لقي شقة الشهر اللي فات بعد بحث طويل. صاحبه سارة بتسأله عن التفاصيل: شاف كام شقة، دفع عربون قد إيه، واتنقل امتى.",
+        "en": "Omar found a flat last month after a long search. His friend Sara asks for the details: how many flats he saw, how much deposit he paid, and when he moved in."
+      },
+      "dialogue": [
+        ["Sara", "How was your flat hunt last month?", "البحث عن الشقة كان إيه الشهر اللي فات؟"],
+        ["Omar", "It was hard. I visited ten flats in one week.", "كان صعب. زرت عشر شقق في أسبوع."],
+        ["Sara", "Did you find anything nice?", "لقيت حاجة حلوة؟"],
+        ["Omar", "Yes. I saw a small flat near the metro and I liked it.", "أيوه. شفت شقة صغيرة جنب المترو وعجبتني."],
+        ["Sara", "Did you pay a deposit?", "دفعت عربون؟"],
+        ["Omar", "I paid one month in advance. The owner didn't want a big deposit.", "دفعت شهر مقدم. صاحب الشقة مكانش عايز عربون كبير."],
+        ["Sara", "When did you move in?", "اتنقلت امتى؟"],
+        ["Omar", "I moved in last Friday.", "اتنقلت الجمعة اللي فاتت."]
+      ],
+      "vocab": [
+        ["rent", "إيجار", "n", "The rent is four thousand pounds."],
+        ["deposit", "عربون / تأمين", "n", "I paid a deposit."],
+        ["owner", "صاحب الملك", "n", "The owner didn't want a big deposit."],
+        ["move in", "يتنقل للسكن", "v", "I moved in last Friday."],
+        ["contract", "عقد", "n", "I signed the contract."],
+        ["furnished", "مفروش", "adj", "The flat is furnished."],
+        ["neighbour", "جار", "n", "My neighbour is friendly."],
+        ["in advance", "مقدمًا", "phrase", "I paid one month in advance."]
+      ],
+      "grammar": {
+        "title": { "ar": "الماضي البسيط: ed والأفعال الشاذة", "en": "Past simple: -ed and irregular verbs" },
+        "ar": "الماضي البسيط بنستخدمه لحاجة خلصت في وقت معين في الماضي:\nI visited ten flats last week.\nالفعل المنتظم: بنزود ed:\nvisit → visited / like → liked / move → moved / stop → stopped\nالأفعال الشاذة بتتغير شكلها:\ngo → went / see → saw / pay → paid / find → found / buy → bought / have → had / be → was, were\nالسؤال: Did + الفاعل + الفعل الأصلي:\nDid you find a flat? — Yes, I did.\nالنفي: I didn't find a flat.",
+        "en": "Past simple for finished actions at a known past time. Regular verbs add -ed; irregular verbs change form. Questions: Did + subject + base verb. Negatives: didn't + base verb.",
+        "table": [
+          ["المصدر", "الماضي", "النوع"],
+          ["visit", "visited", "منتظم"],
+          ["move", "moved", "منتظم"],
+          ["see", "saw", "شاذ"],
+          ["pay", "paid", "شاذ"],
+          ["buy", "bought", "شاذ"]
+        ],
+        "examples": [
+          ["I visited ten flats and I liked two of them.", "زرت عشر شقق وعجبوني اتنين."],
+          ["Did you pay a deposit?", "دفعت عربون؟"],
+          ["I didn't sign the contract yesterday.", "ماضيتش العقد أمس."]
+        ],
+        "tips": [
+          { "ar": "أول ما تدخل did الفعل بيرجع لأصله: Did you see؟ مش Did you saw.", "en": "After did, use the base verb." }
+        ]
+      },
+      "questions": [
+        ["I ___ ten flats last week.", ["visit", "visited", "visiting", "visits"], 1, "حاجة خلصت في الماضي: visited.", "Finished past: visited."],
+        ["Did you ___ a deposit?", ["paid", "pay", "paying", "pays"], 1, "بعد did الفعل الأصلي.", "After did: base verb."],
+        ["She ___ a nice flat near the metro.", ["find", "found", "finds", "finding"], 1, "find شاذة وماضيها found.", "find → found."],
+        ["We ___ move in last Friday.", ["didn't", "don't", "not", "wasn't"], 0, "النفي في الماضي بـ didn't.", "Past negative: didn't."],
+        ["How ___ your flat hunt?", ["was", "were", "is", "did"], 0, "flat hunt مفرد، فبنستخدم was.", "Singular subject: was."],
+        ["He ___ one month in advance.", ["pay", "paid", "pays", "paying"], 1, "pay ماضيها paid.", "pay → paid."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل عن آخر مرة دورت على حاجة (شقة، موبايل، شغل) وعملت إيه.", "en": "Write 3 sentences about the last time you looked for something and what you did." },
+          "hint": { "ar": "Last month I ... / I saw ... / I didn't ...", "en": "Last month I ... / I saw ... / I didn't ..." },
+          "sample": "Last month I looked for a new flat. I visited six flats in two days and I liked one near the metro. I paid one month in advance and I moved in on Friday."
+        },
+        {
+          "prompt": { "ar": "اكتب 3 أسئلة تسألهم لصاحب شقة قبل ما تأجر.", "en": "Write 3 questions to ask a landlord before renting." },
+          "hint": { "ar": "How much is ...? / Is it ...? / Did you ...?", "en": "How much is ...? / Is it ...? / Did you ...?" },
+          "sample": "How much is the rent? Is the flat furnished? How much deposit do you want?"
+        }
+      ]
+    },
+    {
+      "id": "a2-u2",
+      "title": { "ar": "مكالمة وموعد", "en": "Phone calls and appointments" },
+      "sub": { "ar": "تحجز موعد وتفهم اللي حصل في المكالمة", "en": "Booking an appointment and explaining a call" },
+      "situation": {
+        "ar": "عمر بيكلم عيادة يحجز موعد. المرة اللي فاتت الخط كان مشغول، فالموظفة بتعتذر وبتقترح عليه ميعادين.",
+        "en": "Omar calls a clinic to book an appointment. The line was busy last time, so the receptionist apologises and offers two times."
+      },
+      "dialogue": [
+        ["Receptionist", "Good morning, City Clinic. How can I help you?", "صباح الخير، عيادة سيتي. أقدر أساعدك إزاي؟"],
+        ["Omar", "Hi, I called yesterday but the line was busy.", "أهلاً، اتصلت أمس بس الخط كان مشغول."],
+        ["Receptionist", "I am sorry about that. What do you need?", "آسفة على ده. محتاج إيه؟"],
+        ["Omar", "I would like an appointment with Dr. Adel.", "عايز موعد مع د. عادل."],
+        ["Receptionist", "He is free on Tuesday at four. Is that good?", "هو فاضي الثلاثاء الساعة أربعة. مناسب؟"],
+        ["Omar", "Tuesday is difficult. I am working at four.", "الثلاثاء صعب. بشتغل الساعة أربعة."],
+        ["Receptionist", "What about Wednesday at six?", "إيه رأيك الأربع الساعة ستة؟"],
+        ["Omar", "Perfect. I will take it.", "تمام. هاخده."]
+      ],
+      "vocab": [
+        ["appointment", "موعد", "n", "I would like an appointment."],
+        ["line", "خط التليفون", "n", "The line was busy."],
+        ["free", "فاضي", "adj", "He is free on Tuesday."],
+        ["book", "يحجز", "v", "I want to book an appointment."],
+        ["cancel", "يلغي", "v", "She cancelled her appointment."],
+        ["confirm", "يأكد", "v", "Can you confirm the time?"],
+        ["wait", "يستنى", "v", "I was waiting for ten minutes."],
+        ["receptionist", "موظف استقبال", "n", "The receptionist answered the phone."]
+      ],
+      "grammar": {
+        "title": { "ar": "الماضي المستمر مع while و when", "en": "Past continuous with while and when" },
+        "ar": "الماضي المستمر: was / were + الفعل + ing.\nبيوصف حاجة كانت بتحصل في الماضي، غالبًا حاجة في الخلفية:\nI was waiting when she called. — كنت بستنى لما هي اتصلت.\nWhile = بينما: While I was waiting, the phone rang.\nالفرق:\nwhile + ماضي مستمر (الحاجة الطويلة)\nwhen + ماضي بسيط (الحاجة القصيرة اللي قطعتها)\nوللحجز في المستقبل (اتفاق محدد) بنستخدم المضارع المستمر:\nI am meeting the doctor on Wednesday at six.",
+        "en": "Past continuous (was/were + -ing) for a longer background action; while + continuous, when + simple past. Present continuous also expresses fixed future arrangements.",
+        "table": [
+          ["الشكل", "المثال", "الوظيفة"],
+          ["was/were + ing", "I was waiting.", "حاجة مستمرة"],
+          ["while", "While I was waiting, ...", "الخلفية"],
+          ["when", "..., the phone rang.", "الحاجة اللي قطعتها"],
+          ["am + ing", "I am meeting him on Wednesday.", "موعد مستقبلي ثابت"]
+        ],
+        "examples": [
+          ["I was working at four, so I missed the call.", "كنت بشتغل الساعة أربعة، فالمكالمة فاتتني."],
+          ["While I was waiting, the doctor arrived.", "بينما كنت بستنى، الدكتور وصل."],
+          ["I am seeing Dr. Adel on Wednesday.", "عندي موعد مع د. عادل الأربع."]
+        ],
+        "tips": [
+          { "ar": "لو الحاجة كانت مستمرة لفترة، استخدم was/were + ing. لو حصلت مرة واحدة وخلصت، استخدم الماضي البسيط.", "en": "Ongoing in the past → past continuous; single finished action → past simple." }
+        ]
+      },
+      "questions": [
+        ["I ___ waiting when she called.", ["was", "were", "am", "did"], 0, "مع I بنستخدم was + ing.", "I was + -ing."],
+        ["While I ___ for the bus, it started to rain.", ["wait", "waited", "was waiting", "am waiting"], 2, "بعد while بنستخدم الماضي المستمر.", "After while: past continuous."],
+        ["He ___ at four yesterday, so he missed the call.", ["work", "works", "was working", "is working"], 2, "كان مشغول في وقت معين في الماضي.", "Ongoing past action."],
+        ["She ___ the line was busy.", ["say", "said", "saying", "says"], 1, "الماضي البسيط: said.", "Past simple: said."],
+        ["I ___ the doctor on Wednesday at six.", ["meet", "am meeting", "met", "meets"], 1, "موعد مستقبلي ثابت: مضارع مستمر.", "Fixed arrangement: present continuous."],
+        ["She ___ her appointment yesterday.", ["cancel", "cancelled", "cancelling", "cancels"], 1, "الماضي: cancelled.", "Past: cancelled."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب مكالمة قصيرة بتحجز فيها موعد، واذكر إن الخط كان مشغول قبل كده.", "en": "Write a short call booking an appointment and mention the line was busy before." },
+          "hint": { "ar": "I called yesterday but ... / I would like ... / Is ... free?", "en": "I called yesterday but ... / I would like ... / Is ... free?" },
+          "sample": "Hello, I called yesterday but the line was busy. I would like an appointment with Dr. Adel. Is he free on Wednesday at six?"
+        },
+        {
+          "prompt": { "ar": "اكتب جملتين: إيه اللي كنت بتعمله لما حصل حاجة مفاجئة.", "en": "Write two sentences: what you were doing when something unexpected happened." },
+          "hint": { "ar": "I was ... when ...", "en": "I was ... when ..." },
+          "sample": "I was waiting for the bus when my phone rang. While I was talking, the bus left."
+        }
+      ]
+    },
+    {
+      "id": "a2-u3",
+      "title": { "ar": "السفر بالقطار", "en": "Train travel" },
+      "sub": { "ar": "تقارن بين الطرق وتشتري تذكرة", "en": "Comparing travel options and buying a ticket" },
+      "situation": {
+        "ar": "عمر عايز يسافر إسكندرية بكرة الصبح. بيسأل موظف شباك التذاكر: إيه أسرع، إيه أرخص، وإيه أريح، وبيشتري تذكرتين.",
+        "en": "Omar wants to travel to Alexandria tomorrow morning. He asks the ticket clerk which option is fastest, cheapest and most comfortable, then buys two tickets."
+      },
+      "dialogue": [
+        ["Omar", "What is the fastest way to Alexandria?", "أسرع طريقة لإسكندرية إيه؟"],
+        ["Clerk", "The train is the fastest, but the bus is cheaper.", "القطار أسرع، بس الأتوبيس أرخص."],
+        ["Omar", "How long does the train take?", "القطار بياخد قد إيه؟"],
+        ["Clerk", "About two and a half hours.", "حوالي ساعتين ونص."],
+        ["Omar", "Is it the most comfortable option?", "ده أريح اختيار؟"],
+        ["Clerk", "Yes, first class is the most comfortable.", "أيوه، الدرجة الأولى أريح حاجة."],
+        ["Omar", "Two return tickets for tomorrow morning, please.", "تذكرتين ذهاب وعودة لبكرة الصبح لو سمحت."]
+      ],
+      "vocab": [
+        ["ticket", "تذكرة", "n", "Two tickets, please."],
+        ["platform", "رصيف", "n", "The train leaves from platform 3."],
+        ["return ticket", "تذكرة ذهاب وعودة", "n", "I would like a return ticket."],
+        ["one-way", "ذهاب فقط", "adj", "A one-way ticket is cheaper."],
+        ["comfortable", "مريح", "adj", "First class is more comfortable."],
+        ["crowded", "مزدحم", "adj", "The bus is crowded in the morning."],
+        ["delay", "تأخير", "n", "There was a delay of twenty minutes."],
+        ["timetable", "جدول المواعيد", "n", "Check the timetable online."]
+      ],
+      "grammar": {
+        "title": { "ar": "التفضيل: the -est و the most", "en": "Superlatives: the -est and the most" },
+        "ar": "المقارنة بين اتنين: faster than, cheaper than, more comfortable than.\nالتفضيل بين كله: the + est للصفة القصيرة:\nfast → the fastest / cheap → the cheapest / big → the biggest\nالصفة الطويلة: the most + صفة:\ncomfortable → the most comfortable / expensive → the most expensive\nشاذ: good → better → the best / bad → worse → the worst\nكما: as ... as = زي بعض: The bus is as fast as the train.",
+        "en": "Comparatives compare two things; superlatives pick one out of all. -est for short adjectives, the most for long ones. Irregular: good/better/best.",
+        "table": [
+          ["الصفة", "المقارنة", "التفضيل"],
+          ["fast", "faster", "the fastest"],
+          ["cheap", "cheaper", "the cheapest"],
+          ["comfortable", "more comfortable", "the most comfortable"],
+          ["good", "better", "the best"],
+          ["bad", "worse", "the worst"]
+        ],
+        "examples": [
+          ["The train is faster than the bus.", "القطار أسرع من الأتوبيس."],
+          ["First class is the most comfortable option.", "الدرجة الأولى أريح اختيار."],
+          ["The bus is not as fast as the train.", "الأتوبيس مش سريع زي القطار."]
+        ],
+        "tips": [
+          { "ar": "قبل التفضيل بنحط the دايمًا: the fastest، the most comfortable.", "en": "Superlatives take the: the fastest." }
+        ]
+      },
+      "questions": [
+        ["The train is ___ than the bus.", ["fast", "faster", "fastest", "more fast"], 1, "مقارنة بين اتنين: faster than.", "Comparing two: faster than."],
+        ["First class is the ___ comfortable option.", ["more", "most", "much", "many"], 1, "صفة طويلة في التفضيل: the most.", "Long adjective superlative: the most."],
+        ["It is the ___ way to travel.", ["cheap", "cheaper", "cheapest", "more cheap"], 2, "التفضيل: the cheapest.", "Superlative: the cheapest."],
+        ["The bus is not ___ fast as the train.", ["so", "as", "more", "most"], 1, "as ... as للمساواة.", "as ... as."],
+        ["How long ___ the trip take?", ["do", "does", "is", "are"], 1, "the trip = it، فالسؤال بـ does.", "it takes does."],
+        ["I would like a ___ ticket to Alexandria.", ["return", "returns", "returning", "returned"], 0, "return ticket = ذهاب وعودة.", "return ticket."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "قارن بين طريقتين للسفر في 3 جمل: أسرع، أرخص، وأريح.", "en": "Compare two ways of travelling in 3 sentences: fastest, cheapest, most comfortable." },
+          "hint": { "ar": "... is faster than ... / ... is the cheapest ...", "en": "... is faster than ... / ... is the cheapest ..." },
+          "sample": "The train is faster than the bus. The bus is the cheapest option. First class is the most comfortable way to travel."
+        },
+        {
+          "prompt": { "ar": "اكتب اللي بتقوله لموظف التذاكر عشان تشتري تذكرتين لبكرة.", "en": "Write what you say to buy two tickets for tomorrow." },
+          "hint": { "ar": "Two ... tickets for tomorrow, please. / What time does it leave?", "en": "Two ... tickets for tomorrow, please. / What time does it leave?" },
+          "sample": "Two return tickets to Alexandria for tomorrow morning, please. What time does the train leave, and from which platform?"
+        }
+      ]
+    },
+    {
+      "id": "a2-u4",
+      "title": { "ar": "الأكل والصحة", "en": "Food and health" },
+      "sub": { "ar": "تحكي عن أكلك وتفهم نصيحة التغذية", "en": "Talking about what you eat and getting advice" },
+      "situation": {
+        "ar": "عمر راح لأخصائية تغذية لأن وزنه زاد. سألته عن المية والخضار والسكر والقهوة، وقالتله إيه الكفاية وإيه الزيادة.",
+        "en": "Omar visits a nutritionist because he has gained weight. She asks about water, vegetables, sugar and coffee, and tells him what is enough and what is too much."
+      },
+      "dialogue": [
+        ["Nour", "How much water do you drink every day?", "بتشرب مية قد إيه كل يوم؟"],
+        ["Omar", "Not much. Maybe two glasses.", "مش كتير. يمكن كوبايتين."],
+        ["Nour", "You need to drink more. And how many vegetables do you eat?", "محتاج تشرب أكتر. وبتاكل خضار قد إيه؟"],
+        ["Omar", "Very few, I am afraid.", "قليل جداً للأسف."],
+        ["Nour", "You eat too much sugar and not enough vegetables.", "بتاكل سكر أكتر من اللازم وخضار مش كفاية."],
+        ["Omar", "Is coffee a problem?", "القهوة مشكلة؟"],
+        ["Nour", "Two cups a day is fine, but not five.", "كوبين في اليوم تمام، بس مش خمسة."]
+      ],
+      "vocab": [
+        ["sugar", "سكر", "n", "You eat too much sugar."],
+        ["vegetables", "خضار", "n", "Eat more vegetables."],
+        ["enough", "كفاية", "adj", "You don't eat enough vegetables."],
+        ["too much", "أكتر من اللازم", "phrase", "Too much sugar is bad."],
+        ["few", "قليل (بيتعد)", "adj", "Very few people came."],
+        ["glass", "كوباية", "n", "Two glasses of water."],
+        ["healthy", "صحي", "adj", "This is a healthy meal."],
+        ["meal", "وجبة", "n", "I eat three meals a day."]
+      ],
+      "grammar": {
+        "title": { "ar": "much / many و too / enough", "en": "much / many and too / enough" },
+        "ar": "much مع اللي مش بيتعد (مية، سكر، وقت): much water.\nmany مع اللي بيتعد (خضار، ناس، كوبايات): many vegetables.\nفي الإثبات بنستخدم a lot of: I drink a lot of water.\ntoo much = أكتر من اللازم. too many = أكتر من اللازم مع اللي بيتعد.\nenough = كفاية. not enough = مش كفاية.\nfew = قليل مع اللي بيتعد. little = قليل مع اللي مش بيتعد.",
+        "en": "much with uncountable nouns, many with countable ones, a lot of in positive sentences. too much/too many = excessive; enough = sufficient; few/little = a small amount.",
+        "table": [
+          ["الكلمة", "مع إيه", "مثال"],
+          ["much", "غير معدود", "How much water?"],
+          ["many", "معدود", "How many vegetables?"],
+          ["a lot of", "الاتنين (إثبات)", "I drink a lot of water."],
+          ["too much", "غير معدود", "Too much sugar."],
+          ["few", "معدود", "Very few people."]
+        ],
+        "examples": [
+          ["How much water do you drink?", "بتشرب مية قد إيه؟"],
+          ["You eat too much sugar.", "بتاكل سكر أكتر من اللازم."],
+          ["You don't eat enough vegetables.", "بتاكل خضار مش كفاية."]
+        ],
+        "tips": [
+          { "ar": "في السؤال بنستخدم how much / how many، مش how a lot.", "en": "Questions use how much / how many." }
+        ]
+      },
+      "questions": [
+        ["How ___ water do you drink?", ["many", "much", "few", "lot"], 1, "مية مش بتتعد، فبنستخدم much.", "Water is uncountable: much."],
+        ["How ___ vegetables do you eat?", ["much", "many", "little", "lot"], 1, "خضار بتتعد: many.", "Vegetables are countable: many."],
+        ["You eat ___ sugar.", ["too many", "too much", "enough", "few"], 1, "سكر غير معدود: too much.", "Sugar is uncountable: too much."],
+        ["You don't eat ___ vegetables.", ["enough", "too", "much", "many"], 0, "not enough = مش كفاية.", "not enough."],
+        ["I drink ___ of water every day.", ["a lot", "many", "much", "few"], 0, "a lot of في الإثبات.", "a lot of in positives."],
+        ["Only ___ people came to the clinic.", ["a little", "few", "much", "a lot"], 1, "few مع اللي بيتعد.", "few with countable nouns."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل عن أكلك: إيه اللي بتاكله كتير وإيه اللي مش كفاية.", "en": "Write 3 sentences about your diet: what you eat too much of and what you don't eat enough of." },
+          "hint": { "ar": "I eat too much ... / I don't drink enough ...", "en": "I eat too much ... / I don't drink enough ..." },
+          "sample": "I eat too much bread and sugar. I don't eat enough vegetables. I drink a lot of coffee but not enough water."
+        },
+        {
+          "prompt": { "ar": "اكتب نصيحتين لصاحبك عايز ياكل أحسن.", "en": "Write two pieces of advice for a friend who wants to eat better." },
+          "hint": { "ar": "You should ... / Try to ...", "en": "You should ... / Try to ..." },
+          "sample": "You should drink more water and eat more vegetables. Try to have fewer sweets after dinner."
+        }
+      ]
+    },
+    {
+      "id": "a2-u5",
+      "title": { "ar": "مقابلة عمل", "en": "A job interview" },
+      "sub": { "ar": "تجاوب عن خططك ومهاراتك", "en": "Talking about your plans and skills" },
+      "situation": {
+        "ar": "عمر في مقابلة عمل لوظيفة محلل بيانات. بيتكلم عن مهاراته، وخطته إنه يدرس Power BI الشهر الجاي، وامتى يقدر يبدأ.",
+        "en": "Omar is in a job interview for a data analyst role. He talks about his skills, his plan to study Power BI next month, and when he can start."
+      },
+      "dialogue": [
+        ["Interviewer", "Why do you want this job?", "عايز الشغل ده ليه؟"],
+        ["Omar", "I am going to move to a bigger company and learn more.", "هانتقل لشركة أكبر وأتعلم أكتر."],
+        ["Interviewer", "What are you good at?", "بتعرف تعمل إيه كويس؟"],
+        ["Omar", "I am good at Excel and SQL. I am going to study Power BI next month.", "بعرف Excel و SQL. هدرس Power BI الشهر الجاي."],
+        ["Interviewer", "When can you start?", "هتبدأ امتى؟"],
+        ["Omar", "I will start next Sunday if you want.", "هبدأ الأحد الجاي لو تحب."],
+        ["Interviewer", "Good. We will call you on Thursday.", "تمام. هنكلمك الخميس."]
+      ],
+      "vocab": [
+        ["interview", "مقابلة", "n", "I have an interview on Sunday."],
+        ["experience", "خبرة", "n", "I have three years of experience."],
+        ["skill", "مهارة", "n", "Excel is an important skill."],
+        ["salary", "راتب", "n", "The salary is good."],
+        ["apply", "يقدم على وظيفة", "v", "I applied for the job."],
+        ["CV", "السيرة الذاتية", "n", "Send your CV by email."],
+        ["offer", "عرض عمل", "n", "They made me an offer."],
+        ["start date", "تاريخ البداية", "n", "My start date is next Sunday."]
+      ],
+      "grammar": {
+        "title": { "ar": "going to للخطط و will للقرارات", "en": "going to for plans, will for decisions" },
+        "ar": "going to + الفعل: للخطة اللي قررتها قبل الكلام:\nI am going to study Power BI next month.\nwill + الفعل: للقرار اللي بتاخده في لحظة الكلام، أو الوعد، أو العرض:\nI will start next Sunday. We will call you on Thursday.\nالسؤال: Are you going to apply? / Will you start next week?\nالفرق: going to = مخطط، will = قررت دلوقتي.",
+        "en": "going to for intentions decided before speaking; will for decisions made now, promises and offers.",
+        "table": [
+          ["الشكل", "المثال", "المعنى"],
+          ["am/is/are going to", "I am going to study.", "خطة"],
+          ["will", "I will call you.", "وعد / قرار لحظي"],
+          ["Are you going to ...?", "Are you going to apply?", "سؤال عن خطة"],
+          ["Will you ...?", "Will you start on Sunday?", "سؤال عن قرار"]
+        ],
+        "examples": [
+          ["I am going to study Power BI next month.", "هدرس Power BI الشهر الجاي."],
+          ["I will send you my CV today.", "هبعتلك السيرة الذاتية النهارده."],
+          ["Are you going to accept the offer?", "هتقبل العرض؟"]
+        ],
+        "tips": [
+          { "ar": "بعد going to بنستخدم الفعل الأصلي دايمًا: going to study، مش going to studying.", "en": "going to + base verb." }
+        ]
+      },
+      "questions": [
+        ["I ___ going to study Power BI.", ["am", "is", "are", "do"], 0, "مع I بنستخدم am going to.", "I am going to."],
+        ["We ___ call you on Thursday.", ["are", "will", "going", "do"], 1, "وعد في المستقبل: will.", "A promise: will."],
+        ["___ you going to apply for the job?", ["Do", "Are", "Will", "Is"], 1, "السؤال عن خطة: Are you going to.", "Plan question: Are you going to."],
+        ["She is going to ___ a new job.", ["starts", "start", "starting", "started"], 1, "بعد going to الفعل الأصلي.", "After going to: base verb."],
+        ["I am good ___ Excel.", ["in", "at", "on", "for"], 1, "good at = شاطر في.", "good at."],
+        ["When can you ___?", ["start", "starts", "starting", "started"], 0, "بعد can الفعل الأصلي.", "After can: base verb."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "جاوب على السؤال: Why do you want this job? في 3 جمل.", "en": "Answer the question Why do you want this job? in 3 sentences." },
+          "hint": { "ar": "I want ... because ... / I am going to ...", "en": "I want ... because ... / I am going to ..." },
+          "sample": "I want this job because I like working with data. I am good at Excel and SQL, and I am going to learn Power BI. I want to grow in a bigger company."
+        },
+        {
+          "prompt": { "ar": "اكتب خطتين ليك بـ going to وخطة بـ will.", "en": "Write two plans with going to and one promise with will." },
+          "hint": { "ar": "I am going to ... / I will ...", "en": "I am going to ... / I will ..." },
+          "sample": "I am going to finish an online course this month. I am going to update my CV. I will send it to you on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "a2-u6",
+      "title": { "ar": "حكاية من الماضي", "en": "Telling a story" },
+      "sub": { "ar": "تحكي يوم حصلت فيه مشكلة بالترتيب", "en": "Telling a story in order" },
+      "situation": {
+        "ar": "عمر راح الأقصر ورجع، ومكانش يوم سهل: التاكسي اتأخر، القطار فاته، وفي الآخر ركب أتوبيس ووصل نص الليل. بيحكي لسارة.",
+        "en": "Omar went to Luxor and came back. It was not an easy day: the taxi was late, he missed the train, and finally took a bus that arrived at midnight. He tells Sara."
+      },
+      "dialogue": [
+        ["Sara", "How was your trip to Luxor?", "رحلتك للأقصر كانت إيه؟"],
+        ["Omar", "It was a disaster. First, the taxi was late.", "كانت كارثة. الأول التاكسي اتأخر."],
+        ["Sara", "Oh no. Did you miss the train?", "يا خبر. فاتك القطار؟"],
+        ["Omar", "Yes. While I was buying a coffee, they closed the gate.", "أيوه. بينما كنت بشتري قهوة، قفلوا البوابة."],
+        ["Sara", "What did you do then?", "عملت إيه بعدين؟"],
+        ["Omar", "Then I bought a bus ticket and arrived at midnight.", "بعدين اشتريت تذكرة أتوبيس ووصلت نص الليل."],
+        ["Sara", "At least you got there!", "على الأقل وصلت!"]
+      ],
+      "vocab": [
+        ["disaster", "كارثة", "n", "The trip was a disaster."],
+        ["miss", "يفوته", "v", "I missed the train."],
+        ["late", "متأخر", "adj", "The taxi was late."],
+        ["at midnight", "نص الليل", "phrase", "We arrived at midnight."],
+        ["suddenly", "فجأة", "adv", "Suddenly, it started to rain."],
+        ["finally", "في الآخر", "adv", "Finally, we arrived."],
+        ["luckily", "لحسن الحظ", "adv", "Luckily, I had my passport."],
+        ["unfortunately", "للأسف", "adv", "Unfortunately, the gate was closed."]
+      ],
+      "grammar": {
+        "title": { "ar": "ترتيب الحكاية: connectors", "en": "Narrative connectors" },
+        "ar": "لما تحكي حكاية، رتّب الأحداث:\nFirst ... — الأول\nThen / After that ... — بعدين\nSuddenly ... — فجأة\nFinally ... — في الآخر\nLuckily ... / Unfortunately ... — لحسن الحظ / للأسف\nكل الأفعال في الماضي البسيط:\nThe taxi was late. I bought a ticket. I arrived at midnight.\nوالماضي المستمر للحاجة اللي كانت بتحصل في الخلفية:\nWhile I was buying a coffee, they closed the gate.",
+        "en": "Use sequencing words (first, then, after that, suddenly, finally) with past simple, and past continuous for the background action.",
+        "table": [
+          ["الكلمة", "المعنى", "الاستخدام"],
+          ["First", "الأول", "بداية الحكاية"],
+          ["Then / After that", "بعدين", "الحدث اللي بعده"],
+          ["Suddenly", "فجأة", "حاجة غير متوقعة"],
+          ["Finally", "في الآخر", "آخر حدث"]
+        ],
+        "examples": [
+          ["First, the taxi was late. Then I missed the train.", "الأول التاكسي اتأخر. بعدين القطار فاتني."],
+          ["While I was buying a coffee, they closed the gate.", "بينما كنت بشتري قهوة، قفلوا البوابة."],
+          ["Luckily, I found another ticket.", "لحسن الحظ لقيت تذكرة تانية."]
+        ],
+        "tips": [
+          { "ar": "خليك في الماضي البسيط للأحداث الأساسية، والمستمر للحاجة اللي كانت شغالة في الخلفية بس.", "en": "Main events in past simple; background in past continuous." }
+        ]
+      },
+      "questions": [
+        ["___ I was walking home, it started to rain.", ["While", "During", "When", "For"], 0, "while + ماضي مستمر.", "while + past continuous."],
+        ["First we ate, ___ we watched a film.", ["then", "than", "that", "so"], 0, "then = بعدين.", "then = after that."],
+        ["I ___ the train because I was late.", ["miss", "missed", "missing", "misses"], 1, "الماضي: missed.", "Past: missed."],
+        ["___ , we arrived at midnight.", ["Finally", "Final", "Last", "End"], 0, "في الآخر = Finally.", "Finally."],
+        ["They closed the gate while I ___ a coffee.", ["buy", "bought", "was buying", "am buying"], 2, "كانت بتحصل في الخلفية: was buying.", "Background action: was buying."],
+        ["How ___ your trip?", ["was", "were", "did", "is"], 0, "trip مفرد: was.", "Singular: was."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "احكي حكاية قصيرة (5 جمل) عن يوم حصلت فيه مشكلة، مستخدم first / then / finally.", "en": "Tell a short story (5 sentences) about a day that went wrong, using first / then / finally." },
+          "hint": { "ar": "First ... / Then ... / While I was ... / Finally ...", "en": "First ... / Then ... / While I was ... / Finally ..." },
+          "sample": "First, I woke up late. Then I missed the bus and I was late for work. While I was running, I dropped my phone. Luckily, it was not broken. Finally, I arrived at the office at ten."
+        },
+        {
+          "prompt": { "ar": "اكتب جملتين عن حاجة كنت بتعملها لما حصلت حاجة تانية.", "en": "Write two sentences about what you were doing when something else happened." },
+          "hint": { "ar": "I was ... when ...", "en": "I was ... when ..." },
+          "sample": "I was cooking dinner when the lights went out. While I was looking for a candle, my phone rang."
+        }
+      ]
+    }
+  ]
+}
