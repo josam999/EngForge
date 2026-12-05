@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levels": [
+    { "id": "starter", "code": "0", "file": "content/starter.json",
+      "title": { "ar": "من الصفر", "en": "Starter" },
+      "desc": { "ar": "مبتدئ خالص؟ الحروف، الأصوات، أول كلمات، أرقام وتعريف بنفسك. الشرح كله بالعربي.", "en": "Absolute zero: letters, sounds, first words, numbers and introducing yourself. Explained in Arabic." } },
+    { "id": "a1", "code": "A1", "file": "content/a1.json",
+      "title": { "ar": "المبتدئ", "en": "Beginner" },
+      "desc": { "ar": "مواقف الحياة اليومية: المطار، المطعم، السوق، الشغل. المضارع البسيط وأول قواعد كاملة.", "en": "Everyday situations: airport, restaurant, shops, work. Present simple and your first full grammar." } },
+    { "id": "a2", "code": "A2", "file": "content/a2.json",
+      "title": { "ar": "ما قبل المتوسط", "en": "Elementary" },
+      "desc": { "ar": "الماضي والمستقبل، المقارنة، الشكوى، التليفون، وحكاية أحداث حصلت فعلاً.", "en": "Past and future, comparisons, complaints, phone calls, and telling what happened." } },
+    { "id": "b1", "code": "B1", "file": "content/b1.json",
+      "title": { "ar": "المتوسط", "en": "Intermediate" },
+      "desc": { "ar": "المضارع التام، الشرط، المبني للمجهول، الإيميل الرسمي، والكلام المنقول.", "en": "Present perfect, conditionals, passive, formal email and reported speech." } },
+    { "id": "b2", "code": "B2", "file": "content/b2.json",
+      "title": { "ar": "فوق المتوسط", "en": "Upper-intermediate" },
+      "desc": { "ar": "التفاوض، النقاش وإبداء الرأي، الكتابة الأكاديمية، والتام المستمر.", "en": "Negotiating, arguing a position, academic writing, perfect continuous." } },
+    { "id": "c1", "code": "C1", "file": "content/c1.json",
+      "title": { "ar": "المتقدم", "en": "Advanced" },
+      "desc": { "ar": "العروض التقديمية، التقارير، الأسلوب الرسمي، والتقديم والتأخير. الشرح بقى إنجليزي أكتر.", "en": "Presenting, reports, formal register, inversion and fronting. Explanations switch to English." } },
+    { "id": "c2", "code": "C2", "file": "content/c2.json",
+      "title": { "ar": "الإتقان", "en": "Mastery" },
+      "desc": { "ar": "الفروق الدقيقة بين الأزمنة، الحذف والاستبدال، التورية، والبنى النادرة.", "en": "Fine tense distinctions, ellipsis and substitution, irony, and rare structures." } }
+  ]
+}

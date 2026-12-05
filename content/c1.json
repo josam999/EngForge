@@ -1,0 +1,350 @@
+{
+  "id": "c1",
+  "code": "C1",
+  "title": { "ar": "المتقدم", "en": "Advanced" },
+  "desc": { "ar": "عروض تقديمية، تفاوض معقد، تقارير، مناقشة أكاديمية، ومقابلة إعلامية. الشرح بقى إنجليزي في الأساس، والعربي ملخص.", "en": "Presenting, complex negotiation, reports, academic discussion and media interviews. Explanations are in English with an Arabic summary." },
+  "units": [
+    {
+      "id": "c1-u1",
+      "title": { "ar": "عرض تقديمي", "en": "Presenting results" },
+      "sub": { "ar": "تعرض نتائج ربع سنة على الإدارة", "en": "Presenting quarterly results to management" },
+      "situation": {
+        "ar": "عمر بيعرض نتائج الربع التالت على الإدارة. الإيراد زاد 18 في المية، والتكاليف قلت، وهو عايز يوصل الرسالة بثقة وتركيز.",
+        "en": "Omar presents third-quarter results to management. Revenue grew 18 percent and costs fell. He wants the message to land with confidence and focus."
+      },
+      "dialogue": [
+        ["Omar", "Good morning. Today I will present our Q3 results.", "صباح الخير. النهارده هعرض نتائج الربع التالت."],
+        ["Manager", "Please go ahead.", "اتفضل."],
+        ["Omar", "Rarely have we seen such a strong quarter. Revenue grew 18 percent.", "نادرًا ما شفنا ربع قوي كده. الإيراد زاد 18 في المية."],
+        ["Manager", "What drove the growth?", "إيه اللي دفع النمو؟"],
+        ["Omar", "It was the new pricing model that made the difference.", "موديل التسعير الجديد هو اللي عمل الفرق."],
+        ["Manager", "What about costs?", "والتكاليف؟"],
+        ["Omar", "Not only did we cut costs, but we also improved delivery times.", "مش بس قللنا التكاليف، كمان حسّنا وقت التسليم."],
+        ["Manager", "Impressive. What do you recommend for Q4?", "مبهر. بتوصي بإيه للربع الرابع؟"],
+        ["Omar", "I recommend that we invest in the mobile app.", "أوصي إننا نستثمر في تطبيق الموبايل."]
+      ],
+      "vocab": [
+        ["revenue", "إيراد", "n", "Revenue grew 18 percent."],
+        ["growth", "نمو", "n", "What drove the growth?"],
+        ["quarter", "ربع سنة", "n", "Q3 results are strong."],
+        ["drive", "يدفع / يحرك", "v", "Pricing drove the growth."],
+        ["cut costs", "يقلل التكاليف", "phrase", "We cut costs by 6 percent."],
+        ["recommend", "يوصي", "v", "I recommend that we invest."],
+        ["forecast", "توقعات", "n", "The Q4 forecast is positive."],
+        ["highlight", "يلقي الضوء على", "v", "Let me highlight two numbers."]
+      ],
+      "grammar": {
+        "title": { "ar": "التقديم والجمل المشقوقة للتركيز", "en": "Inversion and cleft sentences for emphasis" },
+        "ar": "لما تتكلم رسمي، التركيز بيتبني بالقلب والجمل المشقوقة:\nRarely have we seen such growth.\nNot only did we cut costs, but we also improved delivery.\nIt was the pricing model that made the difference.\nWhat made the difference was the pricing model.",
+        "en": "In formal speech and writing, emphasis is often built by moving the auxiliary before the subject after a negative or restrictive adverbial (inversion), or by splitting a sentence into two clauses (cleft sentences).\nInversion: after rarely, seldom, not only, never, little, no sooner, not until, the auxiliary comes before the subject: Rarely have we seen such growth. / Not only did we cut costs, but we also improved delivery.\nCleft: It + be + focus + that ... : It was the new pricing model that made the difference. Wh-cleft: What made the difference was the new pricing model.\nThese structures are common in presentations, reports and journalism. They are rare in casual conversation.\nCareful: inversion copies the auxiliary from the tense. Present simple uses do/does: Not only does he lead the team, but he also trains it.",
+        "table": [
+          ["البنية", "المثال", "الاستخدام"],
+          ["Inversion", "Rarely have we seen such growth.", "تأكيد رسمي"],
+          ["not only ... but also", "Not only did we cut costs, but we also improved delivery.", "إضافة مؤكدة"],
+          ["It-cleft", "It was the pricing model that made the difference.", "تركيز على السبب"],
+          ["Wh-cleft", "What made the difference was the pricing model.", "تركيز في الأول"]
+        ],
+        "examples": [
+          ["Never have we had a quarter like this.", "عمرنا ما كان عندنا ربع زي ده."],
+          ["It was the mobile team that delivered early.", "فريق الموبايل هو اللي سلم بدري."],
+          ["What we need now is a clear plan.", "اللي محتاجينه دلوقتي خطة واضحة."]
+        ],
+        "tips": [
+          { "ar": "بعد rarely / not only لازم تقلب: الفعل المساعد قبل الفاعل. لو مفيش مساعد، استخدم do/does/did.", "en": "After negative adverbials, invert; add do/does/did when there is no auxiliary." }
+        ]
+      },
+      "questions": [
+        ["Rarely ___ we seen such a strong quarter.", ["have", "has", "did", "do"], 0, "القلب بعد rarely: have we seen.", "Inversion: have we seen."],
+        ["Not only ___ we cut costs, but we also improved delivery.", ["did", "do", "have", "were"], 0, "الماضي البسيط: did we cut.", "Past simple inversion: did we cut."],
+        ["It was the new pricing model ___ made the difference.", ["what", "that", "which it", "who"], 1, "It-cleft بتستخدم that.", "It-cleft uses that."],
+        ["___ made the difference was the pricing model.", ["What", "It", "That", "Which"], 0, "Wh-cleft: What ... was ...", "Wh-cleft: What ... was ..."],
+        ["Revenue ___ 18 percent last quarter.", ["grew", "grown", "grow", "growing"], 0, "الماضي: grew.", "Past simple: grew."],
+        ["I recommend ___ we invest in the app.", ["that", "what", "which", "to"], 0, "recommend that + جملة.", "recommend that + clause."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل افتتاحية لعرض تقديمي، واحدة منهم بالقلب وواحدة مشقوقة.", "en": "Write 3 opening lines for a presentation, using one inversion and one cleft sentence." },
+          "hint": { "ar": "Rarely ... / Not only ... / It was ... that ...", "en": "Rarely ... / Not only ... / It was ... that ..." },
+          "sample": "Good morning. Rarely have we seen a quarter like this one. Not only did revenue grow, but costs also fell. It was the pricing change that made the difference."
+        },
+        {
+          "prompt": { "ar": "اكتب جملتين توصي فيهما بقرار لمديرك بأسلوب رسمي.", "en": "Write two formal sentences recommending a decision to your manager." },
+          "hint": { "ar": "I recommend that ... / What we need is ...", "en": "I recommend that ... / What we need is ..." },
+          "sample": "I recommend that we invest in the mobile app in Q4. What we need first is a clear budget."
+        }
+      ]
+    },
+    {
+      "id": "c1-u2",
+      "title": { "ar": "تفاوض معقد", "en": "A complex negotiation" },
+      "sub": { "ar": "تفاوض على حصرية وسعر ومدة", "en": "Negotiating exclusivity, price and term" },
+      "situation": {
+        "ar": "عمر بيفاوض شركة شريكة على اتفاق. الشركة عايزة حصرية سنتين، وعمر عايز سنة واحدة قابلة للتمديد بشرط مراجعة الأرقام في يونيو.",
+        "en": "Omar negotiates a partnership. The partner wants two years of exclusivity; Omar wants one year with an extension, provided the numbers are reviewed in June."
+      },
+      "dialogue": [
+        ["Partner", "We would need exclusivity for two years.", "هنحتاج حصرية لمدة سنتين."],
+        ["Omar", "I appreciate that, but exclusivity would limit our growth.", "أقدر ده، بس الحصرية هتحد من نموّنا."],
+        ["Partner", "Were we to reduce the price, would that help?", "لو قللنا السعر، ده هيساعد؟"],
+        ["Omar", "It might. Had we known the volume earlier, we could have planned better.", "ممكن. لو كنا عرفنا الحجم بدري، كنا خططنا أحسن."],
+        ["Partner", "What if we agree to one year, with an option to extend?", "لو وافقنا على سنة، مع خيار التمديد؟"],
+        ["Omar", "That seems reasonable, provided that we review the numbers in June.", "ده يبان معقول، بشرط نراجع الأرقام في يونيو."],
+        ["Partner", "Agreed.", "اتفقنا."]
+      ],
+      "vocab": [
+        ["exclusivity", "حصرية", "n", "They asked for two years of exclusivity."],
+        ["volume", "حجم", "n", "The volume was higher than expected."],
+        ["extend", "يمدد", "v", "We can extend the contract."],
+        ["provided that", "بشرط أن", "conj", "Provided that we review the numbers."],
+        ["concession", "تنازل", "n", "That is a reasonable concession."],
+        ["leverage", "قوة تفاوضية", "n", "Volume gives us leverage."],
+        ["margin", "هامش ربح", "n", "The margin is thin."],
+        ["mutually", "بشكل متبادل", "adv", "A mutually acceptable solution."]
+      ],
+      "grammar": {
+        "title": { "ar": "شرط رسمي بالقلب وصيغ شرط دقيقة", "en": "Formal conditionals with inversion" },
+        "ar": "في التفاوض الرسمي الشرط بيتكتب مقلوب:\nWere we to reduce the price ... = If we reduced the price ...\nHad we known ... = If we had known ...\nوصيغ شرط دقيقة: provided that / on condition that / as long as.",
+        "en": "Formal registers drop if and invert instead: Were we to reduce the price, would that help? (= If we reduced the price) / Had we known the volume, we could have planned better. (= If we had known).\nThis is the second and third conditional in formal dress. It is common in contracts, negotiations and legal writing.\nCondition connectors with precise force: provided that, on condition that, as long as, unless.\nNote the difference: provided that sets a requirement; as long as is slightly less formal; unless means except if.",
+        "table": [
+          ["الرسمي", "العادي", "المعنى"],
+          ["Were we to reduce the price ...", "If we reduced the price ...", "شرط تاني"],
+          ["Had we known ...", "If we had known ...", "شرط تالت"],
+          ["provided that", "only if", "بشرط"],
+          ["as long as", "if", "طالما"]
+        ],
+        "examples": [
+          ["Were they to accept one year, we would sign today.", "لو قبلوا سنة واحدة، كنا مضينا النهارده."],
+          ["Had we signed in April, we would have paid less.", "لو كنا مضينا في أبريل، كنا دفعنا أقل."],
+          ["We agree, provided that the numbers are reviewed in June.", "موافقين، بشرط مراجعة الأرقام في يونيو."]
+        ],
+        "tips": [
+          { "ar": "Were + فاعل + to + فعل = if + ماضي بسيط. Had + فاعل + تصريف تالت = if + ماضي تام.", "en": "Were + subject + to + verb = second conditional; Had + subject + p.p. = third conditional." }
+        ]
+      },
+      "questions": [
+        ["___ we to reduce the price, would that help?", ["Were", "Was", "If", "Had"], 0, "الشرط التاني المقلوب: Were we to ...", "Formal second conditional: Were we to ..."],
+        ["Had we known the volume, we ___ planned better.", ["could have", "could", "had", "would"], 0, "شرط تالت مقلوب: could have + تصريف تالت.", "Third conditional: could have + p.p."],
+        ["That seems reasonable, ___ that we review the numbers.", ["provided", "provide", "providing to", "provides"], 0, "provided that = بشرط.", "provided that."],
+        ["Exclusivity ___ limit our growth.", ["would", "will can", "is", "has"], 0, "الشرط التاني: would + فعل.", "would + base."],
+        ["We agree ___ one year, with an option to extend.", ["to", "for", "with", "at"], 0, "agree to + مدة/شروط.", "agree to + terms."],
+        ["As ___ as we review the numbers, we can proceed.", ["long", "far", "much", "soon"], 0, "as long as = طالما.", "as long as."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب جملتين تفاوضيتين بالشرط المقلوب (Were / Had).", "en": "Write two negotiating sentences using inverted conditionals (Were / Had)." },
+          "hint": { "ar": "Were we to ... / Had we known ...", "en": "Were we to ... / Had we known ..." },
+          "sample": "Were we to sign for two years, we would need a lower price. Had we known the volume in January, we could have planned the budget better."
+        },
+        {
+          "prompt": { "ar": "اكتب إيميل تفاوض قصير بشرط واحد ومقابل واضح.", "en": "Write a short negotiating email with one condition and one clear trade-off." },
+          "hint": { "ar": "Provided that ... / In return ...", "en": "Provided that ... / In return ..." },
+          "sample": "Thank you for the proposal. We can accept one year of exclusivity, provided that the price is reduced by ten percent. In return, we can commit to a minimum volume. I look forward to your reply."
+        }
+      ]
+    },
+    {
+      "id": "c1-u3",
+      "title": { "ar": "كتابة تقرير", "en": "Report writing" },
+      "sub": { "ar": "تكتب تقرير صفحة واحدة لمجلس الإدارة", "en": "Writing a one-page board report" },
+      "situation": {
+        "ar": "المدير عايز تقرير صفحة واحدة لمجلس الإدارة. عمر لازم يختار تلات نتائج، ويكتبها بأسلوب غير شخصي وقصير.",
+        "en": "The director needs a one-page report for the board. Omar must pick three findings and write them impersonally and briefly."
+      },
+      "dialogue": [
+        ["Director", "I need a one-page report for the board.", "محتاج تقرير صفحة واحدة لمجلس الإدارة."],
+        ["Omar", "I will structure it around three findings.", "هعمل هيكله حوالين تلات نتائج."],
+        ["Director", "Keep the tone impersonal.", "خلي الأسلوب غير شخصي."],
+        ["Omar", "So, it is recommended that the budget be increased.", "يعني، الموصى به إن الميزانية تتزود."],
+        ["Director", "Good. And avoid long sentences.", "تمام. وابعد عن الجمل الطويلة."],
+        ["Omar", "I will break each finding into two short paragraphs.", "هقسم كل نتيجة لفقرتين قصيرتين."],
+        ["Director", "Send the draft by Wednesday.", "ابعت المسودة قبل الأربع."]
+      ],
+      "vocab": [
+        ["findings", "النتائج", "n", "The report has three findings."],
+        ["recommend", "يوصي", "v", "It is recommended that ..."],
+        ["allocate", "يخصص", "v", "Funds were allocated to marketing."],
+        ["trend", "اتجاه", "n", "The trend is positive."],
+        ["mitigate", "يخفف", "v", "We need to mitigate the risk."],
+        ["implement", "ينفذ", "v", "The plan will be implemented in May."],
+        ["assess", "يقيّم", "v", "The results were assessed externally."],
+        ["budget", "ميزانية", "n", "The budget should be increased."]
+      ],
+      "grammar": {
+        "title": { "ar": "المجهول غير الشخصي والصيغة الأمرية بعد recommend", "en": "Impersonal passive and the subjunctive" },
+        "ar": "التقرير الرسمي بيفضل المجهول غير الشخصي:\nIt is recommended that the budget be increased.\nThe results were assessed by an external team.\nوبعد recommend / suggest بنستخدم الفعل الأصلي (subjunctive):\nI recommend that he start immediately.",
+        "en": "Reports avoid I and we. The impersonal passive removes the agent: It is recommended that ... / The results were assessed by an external team.\nAfter verbs of recommendation (recommend, suggest, propose, insist, request) formal English uses the base form of the verb, even with he/she: It is recommended that the budget be increased. / I recommend that he start immediately.\nNote the American pattern: the subjunctive has no -s and no was: It is essential that she be present.\nCohesion in reports: findings first, then implications, then recommendations; linkers such as furthermore, consequently, in contrast.",
+        "table": [
+          ["الشكل", "المثال", "المعنى"],
+          ["It is + p.p. + that", "It is recommended that the budget be increased.", "توصية غير شخصية"],
+          ["subjunctive", "I recommend that he start immediately.", "فعل أصلي بعد recommend"],
+          ["passive past", "The results were assessed externally.", "مين عمل الحاجة مش مهم"],
+          ["passive future", "The plan will be implemented in May.", "خطة"]
+        ],
+        "examples": [
+          ["It is recommended that the budget be increased by ten percent.", "الموصى به زيادة الميزانية بعشرة في المية."],
+          ["The findings were reviewed by the finance team.", "النتائج راجعها فريق المالية."],
+          ["It is essential that every figure be checked twice.", "من الضروري إن كل رقم يتراجع مرتين."]
+        ],
+        "tips": [
+          { "ar": "بعد recommend that الفعل بيرجع لأصله: be / start / increase، من غير s ومن غير to.", "en": "After recommend that, use the base form: be, start, increase." }
+        ]
+      },
+      "questions": [
+        ["It is recommended that the budget ___ increased.", ["be", "is", "will be", "was"], 0, "بعد recommend that بنستخدم الفعل الأصلي be.", "Subjunctive: be."],
+        ["The results ___ assessed by an external team.", ["were", "was", "is", "has"], 0, "results جمع: were.", "Plural: were."],
+        ["I recommend that he ___ immediately.", ["start", "starts", "starting", "started"], 0, "subjunctive: start من غير s.", "Subjunctive: start."],
+        ["The report ___ three main findings.", ["highlights", "highlight", "highlighting", "highlighted by"], 0, "الفاعل مفرد: highlights.", "Singular subject."],
+        ["___ addition, costs fell by 4 percent.", ["In", "On", "At", "For"], 0, "in addition.", "in addition."],
+        ["Each finding ___ into two paragraphs.", ["is broken", "breaks", "breaking", "break"], 0, "المجهول: is broken down.", "Passive: is broken down."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب جملتين غير شخصيتين لتقرير: توصية ونتيجة.", "en": "Write two impersonal report sentences: one recommendation, one finding." },
+          "hint": { "ar": "It is recommended that ... / The results were ...", "en": "It is recommended that ... / The results were ..." },
+          "sample": "It is recommended that the marketing budget be increased by ten percent. The results were assessed by an external team in April."
+        },
+        {
+          "prompt": { "ar": "حول الجمل دي لأسلوب تقرير غير شخصي: We found that costs fell. We recommend hiring two people.", "en": "Rewrite as an impersonal report: We found that costs fell. We recommend hiring two people." },
+          "hint": { "ar": "It was found that ... / It is recommended that ...", "en": "It was found that ... / It is recommended that ..." },
+          "sample": "It was found that costs fell by six percent. It is recommended that two additional staff be hired."
+        }
+      ]
+    },
+    {
+      "id": "c1-u4",
+      "title": { "ar": "مناقشة أكاديمية", "en": "Academic discussion" },
+      "sub": { "ar": "تناقش حدود دراسة ونتائجها", "en": "Discussing limitations and findings" },
+      "situation": {
+        "ar": "في سيمينار، البروفيسور بيسأل عمر عن حدود دراسته: حجم العينة، والبيانات اللي الناس بتقولها بنفسها.",
+        "en": "In a seminar the professor asks Omar about his study's limitations: the sample size and self-reported data."
+      },
+      "dialogue": [
+        ["Professor", "What are the limitations of your study?", "إيه حدود دراستك؟"],
+        ["Omar", "The sample size may limit the generalisability of the findings.", "حجم العينة ممكن يحد من إمكانية تعميم النتائج."],
+        ["Professor", "How would you address that?", "هتعالج ده إزاي؟"],
+        ["Omar", "A larger sample would allow firmer conclusions to be drawn.", "عينة أكبر هتسمح باستنتاجات أقوى."],
+        ["Professor", "And the data collection?", "وجمع البيانات؟"],
+        ["Omar", "Self-reported data tend to overestimate positive behaviour.", "البيانات اللي الناس بتقولها بنفسها بتميل للمبالغة في السلوك الإيجابي."],
+        ["Professor", "Well put.", "كلام مضبوط."]
+      ],
+      "vocab": [
+        ["limitation", "حد / قيد", "n", "The main limitation is the sample."],
+        ["sample size", "حجم العينة", "n", "The sample size was small."],
+        ["generalisability", "إمكانية التعميم", "n", "Generalisability is limited."],
+        ["draw conclusions", "يستنتج", "phrase", "Firmer conclusions can be drawn."],
+        ["self-reported", "مُبلّغ عنه ذاتيًا", "adj", "Self-reported data can be biased."],
+        ["overestimate", "يبالغ في التقدير", "v", "People overestimate their exercise."],
+        ["tend to", "يميل إلى", "phrase", "Data tend to overestimate."],
+        ["robust", "قوي / متين", "adj", "We need more robust evidence."]
+      ],
+      "grammar": {
+        "title": { "ar": "الحذر الأكاديمي والمجموعات الاسمية", "en": "Academic hedging and complex noun phrases" },
+        "ar": "المناقشة الأكاديمية محتاجة حذر:\nmay / might / tend to / it is likely that / to some extent\nومجموعات اسمية مركبة:\nthe generalisability of the findings / a larger sample would allow firmer conclusions to be drawn.",
+        "en": "Academic claims are hedged: may, might, tend to, it is likely that, to some extent, this suggests. Strong claims (proves, always) are avoided unless the evidence is complete.\nComplex noun phrases carry information densely: the generalisability of the findings / the reliability of self-reported data.\nPassive infinitives are common in academic method talk: a larger sample would allow firmer conclusions to be drawn.\nNote: data is plural in academic English (data tend to show), although singular use is now common outside it.",
+        "table": [
+          ["بديل حذر", "بدل", "الفرق"],
+          ["may limit", "limits", "حذر"],
+          ["tend to overestimate", "overestimate", "مش مطلق"],
+          ["it is likely that", "it is certain that", "احتمال"],
+          ["to some extent", "(nothing)", "تحديد النطاق"]
+        ],
+        "examples": [
+          ["The sample size may limit the generalisability of the findings.", "حجم العينة ممكن يحد من التعميم."],
+          ["Self-reported data tend to overestimate positive behaviour.", "البيانات الذاتية بتميل للمبالغة."],
+          ["A larger sample would allow firmer conclusions to be drawn.", "عينة أكبر هتسمح باستنتاجات أقوى."]
+        ],
+        "tips": [
+          { "ar": "في الأكاديمي متقولش proves أو always. استخدم suggests / indicates / is likely to.", "en": "Prefer suggests / indicates to proves." }
+        ]
+      },
+      "questions": [
+        ["The sample size ___ limit the generalisability.", ["may", "must", "will must", "can to"], 0, "حذر أكاديمي: may.", "Hedging: may."],
+        ["Self-reported data ___ to overestimate positive behaviour.", ["tend", "tends", "tending", "tended to be"], 0, "data جمع: tend.", "Plural data: tend."],
+        ["A larger sample would allow firmer conclusions ___.", ["to be drawn", "to draw", "drawing", "drawn"], 0, "مجهول بعد allow: to be drawn.", "Passive infinitive."],
+        ["The ___ of the findings is limited.", ["generalisability", "generalise", "generally", "general"], 0, "الاسم: generalisability.", "Noun form."],
+        ["It is ___ that remote work improves output.", ["likely", "like", "likelihood", "alike"], 0, "it is likely that.", "it is likely that."],
+        ["___ some extent, the results support the theory.", ["To", "In", "At", "For"], 0, "to some extent.", "to some extent."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل أكاديمية محذرة عن نتائج دراسة.", "en": "Write 3 hedged academic sentences about study findings." },
+          "hint": { "ar": "The findings suggest ... / may / tend to / to some extent", "en": "The findings suggest ... / may / tend to / to some extent" },
+          "sample": "The findings suggest that remote work may increase productivity. The effect tends to be stronger for experienced employees. To some extent, these results are limited by the sample size."
+        },
+        {
+          "prompt": { "ar": "اكتب حد للدراسة وحل مقترح في جملتين.", "en": "Write one limitation and one proposed fix in two sentences." },
+          "hint": { "ar": "A limitation is ... / A larger sample would allow ...", "en": "A limitation is ... / A larger sample would allow ..." },
+          "sample": "A key limitation is the small sample size, which may limit generalisability. A larger sample would allow firmer conclusions to be drawn."
+        }
+      ]
+    },
+    {
+      "id": "c1-u5",
+      "title": { "ar": "مقابلة إعلامية", "en": "A media interview" },
+      "sub": { "ar": "تجاوب على سؤال عدائي بثقة", "en": "Answering a hostile question with confidence" },
+      "situation": {
+        "ar": "عمر في مقابلة راديو عن الشغل من البيت. المذيع بيسأله أسئلة فيها اعتراض، وهو لازم يجاوب بثقة من غير ما يتوتر.",
+        "en": "Omar is on a radio interview about remote work. The host challenges him, and he has to answer confidently without becoming defensive."
+      },
+      "dialogue": [
+        ["Host", "So, what exactly changed after 2020?", "إيه بالظبط اللي اتغير بعد 2020؟"],
+        ["Omar", "What changed was the way companies measure work.", "اللي اتغير هو طريقة قياس الشركات للشغل."],
+        ["Host", "Critics say productivity fell.", "المنتقدين بيقولوا الإنتاجية قلت."],
+        ["Omar", "What the data actually show is a small rise, not a fall.", "اللي الداتا بتقوله فعلاً هو زيادة صغيرة، مش نقص."],
+        ["Host", "And what about the office?", "والمكتب؟"],
+        ["Omar", "The office is not disappearing; it is changing its role.", "المكتب مش بيختفي، هو بيغير دوره."],
+        ["Host", "Thank you for joining us.", "شكراً إنك معانا."]
+      ],
+      "vocab": [
+        ["host", "مذيع", "n", "The host asked three questions."],
+        ["critic", "منتقد", "n", "Critics say productivity fell."],
+        ["data show", "الداتا بتقول", "phrase", "The data show a small rise."],
+        ["claim", "يدّعي", "v", "Critics claim that costs rose."],
+        ["evidence", "دليل", "n", "There is little evidence for that."],
+        ["on the whole", "بشكل عام", "phrase", "On the whole, results are positive."],
+        ["to be fair", "إنصافًا للحق", "phrase", "To be fair, the sample was small."],
+        ["role", "دور", "n", "The office is changing its role."]
+      ],
+      "grammar": {
+        "title": { "ar": "الجمل المشقوقة وروابط الكلام", "en": "Cleft sentences and spoken discourse markers" },
+        "ar": "في الكلام الإعلامي بنستخدم جمل مشقوقة للتركيز:\nWhat changed was the way companies measure work.\nWhat the data show is a small rise.\nوروابط الكلام: actually / on the whole / to be fair.",
+        "en": "Speakers use wh-clefts to control where the listener's attention lands: What changed was the way companies measure work. / What the data show is a small rise, not a fall.\nThis also works as a way to correct a claim politely: the focus word carries the correction.\nSpoken discourse markers keep the answer structured: actually (correcting), on the whole (summarising), to be fair (conceding), that said (pivoting).\nIn interviews, short answers with one clear focus beat long answers with many.",
+        "table": [
+          ["البنية", "المثال", "الوظيفة"],
+          ["What ... was/is", "What changed was the measure of work.", "تركيز وتصحيح"],
+          ["actually", "What the data actually show is ...", "تصحيح مهذب"],
+          ["on the whole", "On the whole, results are positive.", "تلخيص"],
+          ["to be fair", "To be fair, the sample was small.", "تنازل"]
+        ],
+        "examples": [
+          ["What changed was the way companies measure work.", "اللي اتغير هو طريقة القياس."],
+          ["What the data actually show is a small rise.", "اللي الداتا بتقوله فعلاً زيادة صغيرة."],
+          ["To be fair, the sample was small.", "إنصافًا للحق، العينة كانت صغيرة."]
+        ],
+        "tips": [
+          { "ar": "في المقابلة، ابدأ بالجملة المشقوقة وبعدها دليل واحد. متحطش أكتر من فكرة في إجابة.", "en": "One cleft, one piece of evidence per answer." }
+        ]
+      },
+      "questions": [
+        ["What changed ___ the way companies measure work.", ["was", "is", "were", "be"], 0, "الماضي: What changed was.", "Past: was."],
+        ["What the data ___ show is a small rise.", ["actually", "actual", "act", "actuality"], 0, "ظرف: actually.", "Adverb: actually."],
+        ["The office is not disappearing; it is ___ its role.", ["changing", "change", "changed", "changes"], 0, "بعد is + ing.", "is + -ing."],
+        ["Critics ___ that productivity fell.", ["claim", "claims", "claiming", "claimed by"], 0, "جمع: claim.", "Plural subject."],
+        ["___ the whole, the results are positive.", ["On", "In", "At", "For"], 0, "on the whole.", "on the whole."],
+        ["To be ___, the sample was small.", ["fair", "fairly", "fairness", "fairing"], 0, "to be fair.", "to be fair."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "جاوب على سؤال عدائي في جملتين، وابدأ بجملة مشقوقة.", "en": "Answer a hostile question in two sentences, starting with a cleft." },
+          "hint": { "ar": "What the data show is ... / To be fair, ...", "en": "What the data show is ... / To be fair, ..." },
+          "sample": "What the data actually show is a small rise, not a fall. To be fair, the sample was small, so we need more research."
+        },
+        {
+          "prompt": { "ar": "اكتب 3 إجابات قصيرة لمقابلة عن الشغل من البيت، كل واحدة بفكرة واحدة.", "en": "Write 3 short interview answers about remote work, one idea each." },
+          "hint": { "ar": "What matters is ... / On the whole ... / That said ...", "en": "What matters is ... / On the whole ... / That said ..." },
+          "sample": "What matters most is clear communication. On the whole, teams that plan their week work better remotely. That said, new employees still need time in the office."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": "c2",
+  "code": "C2",
+  "title": { "ar": "الإتقان", "en": "Mastery" },
+  "desc": { "ar": "الفروق الدقيقة بين الأزمنة، الحذف والاستبدال، مستوى اللغة والتورية، والبنى النادرة. ده مستوى القارئ والكاتب المحترف.", "en": "Tense nuance, ellipsis and substitution, register and irony, and rare structures. The level of a confident reader and writer." },
+  "units": [
+    {
+      "id": "c2-u1",
+      "title": { "ar": "فروق دقيقة بين الأزمنة", "en": "Fine tense distinctions" },
+      "sub": { "ar": "المضارع التاريخي، الماضي التام، والمستقبل التام", "en": "Historic present, past perfect, future perfect" },
+      "situation": {
+        "ar": "محرر بيراجع نص لعمر. الفقرة بتغير الزمن تلات مرات، والمحرر بيشرحله إمتى المضارع بيبقى صح وإمتى الماضي التام لازم.",
+        "en": "An editor reviews Omar's text. The paragraph shifts tense three times, and the editor explains when the historic present works and when the past perfect is required."
+      },
+      "dialogue": [
+        ["Editor", "This paragraph shifts tense three times.", "الفقرة دي بتغير الزمن تلات مرات."],
+        ["Omar", "I used the present to make the scene feel immediate.", "استخدمت المضارع عشان المشهد يبان مباشر."],
+        ["Editor", "It works here, but not with the past perfect in the next line.", "ده شغال هنا، بس مش مع الماضي التام في السطر اللي بعده."],
+        ["Omar", "Should I keep the past perfect for what happened before?", "أخلي الماضي التام للحاجة اللي حصلت قبل كده؟"],
+        ["Editor", "Exactly. The past perfect marks the earlier event.", "بالظبط. الماضي التام بيحدد الحدث الأسبق."],
+        ["Omar", "And the future perfect for the closing line?", "والمستقبل التام للسطر الأخير؟"],
+        ["Editor", "By Friday, they will have finished. Yes.", "بحلول الجمعة هيكونوا خلصوا. أيوه."]
+      ],
+      "vocab": [
+        ["narrative", "سرد", "n", "The narrative shifts between tenses."],
+        ["shift", "يتغير / يحول", "v", "The paragraph shifts tense."],
+        ["immediate", "مباشر", "adj", "The present makes it feel immediate."],
+        ["prior", "سابق", "adj", "The prior event needs the past perfect."],
+        ["aspect", "وجه الفعل (الاستمرار والإتمام)", "n", "Aspect changes the meaning."],
+        ["sequence", "تسلسل", "n", "Keep the sequence clear."],
+        ["frame", "إطار", "n", "The frame is a winter evening."],
+        ["closing line", "السطر الأخير", "n", "The closing line lands well."]
+      ],
+      "grammar": {
+        "title": { "ar": "الوجه الزمني وتسلسل الأحداث", "en": "Aspect and the sequence of events" },
+        "ar": "الفروق الدقيقة:\nالمضارع التاريخي للسرد الحيوي: She walks in and sees the letter.\nالماضي التام للحدث الأسبق: When I arrived, she had already left.\nالمستقبل التام لإتمام قبل وقت: By Friday, they will have finished.\nwould للعادة في الماضي: He would walk to work every day.",
+        "en": "Aspect, not tense alone, controls how a reader experiences time.\nHistoric present: a past scene told in the present becomes vivid: She walks in and sees the letter. It works for a single scene, not for a whole narrative unless the frame is clear.\nPast perfect marks the earlier of two past events: When I arrived, she had already left. Use it only when the order would otherwise be unclear; overuse makes prose heavy.\nFuture perfect marks completion before a point in the future: By Friday, they will have finished.\nwould + base expresses repeated past behaviour, often with nostalgia: He would walk to work every day when he lived in Cairo.\nAlso: It was the first time I had seen such a thing (past perfect after first time).",
+        "table": [
+          ["الشكل", "المثال", "الوظيفة"],
+          ["مضارع تاريخي", "She walks in and sees the letter.", "حيوية السرد"],
+          ["ماضي تام", "When I arrived, she had already left.", "الحدث الأسبق"],
+          ["مستقبل تام", "By Friday, they will have finished.", "إتمام قبل وقت"],
+          ["would + فعل", "He would walk to work every day.", "عادة في الماضي"]
+        ],
+        "examples": [
+          ["It was the first time I had seen such a thing.", "كانت أول مرة أشوف حاجة زي دي."],
+          ["By the time we arrive, the film will have started.", "لما نوصل، الفيلم هيكون بدأ."],
+          ["She would sit by the window and read for hours.", "كانت تقعد جنب الشباك وتقرا ساعات."]
+        ],
+        "tips": [
+          { "ar": "لو الترتيب واضح من الكلمات (after, before)، الماضي التام مش لازم. زايدته بتتقل النص.", "en": "With after/before the order is clear; the past perfect is often unnecessary." }
+        ]
+      },
+      "questions": [
+        ["By Friday, they ___ finished the report.", ["will have", "will", "have", "would have"], 0, "المستقبل التام: will have + تصريف تالت.", "Future perfect: will have + p.p."],
+        ["When I arrived, she ___ already left.", ["had", "has", "have", "was"], 0, "الحدث الأسبق: had left.", "Earlier event: had left."],
+        ["He ___ walk to work every day when he lived in Cairo.", ["would", "will", "is", "has"], 0, "عادة في الماضي: would + فعل.", "Past habit: would."],
+        ["The historic present (She walks in...) is used to ___.", ["make a past scene feel immediate", "describe the future", "show obligation", "report speech"], 0, "المضارع التاريخي للحيوية.", "It makes the scene vivid."],
+        ["It was the first time I ___ such a thing.", ["had seen", "saw", "have seen", "see"], 0, "بعد first time بنستخدم الماضي التام.", "first time takes past perfect."],
+        ["She ___ have arrived by now; the flight landed at six.", ["must", "would", "can", "should to"], 0, "استنتاج مؤكد في الماضي: must have arrived.", "Deduction: must have arrived."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل: ماضي تام، مستقبل تام، و would للعادة.", "en": "Write 3 sentences: one past perfect, one future perfect, one would-habit." },
+          "hint": { "ar": "had + p.p. / will have + p.p. / would + base", "en": "had + p.p. / will have + p.p. / would + base" },
+          "sample": "When I opened the report, I realised I had sent the wrong file. By Sunday, we will have finished the whole analysis. As a child, I would read for hours on the balcony."
+        },
+        {
+          "prompt": { "ar": "اكتب فقرة قصيرة (3 جمل) بمضارع تاريخي لمشهد من يومك.", "en": "Write a short paragraph (3 sentences) in the historic present about a moment from your day." },
+          "hint": { "ar": "She walks in ... / I open the laptop ...", "en": "She walks in ... / I open the laptop ..." },
+          "sample": "The phone rings at seven. I pick it up and hear my manager's voice. She says the meeting starts in ten minutes."
+        }
+      ]
+    },
+    {
+      "id": "c2-u2",
+      "title": { "ar": "الحذف والاستبدال", "en": "Ellipsis and substitution" },
+      "sub": { "ar": "تقصر الجملة من غير ما تخسر المعنى", "en": "Shortening sentences without losing meaning" },
+      "situation": {
+        "ar": "محرر بيعدل نص عمر. الجمل بتكرر نفس الكلمات، وهو بيعلمه إزاي يشيل المكرر ويستبدله من غير ما المعنى يضيع.",
+        "en": "An editor is tightening Omar's text. Sentences repeat the same words, and he shows him how to cut and substitute without losing meaning."
+      },
+      "dialogue": [
+        ["Editor", "This repeats 'the results'. Can we substitute?", "ده بيكرر the results. نقدر نستبدلها؟"],
+        ["Omar", "I could write 'they do', or 'so do the findings'.", "أقدر أكتب they do، أو so do the findings."],
+        ["Editor", "And this sentence? 'I think so' is enough.", "والجملة دي؟ I think so كفاية."],
+        ["Omar", "Right, we can drop the repeated verb after 'if'.", "صح، نقدر نحذف الفعل المكرر بعد if."],
+        ["Editor", "'If necessary' instead of 'if it is necessary'.", "If necessary بدل if it is necessary."],
+        ["Omar", "That is much tighter.", "ده أقصر بكتير."],
+        ["Editor", "Good. Keep it.", "تمام. خليها."]
+      ],
+      "vocab": [
+        ["ellipsis", "حذف", "n", "Ellipsis removes repeated words."],
+        ["substitute", "يستبدل", "v", "Substitute one for do."],
+        ["repetition", "تكرار", "n", "Cut the repetition."],
+        ["omit", "يحذف", "v", "Omit the second verb."],
+        ["auxiliary", "فعل مساعد", "n", "Keep the auxiliary, drop the rest."],
+        ["concise", "موجز", "adj", "The text is now concise."],
+        ["tighten", "يقصر / يشد", "v", "Tighten this paragraph."],
+        ["so do", "وكذلك", "phrase", "The findings agree, and so do the interviews."]
+      ],
+      "grammar": {
+        "title": { "ar": "الحذف (ellipsis) والاستبدال (substitution)", "en": "Ellipsis and substitution" },
+        "ar": "الحذف: بنشيل الكلمات المكررة: If necessary (بدل if it is necessary).\nالاستبدال: one / do / so / not بدل التكرار: I think so. / So do the findings. / I hope not.",
+        "en": "Ellipsis omits words that the listener can recover from context: If necessary, we will extend the deadline. (not if it is necessary) / She can swim and so can he.\nSubstitution replaces a repeated element: one for a noun (the cheaper one), do for a verb phrase (they do), so for a clause (I think so), not for a negative clause (I hope not).\nAfter auxiliaries, the main verb is dropped: She has finished, and he has too.\nIn formal writing, ellipsis is used carefully; in speech it is everywhere. Overusing it in a report can make the text feel abrupt.",
+        "table": [
+          ["الأداة", "المثال", "بدل"],
+          ["حذف", "If necessary, ...", "if it is necessary"],
+          ["one", "the cheaper one", "the cheaper option"],
+          ["do", "they do", "they show the same"],
+          ["so / not", "I think so. / I hope not.", "the whole clause"]
+        ],
+        "examples": [
+          ["If necessary, we will extend the deadline.", "لو لازم، هنمدد الموعد."],
+          ["The findings support the theory, and so do the interviews.", "النتائج بتدعم النظرية، وكذلك المقابلات."],
+          ["I hope not, but I am not sure.", "أتمنى لا، بس مش متأكد."]
+        ],
+        "tips": [
+          { "ar": "الحذف مسموح بس لو الكلمة المحذوفة واضحة من السياق. لو فيه احتمال لبس، اكتبها.", "en": "Ellipsis only when the missing words are unambiguous." }
+        ]
+      },
+      "questions": [
+        ["I think ___. (بدل: I think the results will improve)", ["so", "it", "that", "this"], 0, "الاستبدال بـ so للجملة.", "so substitutes a clause."],
+        ["___ necessary, we will extend the deadline.", ["If", "When", "Unless", "Although"], 0, "حذف: If necessary.", "Ellipsis: If necessary."],
+        ["The findings support the theory, and ___ do the interviews.", ["so", "too", "either", "neither"], 0, "so do = وكذلك.", "so do."],
+        ["I hope ___. (بدل: I hope it will not rain)", ["not", "no", "none", "never"], 0, "الاستبدال بـ not للنفي.", "not for negative clauses."],
+        ["She chose the cheaper option, and I chose the ___.", ["expensive one", "expensive", "more expensive", "expensively"], 0, "one بدل الاسم المكرر.", "one replaces the noun."],
+        ["Will he come? I ___ so.", ["think", "am think", "thinking", "thinks"], 0, "I think so.", "I think so."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل فيها تكرار، وبعدين اكتب نسخة مقصرة بالحذف والاستبدال.", "en": "Write 3 repetitive sentences, then a tighter version using ellipsis and substitution." },
+          "hint": { "ar": "one / do / so / not / If necessary", "en": "one / do / so / not / If necessary" },
+          "sample": "Long: The results show growth and the interviews show growth. The cheap option is good and the expensive option is good. If it is necessary, we will extend. Tight: The results show growth, and so do the interviews. Both options are good; the cheaper one is safer. If necessary, we will extend."
+        },
+        {
+          "prompt": { "ar": "اكتب رد قصير على سؤالين باستخدام so / not.", "en": "Write short replies to two questions using so and not." },
+          "hint": { "ar": "I think so. / I hope not.", "en": "I think so. / I hope not." },
+          "sample": "Will the report be ready on Thursday? I think so. Will we need to work at the weekend? I hope not."
+        }
+      ]
+    },
+    {
+      "id": "c2-u3",
+      "title": { "ar": "مستوى اللغة والتورية", "en": "Register and irony" },
+      "sub": { "ar": "تختار المستوى المناسب وتفهم التورية", "en": "Choosing the right register and reading irony" },
+      "situation": {
+        "ar": "محرر بيراجع مراجعة كتبها عمر لمجلة. المراجعة فيها سخرية مش واضحة، والمحرر بيشرحله إزاي التخفيف (understatement) بيشتغل أحسن من السخرية في الطباعة.",
+        "en": "An editor reviews Omar's magazine piece. The sarcasm does not read clearly in print, and the editor explains why understatement works better."
+      },
+      "dialogue": [
+        ["Editor", "This review is too sarcastic for a formal magazine.", "المراجعة دي ساخرة أكتر من اللازم لمجلة رسمية."],
+        ["Omar", "I wanted a little irony: 'a truly unforgettable experience'.", "كنت عايز شوية تورية: تجربة لا تنسى بجد."],
+        ["Editor", "In print it reads as sincere.", "في الطباعة بتتقري كأنها صادقة."],
+        ["Omar", "So understatement works better than sarcasm here.", "يعني التخفيف بيشتغل أحسن من السخرية هنا."],
+        ["Editor", "Exactly. 'Not bad at all' says more.", "بالظبط. Not bad at all بتقول أكتر."],
+        ["Omar", "I will adjust the register.", "هعدل المستوى اللغوي."],
+        ["Editor", "Good.", "تمام."]
+      ],
+      "vocab": [
+        ["register", "مستوى اللغة", "n", "Adjust the register for the magazine."],
+        ["irony", "تورية", "n", "The irony is not clear in print."],
+        ["sarcasm", "سخرية لاذعة", "n", "Sarcasm is too strong here."],
+        ["understatement", "تخفيف", "n", "Understatement works better."],
+        ["sincere", "صادق", "adj", "In print it reads as sincere."],
+        ["tone", "نبرة", "n", "The tone is too casual."],
+        ["nuance", "فرق دقيق", "n", "The nuance is lost."],
+        ["appropriate", "مناسب", "adj", "Is this appropriate for the audience?"]
+      ],
+      "grammar": {
+        "title": { "ar": "المستوى اللغوي والتخفيف والتورية", "en": "Register, understatement and irony" },
+        "ar": "مستوى اللغة بيتحدد بالجمهور: رسمي، صحفي، عامي.\nالتخفيف (understatement): Not bad at all = كويس جدًا.\nالسخرية محتاجة إشارة واضحة، وإلا بتتقري كأنها صدق.",
+        "en": "Register is the fit between language and audience. Formal: We regret to inform you. Journalistic: neutral, concrete, active. Conversational: contractions, phrasal verbs.\nUnderstatement (litotes) says less than you mean: Not bad at all (= very good) / That is not the worst idea (= it is a good idea).\nIrony says the opposite of what is meant and needs a signal: context, a shift in register, or an overstated adjective. Without the signal, print reads it as sincere.\nHyperbole is the opposite move: I could eat a horse.\nIn professional writing, understatement usually travels better than sarcasm.",
+        "table": [
+          ["المستوى", "مثال", "المكان"],
+          ["رسمي", "We regret to inform you ...", "خطاب، تقرير"],
+          ["صحفي", "Costs fell 6 percent last quarter.", "مقال"],
+          ["عامي", "It's a bummer.", "كلام عادي"],
+          ["تخفيف", "Not bad at all.", "مراجعة، تعليق"]
+        ],
+        "examples": [
+          ["Not bad at all, considering the budget.", "مش وحش خالص بالنظر للميزانية."],
+          ["That is not the worst idea I have heard today.", "دي مش أسوأ فكرة سمعتها النهارده."],
+          ["We regret to inform you that the order was delayed.", "للأسف نبلغكم إن الطلب اتأخر."]
+        ],
+        "tips": [
+          { "ar": "التورية في الكتابة محتاجة سياق. لو مش متأكد إن القارئ هيفهمها، اكتبها بشكل أوضح أو استخدم التخفيف.", "en": "Irony needs context; understatement is safer." }
+        ]
+      },
+      "questions": [
+        ["Not bad at all is an example of ___.", ["understatement", "hyperbole", "passive voice", "reported speech"], 0, "تخفيف: بتقول أقل من اللي تقصده.", "Understatement."],
+        ["The register of an academic paper should be ___.", ["formal", "casual", "sarcastic", "slangy"], 0, "الأكاديمي رسمي.", "Formal."],
+        ["In writing, irony often needs ___ to be understood.", ["context", "a comma", "capital letters", "a question mark"], 0, "التورية محتاجة سياق.", "Context signals irony."],
+        ["Choose the most formal option.", ["We regret to inform you ...", "Sorry, bad news ...", "Guess what happened ...", "It's a bummer ..."], 0, "الأكثر رسمية: We regret to inform you.", "The most formal."],
+        ["His comment was ___; he meant the opposite.", ["ironic", "literal", "neutral", "factual"], 0, "قال العكس: ironic.", "Opposite meaning: ironic."],
+        ["I could eat a horse is an example of ___.", ["hyperbole", "litotes", "ellipsis", "passive"], 0, "مبالغة: hyperbole.", "Hyperbole."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب جملة ساخرة عن مطعم سيء، وبعدها نفس المعنى بأسلوب رسمي.", "en": "Write a sarcastic sentence about a bad restaurant, then the same meaning in a formal register." },
+          "hint": { "ar": "رسمي: The service did not meet expectations.", "en": "Formal: The service did not meet expectations." },
+          "sample": "Sarcastic: A truly unforgettable evening, if you enjoy waiting two hours for cold soup. Formal: The service did not meet expectations, and the food arrived cold after a long delay."
+        },
+        {
+          "prompt": { "ar": "اكتب 3 جمل تخفيف (understatement) عن حاجات حصلت لك.", "en": "Write 3 understatements about things that happened to you." },
+          "hint": { "ar": "Not bad at all. / That was not the easiest day.", "en": "Not bad at all. / That was not the easiest day." },
+          "sample": "The exam was not the easiest I have taken. The traffic this morning was not exactly light. All in all, not a bad day."
+        }
+      ]
+    },
+    {
+      "id": "c2-u4",
+      "title": { "ar": "بنى نادرة", "en": "Rare structures" },
+      "sub": { "ar": "جمل اسم الفاعل والقلب والتركيب المطلق", "en": "Participle clauses, inversion and absolute constructions" },
+      "situation": {
+        "ar": "عمر بيصقل افتتاحية مقال. المحرر بيقترح عليه جملة اسم فاعل، بعدين قلب، ويحذره من بنية قديمة مش مناسبة للنص الحديث.",
+        "en": "Omar is polishing the opening of an essay. The editor suggests a participle clause, then inversion, and warns him off an archaic construction."
+      },
+      "dialogue": [
+        ["Editor", "Your opening needs weight. Try a participle clause.", "الافتتاحية محتاجة ثقل. جرب جملة اسم فاعل."],
+        ["Omar", "Having reviewed the data, we conclude that ...", "بعد مراجعة الداتا، نستنتج إن ..."],
+        ["Editor", "Better. Now front the object for emphasis.", "أحسن. دلوقتي قدم المفعول للتركيز."],
+        ["Omar", "Such results we had never seen.", "نتائج زي دي عمرنا ما شفناها."],
+        ["Editor", "Hmm, that is archaic. Use inversion instead.", "همم، ده قديم. استخدم القلب."],
+        ["Omar", "Never had we seen such results.", "عمرنا ما شفنا نتائج زي دي."],
+        ["Editor", "Now it lands.", "دلوقتي بقت قوية."]
+      ],
+      "vocab": [
+        ["participle clause", "جملة اسم الفاعل", "n", "Having reviewed the data, we conclude ..."],
+        ["fronting", "تقديم", "n", "Fronting the object adds emphasis."],
+        ["archaic", "قديم / مهجور", "adj", "That structure is archaic."],
+        ["emphasis", "تركيز", "n", "Use inversion for emphasis."],
+        ["absolute construction", "تركيب مطلق", "n", "The data having been reviewed, we moved on."],
+        ["inversion", "قلب", "n", "Never had we seen such results."],
+        ["clause", "جملة", "n", "A participle clause can replace a full clause."],
+        ["polish", "يصقل", "v", "Polish the opening paragraph."]
+      ],
+      "grammar": {
+        "title": { "ar": "جمل اسم الفاعل والقلب والتركيب المطلق", "en": "Participle clauses, inversion and absolute constructions" },
+        "ar": "البنى النادرة:\nجمل اسم الفاعل: Having reviewed the data, we conclude ...\nتقديم المفعول للتركيز.\nالقلب بعد الظروف المنفية: Never had we seen such results.\nالتركيب المطلق: The data having been reviewed, we moved to the next stage.",
+        "en": "Participle clauses replace a full clause and tighten formal prose: Having reviewed the data, we conclude that ... (active perfect participle) / The data having been reviewed, we moved on. (absolute construction, with its own subject)\nInversion after a negative adverbial is emphatic and formal: Never had we seen such results. / Not until Friday did we receive the figures.\nFronting moves an element to the start for emphasis, but fronting an object before subject-verb order (Such results we had never seen) now reads as archaic or poetic.\nThese structures are powerful in small doses. One per page is usually enough.",
+        "table": [
+          ["البنية", "المثال", "ملاحظة"],
+          ["perfect participle", "Having reviewed the data, we conclude ...", "نفس الفاعل"],
+          ["absolute construction", "The data having been reviewed, we moved on.", "فاعل مختلف"],
+          ["inversion", "Never had we seen such results.", "بعد ظرف منفي"],
+          ["fronting", "Such results we had never seen.", "قديمة، تُستخدم بحذر"]
+        ],
+        "examples": [
+          ["Having finished the report, she sent it to the board.", "بعد ما خلصت التقرير، بعتته للمجلس."],
+          ["Not until Friday did we receive the figures.", "مش قبل الجمعة استلمنا الأرقام."],
+          ["The meeting having ended, everyone left quickly.", "بعد ما الاجتماع خلص، الكل مشي بسرعة."]
+        ],
+        "tips": [
+          { "ar": "لو الفاعل في جملة اسم الفاعل مختلف عن الفاعل الأساسي، لازم تحدد فاعل الجملة الأول (absolute construction)، وإلا الجملة تبقى غلط.", "en": "Different subjects require an absolute construction." }
+        ]
+      },
+      "questions": [
+        ["___ reviewed the data, we conclude that ...", ["Having", "Have", "Had", "Being"], 0, "perfect participle: Having reviewed.", "Having + p.p."],
+        ["Never ___ we seen such results.", ["had", "have", "did", "has"], 0, "القلب بعد never: had we seen.", "Inversion: had we seen."],
+        ["The data ___ reviewed, we moved to the next stage.", ["having been", "have been", "has been", "being been"], 0, "التركيب المطلق: having been reviewed.", "Absolute construction."],
+        ["___ the report, she noticed an error.", ["Reading", "Read", "To read", "Reads"], 0, "جملة اسم فاعل: Reading the report.", "Participle clause."],
+        ["Which structure reads as archaic in modern formal writing?", ["Such results we had never seen.", "Never had we seen such results.", "Having reviewed the data, ...", "The data having been reviewed, ..."], 0, "تقديم المفعول بهذا الشكل قديم.", "Fronted object is archaic."],
+        ["Not until Friday ___ the results.", ["did we receive", "we received", "we did receive", "received we"], 0, "القلب بعد not until: did we receive.", "Inversion after not until."]
+      ],
+      "writing": [
+        {
+          "prompt": { "ar": "اكتب 3 جمل: جملة اسم فاعل، تركيب مطلق، وقلب بعد ظرف منفي.", "en": "Write 3 sentences: a participle clause, an absolute construction, and inversion after a negative adverbial." },
+          "hint": { "ar": "Having ... / The ... having been ... / Never ...", "en": "Having ... / The ... having been ... / Never ..." },
+          "sample": "Having checked every figure twice, I sent the report to the board. The meeting having ended, we walked back to the office. Never had the team worked so quickly."
+        },
+        {
+          "prompt": { "ar": "خذ جملتين عاديتين وحولهما لبنية نادرة واحدة على الأقل.", "en": "Take two ordinary sentences and rewrite them with at least one rare structure." },
+          "hint": { "ar": "Having ... / Not until ... did ...", "en": "Having ... / Not until ... did ..." },
+          "sample": "Ordinary: We finished the analysis and then we wrote the summary. Rare: Having finished the analysis, we wrote the summary. Ordinary: We only understood the problem on Monday. Rare: Not until Monday did we understand the problem."
+        }
+      ]
+    }
+  ]
+}

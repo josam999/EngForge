@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "questions": [
+    ["___ am from Egypt.", ["I", "You", "He", "She"], 0, "مع am بنستخدم I.", "am goes with I.", "starter"],
+    ["This is ___ apple.", ["a", "an", "the", "two"], 1, "apple بتبدأ بصوت متحرك: an.", "apple takes an.", "starter"],
+    ["What time ___ it?", ["is", "are", "am", "be"], 0, "it معاها is.", "it takes is.", "starter"],
+    ["___ are students.", ["I", "He", "We", "She"], 2, "are مع we / they / you.", "are goes with we.", "starter"],
+
+    ["She ___ to work every day.", ["go", "goes", "going", "gone"], 1, "she + الفعل + s.", "she + verb-s.", "a1"],
+    ["___ the flight leave at ten?", ["Do", "Does", "Is", "Are"], 1, "the flight = it، فالسؤال بـ does.", "it takes does.", "a1"],
+    ["I would like ___ water, please.", ["any", "some", "a", "many"], 1, "الطلب المؤدب: some.", "Offers and requests: some.", "a1"],
+    ["You ___ rest today. You look tired.", ["should", "should to", "are should", "do should"], 0, "النصيحة: should + فعل.", "Advice: should + base.", "a1"],
+
+    ["I ___ ten flats last week.", ["visit", "visited", "visiting", "visits"], 1, "last week = ماضي بسيط.", "last week = past simple.", "a2"],
+    ["While I ___ for the bus, it started to rain.", ["wait", "waited", "was waiting", "am waiting"], 2, "بعد while ماضي مستمر.", "while + past continuous.", "a2"],
+    ["First class is the ___ comfortable option.", ["more", "most", "much", "many"], 1, "التفضيل: the most comfortable.", "Superlative: the most.", "a2"],
+    ["I ___ going to study Power BI next month.", ["am", "is", "are", "do"], 0, "I am going to.", "I am going to.", "a2"],
+
+    ["The air conditioning ___ worked since last night.", ["hasn't", "didn't", "don't", "isn't"], 0, "since = مضارع تام.", "since = present perfect.", "b1"],
+    ["If the weather ___ good, we will go to Dahab.", ["is", "will be", "was", "be"], 0, "بعد if مضارع بسيط.", "After if: present simple.", "b1"],
+    ["If I ___ more time, I would check everything.", ["have", "had", "will have", "having"], 1, "شرط تاني: if + ماضي بسيط.", "Second conditional: past simple.", "b1"],
+    ["The order ___ placed three weeks ago.", ["was", "were", "is", "has"], 0, "ماضي مجهول: was placed.", "Past passive: was placed.", "b1"],
+
+    ["If we had known, we ___ asked earlier.", ["would have", "would", "had", "will have"], 0, "شرط تالت: would have + تصريف تالت.", "Third conditional.", "b2"],
+    ["I ___ been using SQL for four years.", ["have", "has", "am", "was"], 0, "I have been + ing.", "I have been.", "b2"],
+    ["Most people ___ work from home say they are more productive.", ["which", "who", "where", "whose"], 1, "who للناس.", "who for people.", "b2"],
+    ["It ___ be a system error. I am not sure.", ["must", "may", "can't", "should"], 1, "مش متأكد: may.", "Not sure: may.", "b2"],
+
+    ["Rarely ___ we seen such a strong quarter.", ["have", "has", "did", "do"], 0, "القلب بعد rarely: have we seen.", "Inversion: have we seen.", "c1"],
+    ["It is recommended that the budget ___ increased.", ["be", "is", "will be", "was"], 0, "subjunctive بعد recommend that.", "Subjunctive: be.", "c1"],
+
+    ["Never ___ we seen such results.", ["had", "have", "did", "has"], 0, "القلب بعد never: had we seen.", "Inversion: had we seen.", "c2"],
+    ["By Friday, they ___ finished the report.", ["will have", "will", "have", "would have"], 0, "مستقبل تام: will have + تصريف تالت.", "Future perfect.", "c2"]
+  ]
+}
