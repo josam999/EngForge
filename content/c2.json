@@ -1,280 +1,2548 @@
 {
-  "id": "c2",
-  "code": "C2",
-  "title": { "ar": "الإتقان", "en": "Mastery" },
-  "desc": { "ar": "الفروق الدقيقة بين الأزمنة، الحذف والاستبدال، مستوى اللغة والتورية، والبنى النادرة. ده مستوى القارئ والكاتب المحترف.", "en": "Tense nuance, ellipsis and substitution, register and irony, and rare structures. The level of a confident reader and writer." },
-  "units": [
+ "id": "c2",
+ "code": "C2",
+ "title": {
+  "ar": "الإتقان",
+  "en": "Mastery"
+ },
+ "desc": {
+  "ar": "الفروق الدقيقة بين الأزمنة، الحذف والاستبدال، مستوى اللغة والتورية، والبنى النادرة. ده مستوى القارئ والكاتب المحترف.",
+  "en": "Tense nuance, ellipsis and substitution, register and irony, and rare structures. The level of a confident reader and writer."
+ },
+ "units": [
+  {
+   "id": "c2-u1",
+   "title": {
+    "ar": "فروق دقيقة بين الأزمنة",
+    "en": "Fine tense distinctions"
+   },
+   "sub": {
+    "ar": "المضارع التاريخي، الماضي التام، والمستقبل التام",
+    "en": "Historic present, past perfect, future perfect"
+   },
+   "situation": {
+    "ar": "محرر بيراجع نص لعمر. الفقرة بتغير الزمن تلات مرات، والمحرر بيشرحله إمتى المضارع بيبقى صح وإمتى الماضي التام لازم.",
+    "en": "An editor reviews Omar's text. The paragraph shifts tense three times, and the editor explains when the historic present works and when the past perfect is required."
+   },
+   "dialogue": [
+    [
+     "Editor",
+     "This paragraph shifts tense three times.",
+     "الفقرة دي بتغير الزمن تلات مرات."
+    ],
+    [
+     "Omar",
+     "I used the present to make the scene feel immediate.",
+     "استخدمت المضارع عشان المشهد يبان مباشر."
+    ],
+    [
+     "Editor",
+     "It works here, but not with the past perfect in the next line.",
+     "ده شغال هنا، بس مش مع الماضي التام في السطر اللي بعده."
+    ],
+    [
+     "Omar",
+     "Should I keep the past perfect for what happened before?",
+     "أخلي الماضي التام للحاجة اللي حصلت قبل كده؟"
+    ],
+    [
+     "Editor",
+     "Exactly. The past perfect marks the earlier event.",
+     "بالظبط. الماضي التام بيحدد الحدث الأسبق."
+    ],
+    [
+     "Omar",
+     "And the future perfect for the closing line?",
+     "والمستقبل التام للسطر الأخير؟"
+    ],
+    [
+     "Editor",
+     "By Friday, they will have finished. Yes.",
+     "بحلول الجمعة هيكونوا خلصوا. أيوه."
+    ]
+   ],
+   "vocab": [
+    [
+     "narrative",
+     "سرد",
+     "n",
+     "The narrative shifts between tenses."
+    ],
+    [
+     "shift",
+     "يتغير / يحول",
+     "v",
+     "The paragraph shifts tense."
+    ],
+    [
+     "immediate",
+     "مباشر",
+     "adj",
+     "The present makes it feel immediate."
+    ],
+    [
+     "prior",
+     "سابق",
+     "adj",
+     "The prior event needs the past perfect."
+    ],
+    [
+     "aspect",
+     "وجه الفعل (الاستمرار والإتمام)",
+     "n",
+     "Aspect changes the meaning."
+    ],
+    [
+     "sequence",
+     "تسلسل",
+     "n",
+     "Keep the sequence clear."
+    ],
+    [
+     "frame",
+     "إطار",
+     "n",
+     "The frame is a winter evening."
+    ],
+    [
+     "closing line",
+     "السطر الأخير",
+     "n",
+     "The closing line lands well."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الوجه الزمني وتسلسل الأحداث",
+     "en": "Aspect and the sequence of events"
+    },
+    "ar": "الفروق الدقيقة:\nالمضارع التاريخي للسرد الحيوي: She walks in and sees the letter.\nالماضي التام للحدث الأسبق: When I arrived, she had already left.\nالمستقبل التام لإتمام قبل وقت: By Friday, they will have finished.\nwould للعادة في الماضي: He would walk to work every day.",
+    "en": "Aspect, not tense alone, controls how a reader experiences time.\nHistoric present: a past scene told in the present becomes vivid: She walks in and sees the letter. It works for a single scene, not for a whole narrative unless the frame is clear.\nPast perfect marks the earlier of two past events: When I arrived, she had already left. Use it only when the order would otherwise be unclear; overuse makes prose heavy.\nFuture perfect marks completion before a point in the future: By Friday, they will have finished.\nwould + base expresses repeated past behaviour, often with nostalgia: He would walk to work every day when he lived in Cairo.\nAlso: It was the first time I had seen such a thing (past perfect after first time).",
+    "table": [
+     [
+      "الشكل",
+      "المثال",
+      "الوظيفة"
+     ],
+     [
+      "مضارع تاريخي",
+      "She walks in and sees the letter.",
+      "حيوية السرد"
+     ],
+     [
+      "ماضي تام",
+      "When I arrived, she had already left.",
+      "الحدث الأسبق"
+     ],
+     [
+      "مستقبل تام",
+      "By Friday, they will have finished.",
+      "إتمام قبل وقت"
+     ],
+     [
+      "would + فعل",
+      "He would walk to work every day.",
+      "عادة في الماضي"
+     ]
+    ],
+    "examples": [
+     [
+      "It was the first time I had seen such a thing.",
+      "كانت أول مرة أشوف حاجة زي دي."
+     ],
+     [
+      "By the time we arrive, the film will have started.",
+      "لما نوصل، الفيلم هيكون بدأ."
+     ],
+     [
+      "She would sit by the window and read for hours.",
+      "كانت تقعد جنب الشباك وتقرا ساعات."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو الترتيب واضح من الكلمات (after, before)، الماضي التام مش لازم. زايدته بتتقل النص.",
+      "en": "With after/before the order is clear; the past perfect is often unnecessary."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "By Friday, they ___ finished the report.",
+     [
+      "will have",
+      "will",
+      "have",
+      "would have"
+     ],
+     0,
+     "المستقبل التام: will have + تصريف تالت.",
+     "Future perfect: will have + p.p."
+    ],
+    [
+     "When I arrived, she ___ already left.",
+     [
+      "had",
+      "has",
+      "have",
+      "was"
+     ],
+     0,
+     "الحدث الأسبق: had left.",
+     "Earlier event: had left."
+    ],
+    [
+     "He ___ walk to work every day when he lived in Cairo.",
+     [
+      "would",
+      "will",
+      "is",
+      "has"
+     ],
+     0,
+     "عادة في الماضي: would + فعل.",
+     "Past habit: would."
+    ],
+    [
+     "The historic present (She walks in...) is used to ___.",
+     [
+      "make a past scene feel immediate",
+      "describe the future",
+      "show obligation",
+      "report speech"
+     ],
+     0,
+     "المضارع التاريخي للحيوية.",
+     "It makes the scene vivid."
+    ],
+    [
+     "It was the first time I ___ such a thing.",
+     [
+      "had seen",
+      "saw",
+      "have seen",
+      "see"
+     ],
+     0,
+     "بعد first time بنستخدم الماضي التام.",
+     "first time takes past perfect."
+    ],
+    [
+     "She ___ have arrived by now; the flight landed at six.",
+     [
+      "must",
+      "would",
+      "can",
+      "should to"
+     ],
+     0,
+     "استنتاج مؤكد في الماضي: must have arrived.",
+     "Deduction: must have arrived."
+    ]
+   ],
+   "writing": [
     {
-      "id": "c2-u1",
-      "title": { "ar": "فروق دقيقة بين الأزمنة", "en": "Fine tense distinctions" },
-      "sub": { "ar": "المضارع التاريخي، الماضي التام، والمستقبل التام", "en": "Historic present, past perfect, future perfect" },
-      "situation": {
-        "ar": "محرر بيراجع نص لعمر. الفقرة بتغير الزمن تلات مرات، والمحرر بيشرحله إمتى المضارع بيبقى صح وإمتى الماضي التام لازم.",
-        "en": "An editor reviews Omar's text. The paragraph shifts tense three times, and the editor explains when the historic present works and when the past perfect is required."
-      },
-      "dialogue": [
-        ["Editor", "This paragraph shifts tense three times.", "الفقرة دي بتغير الزمن تلات مرات."],
-        ["Omar", "I used the present to make the scene feel immediate.", "استخدمت المضارع عشان المشهد يبان مباشر."],
-        ["Editor", "It works here, but not with the past perfect in the next line.", "ده شغال هنا، بس مش مع الماضي التام في السطر اللي بعده."],
-        ["Omar", "Should I keep the past perfect for what happened before?", "أخلي الماضي التام للحاجة اللي حصلت قبل كده؟"],
-        ["Editor", "Exactly. The past perfect marks the earlier event.", "بالظبط. الماضي التام بيحدد الحدث الأسبق."],
-        ["Omar", "And the future perfect for the closing line?", "والمستقبل التام للسطر الأخير؟"],
-        ["Editor", "By Friday, they will have finished. Yes.", "بحلول الجمعة هيكونوا خلصوا. أيوه."]
-      ],
-      "vocab": [
-        ["narrative", "سرد", "n", "The narrative shifts between tenses."],
-        ["shift", "يتغير / يحول", "v", "The paragraph shifts tense."],
-        ["immediate", "مباشر", "adj", "The present makes it feel immediate."],
-        ["prior", "سابق", "adj", "The prior event needs the past perfect."],
-        ["aspect", "وجه الفعل (الاستمرار والإتمام)", "n", "Aspect changes the meaning."],
-        ["sequence", "تسلسل", "n", "Keep the sequence clear."],
-        ["frame", "إطار", "n", "The frame is a winter evening."],
-        ["closing line", "السطر الأخير", "n", "The closing line lands well."]
-      ],
-      "grammar": {
-        "title": { "ar": "الوجه الزمني وتسلسل الأحداث", "en": "Aspect and the sequence of events" },
-        "ar": "الفروق الدقيقة:\nالمضارع التاريخي للسرد الحيوي: She walks in and sees the letter.\nالماضي التام للحدث الأسبق: When I arrived, she had already left.\nالمستقبل التام لإتمام قبل وقت: By Friday, they will have finished.\nwould للعادة في الماضي: He would walk to work every day.",
-        "en": "Aspect, not tense alone, controls how a reader experiences time.\nHistoric present: a past scene told in the present becomes vivid: She walks in and sees the letter. It works for a single scene, not for a whole narrative unless the frame is clear.\nPast perfect marks the earlier of two past events: When I arrived, she had already left. Use it only when the order would otherwise be unclear; overuse makes prose heavy.\nFuture perfect marks completion before a point in the future: By Friday, they will have finished.\nwould + base expresses repeated past behaviour, often with nostalgia: He would walk to work every day when he lived in Cairo.\nAlso: It was the first time I had seen such a thing (past perfect after first time).",
-        "table": [
-          ["الشكل", "المثال", "الوظيفة"],
-          ["مضارع تاريخي", "She walks in and sees the letter.", "حيوية السرد"],
-          ["ماضي تام", "When I arrived, she had already left.", "الحدث الأسبق"],
-          ["مستقبل تام", "By Friday, they will have finished.", "إتمام قبل وقت"],
-          ["would + فعل", "He would walk to work every day.", "عادة في الماضي"]
-        ],
-        "examples": [
-          ["It was the first time I had seen such a thing.", "كانت أول مرة أشوف حاجة زي دي."],
-          ["By the time we arrive, the film will have started.", "لما نوصل، الفيلم هيكون بدأ."],
-          ["She would sit by the window and read for hours.", "كانت تقعد جنب الشباك وتقرا ساعات."]
-        ],
-        "tips": [
-          { "ar": "لو الترتيب واضح من الكلمات (after, before)، الماضي التام مش لازم. زايدته بتتقل النص.", "en": "With after/before the order is clear; the past perfect is often unnecessary." }
-        ]
-      },
-      "questions": [
-        ["By Friday, they ___ finished the report.", ["will have", "will", "have", "would have"], 0, "المستقبل التام: will have + تصريف تالت.", "Future perfect: will have + p.p."],
-        ["When I arrived, she ___ already left.", ["had", "has", "have", "was"], 0, "الحدث الأسبق: had left.", "Earlier event: had left."],
-        ["He ___ walk to work every day when he lived in Cairo.", ["would", "will", "is", "has"], 0, "عادة في الماضي: would + فعل.", "Past habit: would."],
-        ["The historic present (She walks in...) is used to ___.", ["make a past scene feel immediate", "describe the future", "show obligation", "report speech"], 0, "المضارع التاريخي للحيوية.", "It makes the scene vivid."],
-        ["It was the first time I ___ such a thing.", ["had seen", "saw", "have seen", "see"], 0, "بعد first time بنستخدم الماضي التام.", "first time takes past perfect."],
-        ["She ___ have arrived by now; the flight landed at six.", ["must", "would", "can", "should to"], 0, "استنتاج مؤكد في الماضي: must have arrived.", "Deduction: must have arrived."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل: ماضي تام، مستقبل تام، و would للعادة.", "en": "Write 3 sentences: one past perfect, one future perfect, one would-habit." },
-          "hint": { "ar": "had + p.p. / will have + p.p. / would + base", "en": "had + p.p. / will have + p.p. / would + base" },
-          "sample": "When I opened the report, I realised I had sent the wrong file. By Sunday, we will have finished the whole analysis. As a child, I would read for hours on the balcony."
-        },
-        {
-          "prompt": { "ar": "اكتب فقرة قصيرة (3 جمل) بمضارع تاريخي لمشهد من يومك.", "en": "Write a short paragraph (3 sentences) in the historic present about a moment from your day." },
-          "hint": { "ar": "She walks in ... / I open the laptop ...", "en": "She walks in ... / I open the laptop ..." },
-          "sample": "The phone rings at seven. I pick it up and hear my manager's voice. She says the meeting starts in ten minutes."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب 3 جمل: ماضي تام، مستقبل تام، و would للعادة.",
+      "en": "Write 3 sentences: one past perfect, one future perfect, one would-habit."
+     },
+     "hint": {
+      "ar": "had + p.p. / will have + p.p. / would + base",
+      "en": "had + p.p. / will have + p.p. / would + base"
+     },
+     "sample": "When I opened the report, I realised I had sent the wrong file. By Sunday, we will have finished the whole analysis. As a child, I would read for hours on the balcony."
     },
     {
-      "id": "c2-u2",
-      "title": { "ar": "الحذف والاستبدال", "en": "Ellipsis and substitution" },
-      "sub": { "ar": "تقصر الجملة من غير ما تخسر المعنى", "en": "Shortening sentences without losing meaning" },
-      "situation": {
-        "ar": "محرر بيعدل نص عمر. الجمل بتكرر نفس الكلمات، وهو بيعلمه إزاي يشيل المكرر ويستبدله من غير ما المعنى يضيع.",
-        "en": "An editor is tightening Omar's text. Sentences repeat the same words, and he shows him how to cut and substitute without losing meaning."
-      },
-      "dialogue": [
-        ["Editor", "This repeats 'the results'. Can we substitute?", "ده بيكرر the results. نقدر نستبدلها؟"],
-        ["Omar", "I could write 'they do', or 'so do the findings'.", "أقدر أكتب they do، أو so do the findings."],
-        ["Editor", "And this sentence? 'I think so' is enough.", "والجملة دي؟ I think so كفاية."],
-        ["Omar", "Right, we can drop the repeated verb after 'if'.", "صح، نقدر نحذف الفعل المكرر بعد if."],
-        ["Editor", "'If necessary' instead of 'if it is necessary'.", "If necessary بدل if it is necessary."],
-        ["Omar", "That is much tighter.", "ده أقصر بكتير."],
-        ["Editor", "Good. Keep it.", "تمام. خليها."]
-      ],
-      "vocab": [
-        ["ellipsis", "حذف", "n", "Ellipsis removes repeated words."],
-        ["substitute", "يستبدل", "v", "Substitute one for do."],
-        ["repetition", "تكرار", "n", "Cut the repetition."],
-        ["omit", "يحذف", "v", "Omit the second verb."],
-        ["auxiliary", "فعل مساعد", "n", "Keep the auxiliary, drop the rest."],
-        ["concise", "موجز", "adj", "The text is now concise."],
-        ["tighten", "يقصر / يشد", "v", "Tighten this paragraph."],
-        ["so do", "وكذلك", "phrase", "The findings agree, and so do the interviews."]
-      ],
-      "grammar": {
-        "title": { "ar": "الحذف (ellipsis) والاستبدال (substitution)", "en": "Ellipsis and substitution" },
-        "ar": "الحذف: بنشيل الكلمات المكررة: If necessary (بدل if it is necessary).\nالاستبدال: one / do / so / not بدل التكرار: I think so. / So do the findings. / I hope not.",
-        "en": "Ellipsis omits words that the listener can recover from context: If necessary, we will extend the deadline. (not if it is necessary) / She can swim and so can he.\nSubstitution replaces a repeated element: one for a noun (the cheaper one), do for a verb phrase (they do), so for a clause (I think so), not for a negative clause (I hope not).\nAfter auxiliaries, the main verb is dropped: She has finished, and he has too.\nIn formal writing, ellipsis is used carefully; in speech it is everywhere. Overusing it in a report can make the text feel abrupt.",
-        "table": [
-          ["الأداة", "المثال", "بدل"],
-          ["حذف", "If necessary, ...", "if it is necessary"],
-          ["one", "the cheaper one", "the cheaper option"],
-          ["do", "they do", "they show the same"],
-          ["so / not", "I think so. / I hope not.", "the whole clause"]
-        ],
-        "examples": [
-          ["If necessary, we will extend the deadline.", "لو لازم، هنمدد الموعد."],
-          ["The findings support the theory, and so do the interviews.", "النتائج بتدعم النظرية، وكذلك المقابلات."],
-          ["I hope not, but I am not sure.", "أتمنى لا، بس مش متأكد."]
-        ],
-        "tips": [
-          { "ar": "الحذف مسموح بس لو الكلمة المحذوفة واضحة من السياق. لو فيه احتمال لبس، اكتبها.", "en": "Ellipsis only when the missing words are unambiguous." }
-        ]
-      },
-      "questions": [
-        ["I think ___. (بدل: I think the results will improve)", ["so", "it", "that", "this"], 0, "الاستبدال بـ so للجملة.", "so substitutes a clause."],
-        ["___ necessary, we will extend the deadline.", ["If", "When", "Unless", "Although"], 0, "حذف: If necessary.", "Ellipsis: If necessary."],
-        ["The findings support the theory, and ___ do the interviews.", ["so", "too", "either", "neither"], 0, "so do = وكذلك.", "so do."],
-        ["I hope ___. (بدل: I hope it will not rain)", ["not", "no", "none", "never"], 0, "الاستبدال بـ not للنفي.", "not for negative clauses."],
-        ["She chose the cheaper option, and I chose the ___.", ["expensive one", "expensive", "more expensive", "expensively"], 0, "one بدل الاسم المكرر.", "one replaces the noun."],
-        ["Will he come? I ___ so.", ["think", "am think", "thinking", "thinks"], 0, "I think so.", "I think so."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل فيها تكرار، وبعدين اكتب نسخة مقصرة بالحذف والاستبدال.", "en": "Write 3 repetitive sentences, then a tighter version using ellipsis and substitution." },
-          "hint": { "ar": "one / do / so / not / If necessary", "en": "one / do / so / not / If necessary" },
-          "sample": "Long: The results show growth and the interviews show growth. The cheap option is good and the expensive option is good. If it is necessary, we will extend. Tight: The results show growth, and so do the interviews. Both options are good; the cheaper one is safer. If necessary, we will extend."
-        },
-        {
-          "prompt": { "ar": "اكتب رد قصير على سؤالين باستخدام so / not.", "en": "Write short replies to two questions using so and not." },
-          "hint": { "ar": "I think so. / I hope not.", "en": "I think so. / I hope not." },
-          "sample": "Will the report be ready on Thursday? I think so. Will we need to work at the weekend? I hope not."
-        }
-      ]
-    },
-    {
-      "id": "c2-u3",
-      "title": { "ar": "مستوى اللغة والتورية", "en": "Register and irony" },
-      "sub": { "ar": "تختار المستوى المناسب وتفهم التورية", "en": "Choosing the right register and reading irony" },
-      "situation": {
-        "ar": "محرر بيراجع مراجعة كتبها عمر لمجلة. المراجعة فيها سخرية مش واضحة، والمحرر بيشرحله إزاي التخفيف (understatement) بيشتغل أحسن من السخرية في الطباعة.",
-        "en": "An editor reviews Omar's magazine piece. The sarcasm does not read clearly in print, and the editor explains why understatement works better."
-      },
-      "dialogue": [
-        ["Editor", "This review is too sarcastic for a formal magazine.", "المراجعة دي ساخرة أكتر من اللازم لمجلة رسمية."],
-        ["Omar", "I wanted a little irony: 'a truly unforgettable experience'.", "كنت عايز شوية تورية: تجربة لا تنسى بجد."],
-        ["Editor", "In print it reads as sincere.", "في الطباعة بتتقري كأنها صادقة."],
-        ["Omar", "So understatement works better than sarcasm here.", "يعني التخفيف بيشتغل أحسن من السخرية هنا."],
-        ["Editor", "Exactly. 'Not bad at all' says more.", "بالظبط. Not bad at all بتقول أكتر."],
-        ["Omar", "I will adjust the register.", "هعدل المستوى اللغوي."],
-        ["Editor", "Good.", "تمام."]
-      ],
-      "vocab": [
-        ["register", "مستوى اللغة", "n", "Adjust the register for the magazine."],
-        ["irony", "تورية", "n", "The irony is not clear in print."],
-        ["sarcasm", "سخرية لاذعة", "n", "Sarcasm is too strong here."],
-        ["understatement", "تخفيف", "n", "Understatement works better."],
-        ["sincere", "صادق", "adj", "In print it reads as sincere."],
-        ["tone", "نبرة", "n", "The tone is too casual."],
-        ["nuance", "فرق دقيق", "n", "The nuance is lost."],
-        ["appropriate", "مناسب", "adj", "Is this appropriate for the audience?"]
-      ],
-      "grammar": {
-        "title": { "ar": "المستوى اللغوي والتخفيف والتورية", "en": "Register, understatement and irony" },
-        "ar": "مستوى اللغة بيتحدد بالجمهور: رسمي، صحفي، عامي.\nالتخفيف (understatement): Not bad at all = كويس جدًا.\nالسخرية محتاجة إشارة واضحة، وإلا بتتقري كأنها صدق.",
-        "en": "Register is the fit between language and audience. Formal: We regret to inform you. Journalistic: neutral, concrete, active. Conversational: contractions, phrasal verbs.\nUnderstatement (litotes) says less than you mean: Not bad at all (= very good) / That is not the worst idea (= it is a good idea).\nIrony says the opposite of what is meant and needs a signal: context, a shift in register, or an overstated adjective. Without the signal, print reads it as sincere.\nHyperbole is the opposite move: I could eat a horse.\nIn professional writing, understatement usually travels better than sarcasm.",
-        "table": [
-          ["المستوى", "مثال", "المكان"],
-          ["رسمي", "We regret to inform you ...", "خطاب، تقرير"],
-          ["صحفي", "Costs fell 6 percent last quarter.", "مقال"],
-          ["عامي", "It's a bummer.", "كلام عادي"],
-          ["تخفيف", "Not bad at all.", "مراجعة، تعليق"]
-        ],
-        "examples": [
-          ["Not bad at all, considering the budget.", "مش وحش خالص بالنظر للميزانية."],
-          ["That is not the worst idea I have heard today.", "دي مش أسوأ فكرة سمعتها النهارده."],
-          ["We regret to inform you that the order was delayed.", "للأسف نبلغكم إن الطلب اتأخر."]
-        ],
-        "tips": [
-          { "ar": "التورية في الكتابة محتاجة سياق. لو مش متأكد إن القارئ هيفهمها، اكتبها بشكل أوضح أو استخدم التخفيف.", "en": "Irony needs context; understatement is safer." }
-        ]
-      },
-      "questions": [
-        ["Not bad at all is an example of ___.", ["understatement", "hyperbole", "passive voice", "reported speech"], 0, "تخفيف: بتقول أقل من اللي تقصده.", "Understatement."],
-        ["The register of an academic paper should be ___.", ["formal", "casual", "sarcastic", "slangy"], 0, "الأكاديمي رسمي.", "Formal."],
-        ["In writing, irony often needs ___ to be understood.", ["context", "a comma", "capital letters", "a question mark"], 0, "التورية محتاجة سياق.", "Context signals irony."],
-        ["Choose the most formal option.", ["We regret to inform you ...", "Sorry, bad news ...", "Guess what happened ...", "It's a bummer ..."], 0, "الأكثر رسمية: We regret to inform you.", "The most formal."],
-        ["His comment was ___; he meant the opposite.", ["ironic", "literal", "neutral", "factual"], 0, "قال العكس: ironic.", "Opposite meaning: ironic."],
-        ["I could eat a horse is an example of ___.", ["hyperbole", "litotes", "ellipsis", "passive"], 0, "مبالغة: hyperbole.", "Hyperbole."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب جملة ساخرة عن مطعم سيء، وبعدها نفس المعنى بأسلوب رسمي.", "en": "Write a sarcastic sentence about a bad restaurant, then the same meaning in a formal register." },
-          "hint": { "ar": "رسمي: The service did not meet expectations.", "en": "Formal: The service did not meet expectations." },
-          "sample": "Sarcastic: A truly unforgettable evening, if you enjoy waiting two hours for cold soup. Formal: The service did not meet expectations, and the food arrived cold after a long delay."
-        },
-        {
-          "prompt": { "ar": "اكتب 3 جمل تخفيف (understatement) عن حاجات حصلت لك.", "en": "Write 3 understatements about things that happened to you." },
-          "hint": { "ar": "Not bad at all. / That was not the easiest day.", "en": "Not bad at all. / That was not the easiest day." },
-          "sample": "The exam was not the easiest I have taken. The traffic this morning was not exactly light. All in all, not a bad day."
-        }
-      ]
-    },
-    {
-      "id": "c2-u4",
-      "title": { "ar": "بنى نادرة", "en": "Rare structures" },
-      "sub": { "ar": "جمل اسم الفاعل والقلب والتركيب المطلق", "en": "Participle clauses, inversion and absolute constructions" },
-      "situation": {
-        "ar": "عمر بيصقل افتتاحية مقال. المحرر بيقترح عليه جملة اسم فاعل، بعدين قلب، ويحذره من بنية قديمة مش مناسبة للنص الحديث.",
-        "en": "Omar is polishing the opening of an essay. The editor suggests a participle clause, then inversion, and warns him off an archaic construction."
-      },
-      "dialogue": [
-        ["Editor", "Your opening needs weight. Try a participle clause.", "الافتتاحية محتاجة ثقل. جرب جملة اسم فاعل."],
-        ["Omar", "Having reviewed the data, we conclude that ...", "بعد مراجعة الداتا، نستنتج إن ..."],
-        ["Editor", "Better. Now front the object for emphasis.", "أحسن. دلوقتي قدم المفعول للتركيز."],
-        ["Omar", "Such results we had never seen.", "نتائج زي دي عمرنا ما شفناها."],
-        ["Editor", "Hmm, that is archaic. Use inversion instead.", "همم، ده قديم. استخدم القلب."],
-        ["Omar", "Never had we seen such results.", "عمرنا ما شفنا نتائج زي دي."],
-        ["Editor", "Now it lands.", "دلوقتي بقت قوية."]
-      ],
-      "vocab": [
-        ["participle clause", "جملة اسم الفاعل", "n", "Having reviewed the data, we conclude ..."],
-        ["fronting", "تقديم", "n", "Fronting the object adds emphasis."],
-        ["archaic", "قديم / مهجور", "adj", "That structure is archaic."],
-        ["emphasis", "تركيز", "n", "Use inversion for emphasis."],
-        ["absolute construction", "تركيب مطلق", "n", "The data having been reviewed, we moved on."],
-        ["inversion", "قلب", "n", "Never had we seen such results."],
-        ["clause", "جملة", "n", "A participle clause can replace a full clause."],
-        ["polish", "يصقل", "v", "Polish the opening paragraph."]
-      ],
-      "grammar": {
-        "title": { "ar": "جمل اسم الفاعل والقلب والتركيب المطلق", "en": "Participle clauses, inversion and absolute constructions" },
-        "ar": "البنى النادرة:\nجمل اسم الفاعل: Having reviewed the data, we conclude ...\nتقديم المفعول للتركيز.\nالقلب بعد الظروف المنفية: Never had we seen such results.\nالتركيب المطلق: The data having been reviewed, we moved to the next stage.",
-        "en": "Participle clauses replace a full clause and tighten formal prose: Having reviewed the data, we conclude that ... (active perfect participle) / The data having been reviewed, we moved on. (absolute construction, with its own subject)\nInversion after a negative adverbial is emphatic and formal: Never had we seen such results. / Not until Friday did we receive the figures.\nFronting moves an element to the start for emphasis, but fronting an object before subject-verb order (Such results we had never seen) now reads as archaic or poetic.\nThese structures are powerful in small doses. One per page is usually enough.",
-        "table": [
-          ["البنية", "المثال", "ملاحظة"],
-          ["perfect participle", "Having reviewed the data, we conclude ...", "نفس الفاعل"],
-          ["absolute construction", "The data having been reviewed, we moved on.", "فاعل مختلف"],
-          ["inversion", "Never had we seen such results.", "بعد ظرف منفي"],
-          ["fronting", "Such results we had never seen.", "قديمة، تُستخدم بحذر"]
-        ],
-        "examples": [
-          ["Having finished the report, she sent it to the board.", "بعد ما خلصت التقرير، بعتته للمجلس."],
-          ["Not until Friday did we receive the figures.", "مش قبل الجمعة استلمنا الأرقام."],
-          ["The meeting having ended, everyone left quickly.", "بعد ما الاجتماع خلص، الكل مشي بسرعة."]
-        ],
-        "tips": [
-          { "ar": "لو الفاعل في جملة اسم الفاعل مختلف عن الفاعل الأساسي، لازم تحدد فاعل الجملة الأول (absolute construction)، وإلا الجملة تبقى غلط.", "en": "Different subjects require an absolute construction." }
-        ]
-      },
-      "questions": [
-        ["___ reviewed the data, we conclude that ...", ["Having", "Have", "Had", "Being"], 0, "perfect participle: Having reviewed.", "Having + p.p."],
-        ["Never ___ we seen such results.", ["had", "have", "did", "has"], 0, "القلب بعد never: had we seen.", "Inversion: had we seen."],
-        ["The data ___ reviewed, we moved to the next stage.", ["having been", "have been", "has been", "being been"], 0, "التركيب المطلق: having been reviewed.", "Absolute construction."],
-        ["___ the report, she noticed an error.", ["Reading", "Read", "To read", "Reads"], 0, "جملة اسم فاعل: Reading the report.", "Participle clause."],
-        ["Which structure reads as archaic in modern formal writing?", ["Such results we had never seen.", "Never had we seen such results.", "Having reviewed the data, ...", "The data having been reviewed, ..."], 0, "تقديم المفعول بهذا الشكل قديم.", "Fronted object is archaic."],
-        ["Not until Friday ___ the results.", ["did we receive", "we received", "we did receive", "received we"], 0, "القلب بعد not until: did we receive.", "Inversion after not until."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل: جملة اسم فاعل، تركيب مطلق، وقلب بعد ظرف منفي.", "en": "Write 3 sentences: a participle clause, an absolute construction, and inversion after a negative adverbial." },
-          "hint": { "ar": "Having ... / The ... having been ... / Never ...", "en": "Having ... / The ... having been ... / Never ..." },
-          "sample": "Having checked every figure twice, I sent the report to the board. The meeting having ended, we walked back to the office. Never had the team worked so quickly."
-        },
-        {
-          "prompt": { "ar": "خذ جملتين عاديتين وحولهما لبنية نادرة واحدة على الأقل.", "en": "Take two ordinary sentences and rewrite them with at least one rare structure." },
-          "hint": { "ar": "Having ... / Not until ... did ...", "en": "Having ... / Not until ... did ..." },
-          "sample": "Ordinary: We finished the analysis and then we wrote the summary. Rare: Having finished the analysis, we wrote the summary. Ordinary: We only understood the problem on Monday. Rare: Not until Monday did we understand the problem."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب فقرة قصيرة (3 جمل) بمضارع تاريخي لمشهد من يومك.",
+      "en": "Write a short paragraph (3 sentences) in the historic present about a moment from your day."
+     },
+     "hint": {
+      "ar": "She walks in ... / I open the laptop ...",
+      "en": "She walks in ... / I open the laptop ..."
+     },
+     "sample": "The phone rings at seven. I pick it up and hear my manager's voice. She says the meeting starts in ten minutes."
     }
-  ]
+   ]
+  },
+  {
+   "id": "c2-u2",
+   "title": {
+    "ar": "الحذف والاستبدال",
+    "en": "Ellipsis and substitution"
+   },
+   "sub": {
+    "ar": "تقصر الجملة من غير ما تخسر المعنى",
+    "en": "Shortening sentences without losing meaning"
+   },
+   "situation": {
+    "ar": "محرر بيعدل نص عمر. الجمل بتكرر نفس الكلمات، وهو بيعلمه إزاي يشيل المكرر ويستبدله من غير ما المعنى يضيع.",
+    "en": "An editor is tightening Omar's text. Sentences repeat the same words, and he shows him how to cut and substitute without losing meaning."
+   },
+   "dialogue": [
+    [
+     "Editor",
+     "This repeats 'the results'. Can we substitute?",
+     "ده بيكرر the results. نقدر نستبدلها؟"
+    ],
+    [
+     "Omar",
+     "I could write 'they do', or 'so do the findings'.",
+     "أقدر أكتب they do، أو so do the findings."
+    ],
+    [
+     "Editor",
+     "And this sentence? 'I think so' is enough.",
+     "والجملة دي؟ I think so كفاية."
+    ],
+    [
+     "Omar",
+     "Right, we can drop the repeated verb after 'if'.",
+     "صح، نقدر نحذف الفعل المكرر بعد if."
+    ],
+    [
+     "Editor",
+     "'If necessary' instead of 'if it is necessary'.",
+     "If necessary بدل if it is necessary."
+    ],
+    [
+     "Omar",
+     "That is much tighter.",
+     "ده أقصر بكتير."
+    ],
+    [
+     "Editor",
+     "Good. Keep it.",
+     "تمام. خليها."
+    ]
+   ],
+   "vocab": [
+    [
+     "ellipsis",
+     "حذف",
+     "n",
+     "Ellipsis removes repeated words."
+    ],
+    [
+     "substitute",
+     "يستبدل",
+     "v",
+     "Substitute one for do."
+    ],
+    [
+     "repetition",
+     "تكرار",
+     "n",
+     "Cut the repetition."
+    ],
+    [
+     "omit",
+     "يحذف",
+     "v",
+     "Omit the second verb."
+    ],
+    [
+     "auxiliary",
+     "فعل مساعد",
+     "n",
+     "Keep the auxiliary, drop the rest."
+    ],
+    [
+     "concise",
+     "موجز",
+     "adj",
+     "The text is now concise."
+    ],
+    [
+     "tighten",
+     "يقصر / يشد",
+     "v",
+     "Tighten this paragraph."
+    ],
+    [
+     "so do",
+     "وكذلك",
+     "phrase",
+     "The findings agree, and so do the interviews."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الحذف (ellipsis) والاستبدال (substitution)",
+     "en": "Ellipsis and substitution"
+    },
+    "ar": "الحذف: بنشيل الكلمات المكررة: If necessary (بدل if it is necessary).\nالاستبدال: one / do / so / not بدل التكرار: I think so. / So do the findings. / I hope not.",
+    "en": "Ellipsis omits words that the listener can recover from context: If necessary, we will extend the deadline. (not if it is necessary) / She can swim and so can he.\nSubstitution replaces a repeated element: one for a noun (the cheaper one), do for a verb phrase (they do), so for a clause (I think so), not for a negative clause (I hope not).\nAfter auxiliaries, the main verb is dropped: She has finished, and he has too.\nIn formal writing, ellipsis is used carefully; in speech it is everywhere. Overusing it in a report can make the text feel abrupt.",
+    "table": [
+     [
+      "الأداة",
+      "المثال",
+      "بدل"
+     ],
+     [
+      "حذف",
+      "If necessary, ...",
+      "if it is necessary"
+     ],
+     [
+      "one",
+      "the cheaper one",
+      "the cheaper option"
+     ],
+     [
+      "do",
+      "they do",
+      "they show the same"
+     ],
+     [
+      "so / not",
+      "I think so. / I hope not.",
+      "the whole clause"
+     ]
+    ],
+    "examples": [
+     [
+      "If necessary, we will extend the deadline.",
+      "لو لازم، هنمدد الموعد."
+     ],
+     [
+      "The findings support the theory, and so do the interviews.",
+      "النتائج بتدعم النظرية، وكذلك المقابلات."
+     ],
+     [
+      "I hope not, but I am not sure.",
+      "أتمنى لا، بس مش متأكد."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الحذف مسموح بس لو الكلمة المحذوفة واضحة من السياق. لو فيه احتمال لبس، اكتبها.",
+      "en": "Ellipsis only when the missing words are unambiguous."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I think ___. (بدل: I think the results will improve)",
+     [
+      "so",
+      "it",
+      "that",
+      "this"
+     ],
+     0,
+     "الاستبدال بـ so للجملة.",
+     "so substitutes a clause."
+    ],
+    [
+     "___ necessary, we will extend the deadline.",
+     [
+      "If",
+      "When",
+      "Unless",
+      "Although"
+     ],
+     0,
+     "حذف: If necessary.",
+     "Ellipsis: If necessary."
+    ],
+    [
+     "The findings support the theory, and ___ do the interviews.",
+     [
+      "so",
+      "too",
+      "either",
+      "neither"
+     ],
+     0,
+     "so do = وكذلك.",
+     "so do."
+    ],
+    [
+     "I hope ___. (بدل: I hope it will not rain)",
+     [
+      "not",
+      "no",
+      "none",
+      "never"
+     ],
+     0,
+     "الاستبدال بـ not للنفي.",
+     "not for negative clauses."
+    ],
+    [
+     "She chose the cheaper option, and I chose the ___.",
+     [
+      "expensive one",
+      "expensive",
+      "more expensive",
+      "expensively"
+     ],
+     0,
+     "one بدل الاسم المكرر.",
+     "one replaces the noun."
+    ],
+    [
+     "Will he come? I ___ so.",
+     [
+      "think",
+      "am think",
+      "thinking",
+      "thinks"
+     ],
+     0,
+     "I think so.",
+     "I think so."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل فيها تكرار، وبعدين اكتب نسخة مقصرة بالحذف والاستبدال.",
+      "en": "Write 3 repetitive sentences, then a tighter version using ellipsis and substitution."
+     },
+     "hint": {
+      "ar": "one / do / so / not / If necessary",
+      "en": "one / do / so / not / If necessary"
+     },
+     "sample": "Long: The results show growth and the interviews show growth. The cheap option is good and the expensive option is good. If it is necessary, we will extend. Tight: The results show growth, and so do the interviews. Both options are good; the cheaper one is safer. If necessary, we will extend."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب رد قصير على سؤالين باستخدام so / not.",
+      "en": "Write short replies to two questions using so and not."
+     },
+     "hint": {
+      "ar": "I think so. / I hope not.",
+      "en": "I think so. / I hope not."
+     },
+     "sample": "Will the report be ready on Thursday? I think so. Will we need to work at the weekend? I hope not."
+    }
+   ]
+  },
+  {
+   "id": "c2-u3",
+   "title": {
+    "ar": "مستوى اللغة والتورية",
+    "en": "Register and irony"
+   },
+   "sub": {
+    "ar": "تختار المستوى المناسب وتفهم التورية",
+    "en": "Choosing the right register and reading irony"
+   },
+   "situation": {
+    "ar": "محرر بيراجع مراجعة كتبها عمر لمجلة. المراجعة فيها سخرية مش واضحة، والمحرر بيشرحله إزاي التخفيف (understatement) بيشتغل أحسن من السخرية في الطباعة.",
+    "en": "An editor reviews Omar's magazine piece. The sarcasm does not read clearly in print, and the editor explains why understatement works better."
+   },
+   "dialogue": [
+    [
+     "Editor",
+     "This review is too sarcastic for a formal magazine.",
+     "المراجعة دي ساخرة أكتر من اللازم لمجلة رسمية."
+    ],
+    [
+     "Omar",
+     "I wanted a little irony: 'a truly unforgettable experience'.",
+     "كنت عايز شوية تورية: تجربة لا تنسى بجد."
+    ],
+    [
+     "Editor",
+     "In print it reads as sincere.",
+     "في الطباعة بتتقري كأنها صادقة."
+    ],
+    [
+     "Omar",
+     "So understatement works better than sarcasm here.",
+     "يعني التخفيف بيشتغل أحسن من السخرية هنا."
+    ],
+    [
+     "Editor",
+     "Exactly. 'Not bad at all' says more.",
+     "بالظبط. Not bad at all بتقول أكتر."
+    ],
+    [
+     "Omar",
+     "I will adjust the register.",
+     "هعدل المستوى اللغوي."
+    ],
+    [
+     "Editor",
+     "Good.",
+     "تمام."
+    ]
+   ],
+   "vocab": [
+    [
+     "register",
+     "مستوى اللغة",
+     "n",
+     "Adjust the register for the magazine."
+    ],
+    [
+     "irony",
+     "تورية",
+     "n",
+     "The irony is not clear in print."
+    ],
+    [
+     "sarcasm",
+     "سخرية لاذعة",
+     "n",
+     "Sarcasm is too strong here."
+    ],
+    [
+     "understatement",
+     "تخفيف",
+     "n",
+     "Understatement works better."
+    ],
+    [
+     "sincere",
+     "صادق",
+     "adj",
+     "In print it reads as sincere."
+    ],
+    [
+     "tone",
+     "نبرة",
+     "n",
+     "The tone is too casual."
+    ],
+    [
+     "nuance",
+     "فرق دقيق",
+     "n",
+     "The nuance is lost."
+    ],
+    [
+     "appropriate",
+     "مناسب",
+     "adj",
+     "Is this appropriate for the audience?"
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المستوى اللغوي والتخفيف والتورية",
+     "en": "Register, understatement and irony"
+    },
+    "ar": "مستوى اللغة بيتحدد بالجمهور: رسمي، صحفي، عامي.\nالتخفيف (understatement): Not bad at all = كويس جدًا.\nالسخرية محتاجة إشارة واضحة، وإلا بتتقري كأنها صدق.",
+    "en": "Register is the fit between language and audience. Formal: We regret to inform you. Journalistic: neutral, concrete, active. Conversational: contractions, phrasal verbs.\nUnderstatement (litotes) says less than you mean: Not bad at all (= very good) / That is not the worst idea (= it is a good idea).\nIrony says the opposite of what is meant and needs a signal: context, a shift in register, or an overstated adjective. Without the signal, print reads it as sincere.\nHyperbole is the opposite move: I could eat a horse.\nIn professional writing, understatement usually travels better than sarcasm.",
+    "table": [
+     [
+      "المستوى",
+      "مثال",
+      "المكان"
+     ],
+     [
+      "رسمي",
+      "We regret to inform you ...",
+      "خطاب، تقرير"
+     ],
+     [
+      "صحفي",
+      "Costs fell 6 percent last quarter.",
+      "مقال"
+     ],
+     [
+      "عامي",
+      "It's a bummer.",
+      "كلام عادي"
+     ],
+     [
+      "تخفيف",
+      "Not bad at all.",
+      "مراجعة، تعليق"
+     ]
+    ],
+    "examples": [
+     [
+      "Not bad at all, considering the budget.",
+      "مش وحش خالص بالنظر للميزانية."
+     ],
+     [
+      "That is not the worst idea I have heard today.",
+      "دي مش أسوأ فكرة سمعتها النهارده."
+     ],
+     [
+      "We regret to inform you that the order was delayed.",
+      "للأسف نبلغكم إن الطلب اتأخر."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "التورية في الكتابة محتاجة سياق. لو مش متأكد إن القارئ هيفهمها، اكتبها بشكل أوضح أو استخدم التخفيف.",
+      "en": "Irony needs context; understatement is safer."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "Not bad at all is an example of ___.",
+     [
+      "understatement",
+      "hyperbole",
+      "passive voice",
+      "reported speech"
+     ],
+     0,
+     "تخفيف: بتقول أقل من اللي تقصده.",
+     "Understatement."
+    ],
+    [
+     "The register of an academic paper should be ___.",
+     [
+      "formal",
+      "casual",
+      "sarcastic",
+      "slangy"
+     ],
+     0,
+     "الأكاديمي رسمي.",
+     "Formal."
+    ],
+    [
+     "In writing, irony often needs ___ to be understood.",
+     [
+      "context",
+      "a comma",
+      "capital letters",
+      "a question mark"
+     ],
+     0,
+     "التورية محتاجة سياق.",
+     "Context signals irony."
+    ],
+    [
+     "Choose the most formal option.",
+     [
+      "We regret to inform you ...",
+      "Sorry, bad news ...",
+      "Guess what happened ...",
+      "It's a bummer ..."
+     ],
+     0,
+     "الأكثر رسمية: We regret to inform you.",
+     "The most formal."
+    ],
+    [
+     "His comment was ___; he meant the opposite.",
+     [
+      "ironic",
+      "literal",
+      "neutral",
+      "factual"
+     ],
+     0,
+     "قال العكس: ironic.",
+     "Opposite meaning: ironic."
+    ],
+    [
+     "I could eat a horse is an example of ___.",
+     [
+      "hyperbole",
+      "litotes",
+      "ellipsis",
+      "passive"
+     ],
+     0,
+     "مبالغة: hyperbole.",
+     "Hyperbole."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب جملة ساخرة عن مطعم سيء، وبعدها نفس المعنى بأسلوب رسمي.",
+      "en": "Write a sarcastic sentence about a bad restaurant, then the same meaning in a formal register."
+     },
+     "hint": {
+      "ar": "رسمي: The service did not meet expectations.",
+      "en": "Formal: The service did not meet expectations."
+     },
+     "sample": "Sarcastic: A truly unforgettable evening, if you enjoy waiting two hours for cold soup. Formal: The service did not meet expectations, and the food arrived cold after a long delay."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل تخفيف (understatement) عن حاجات حصلت لك.",
+      "en": "Write 3 understatements about things that happened to you."
+     },
+     "hint": {
+      "ar": "Not bad at all. / That was not the easiest day.",
+      "en": "Not bad at all. / That was not the easiest day."
+     },
+     "sample": "The exam was not the easiest I have taken. The traffic this morning was not exactly light. All in all, not a bad day."
+    }
+   ]
+  },
+  {
+   "id": "c2-u4",
+   "title": {
+    "ar": "بنى نادرة",
+    "en": "Rare structures"
+   },
+   "sub": {
+    "ar": "جمل اسم الفاعل والقلب والتركيب المطلق",
+    "en": "Participle clauses, inversion and absolute constructions"
+   },
+   "situation": {
+    "ar": "عمر بيصقل افتتاحية مقال. المحرر بيقترح عليه جملة اسم فاعل، بعدين قلب، ويحذره من بنية قديمة مش مناسبة للنص الحديث.",
+    "en": "Omar is polishing the opening of an essay. The editor suggests a participle clause, then inversion, and warns him off an archaic construction."
+   },
+   "dialogue": [
+    [
+     "Editor",
+     "Your opening needs weight. Try a participle clause.",
+     "الافتتاحية محتاجة ثقل. جرب جملة اسم فاعل."
+    ],
+    [
+     "Omar",
+     "Having reviewed the data, we conclude that ...",
+     "بعد مراجعة الداتا، نستنتج إن ..."
+    ],
+    [
+     "Editor",
+     "Better. Now front the object for emphasis.",
+     "أحسن. دلوقتي قدم المفعول للتركيز."
+    ],
+    [
+     "Omar",
+     "Such results we had never seen.",
+     "نتائج زي دي عمرنا ما شفناها."
+    ],
+    [
+     "Editor",
+     "Hmm, that is archaic. Use inversion instead.",
+     "همم، ده قديم. استخدم القلب."
+    ],
+    [
+     "Omar",
+     "Never had we seen such results.",
+     "عمرنا ما شفنا نتائج زي دي."
+    ],
+    [
+     "Editor",
+     "Now it lands.",
+     "دلوقتي بقت قوية."
+    ]
+   ],
+   "vocab": [
+    [
+     "participle clause",
+     "جملة اسم الفاعل",
+     "n",
+     "Having reviewed the data, we conclude ..."
+    ],
+    [
+     "fronting",
+     "تقديم",
+     "n",
+     "Fronting the object adds emphasis."
+    ],
+    [
+     "archaic",
+     "قديم / مهجور",
+     "adj",
+     "That structure is archaic."
+    ],
+    [
+     "emphasis",
+     "تركيز",
+     "n",
+     "Use inversion for emphasis."
+    ],
+    [
+     "absolute construction",
+     "تركيب مطلق",
+     "n",
+     "The data having been reviewed, we moved on."
+    ],
+    [
+     "inversion",
+     "قلب",
+     "n",
+     "Never had we seen such results."
+    ],
+    [
+     "clause",
+     "جملة",
+     "n",
+     "A participle clause can replace a full clause."
+    ],
+    [
+     "polish",
+     "يصقل",
+     "v",
+     "Polish the opening paragraph."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "جمل اسم الفاعل والقلب والتركيب المطلق",
+     "en": "Participle clauses, inversion and absolute constructions"
+    },
+    "ar": "البنى النادرة:\nجمل اسم الفاعل: Having reviewed the data, we conclude ...\nتقديم المفعول للتركيز.\nالقلب بعد الظروف المنفية: Never had we seen such results.\nالتركيب المطلق: The data having been reviewed, we moved to the next stage.",
+    "en": "Participle clauses replace a full clause and tighten formal prose: Having reviewed the data, we conclude that ... (active perfect participle) / The data having been reviewed, we moved on. (absolute construction, with its own subject)\nInversion after a negative adverbial is emphatic and formal: Never had we seen such results. / Not until Friday did we receive the figures.\nFronting moves an element to the start for emphasis, but fronting an object before subject-verb order (Such results we had never seen) now reads as archaic or poetic.\nThese structures are powerful in small doses. One per page is usually enough.",
+    "table": [
+     [
+      "البنية",
+      "المثال",
+      "ملاحظة"
+     ],
+     [
+      "perfect participle",
+      "Having reviewed the data, we conclude ...",
+      "نفس الفاعل"
+     ],
+     [
+      "absolute construction",
+      "The data having been reviewed, we moved on.",
+      "فاعل مختلف"
+     ],
+     [
+      "inversion",
+      "Never had we seen such results.",
+      "بعد ظرف منفي"
+     ],
+     [
+      "fronting",
+      "Such results we had never seen.",
+      "قديمة، تُستخدم بحذر"
+     ]
+    ],
+    "examples": [
+     [
+      "Having finished the report, she sent it to the board.",
+      "بعد ما خلصت التقرير، بعتته للمجلس."
+     ],
+     [
+      "Not until Friday did we receive the figures.",
+      "مش قبل الجمعة استلمنا الأرقام."
+     ],
+     [
+      "The meeting having ended, everyone left quickly.",
+      "بعد ما الاجتماع خلص، الكل مشي بسرعة."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو الفاعل في جملة اسم الفاعل مختلف عن الفاعل الأساسي، لازم تحدد فاعل الجملة الأول (absolute construction)، وإلا الجملة تبقى غلط.",
+      "en": "Different subjects require an absolute construction."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "___ reviewed the data, we conclude that ...",
+     [
+      "Having",
+      "Have",
+      "Had",
+      "Being"
+     ],
+     0,
+     "perfect participle: Having reviewed.",
+     "Having + p.p."
+    ],
+    [
+     "Never ___ we seen such results.",
+     [
+      "had",
+      "have",
+      "did",
+      "has"
+     ],
+     0,
+     "القلب بعد never: had we seen.",
+     "Inversion: had we seen."
+    ],
+    [
+     "The data ___ reviewed, we moved to the next stage.",
+     [
+      "having been",
+      "have been",
+      "has been",
+      "being been"
+     ],
+     0,
+     "التركيب المطلق: having been reviewed.",
+     "Absolute construction."
+    ],
+    [
+     "___ the report, she noticed an error.",
+     [
+      "Reading",
+      "Read",
+      "To read",
+      "Reads"
+     ],
+     0,
+     "جملة اسم فاعل: Reading the report.",
+     "Participle clause."
+    ],
+    [
+     "Which structure reads as archaic in modern formal writing?",
+     [
+      "Such results we had never seen.",
+      "Never had we seen such results.",
+      "Having reviewed the data, ...",
+      "The data having been reviewed, ..."
+     ],
+     0,
+     "تقديم المفعول بهذا الشكل قديم.",
+     "Fronted object is archaic."
+    ],
+    [
+     "Not until Friday ___ the results.",
+     [
+      "did we receive",
+      "we received",
+      "we did receive",
+      "received we"
+     ],
+     0,
+     "القلب بعد not until: did we receive.",
+     "Inversion after not until."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل: جملة اسم فاعل، تركيب مطلق، وقلب بعد ظرف منفي.",
+      "en": "Write 3 sentences: a participle clause, an absolute construction, and inversion after a negative adverbial."
+     },
+     "hint": {
+      "ar": "Having ... / The ... having been ... / Never ...",
+      "en": "Having ... / The ... having been ... / Never ..."
+     },
+     "sample": "Having checked every figure twice, I sent the report to the board. The meeting having ended, we walked back to the office. Never had the team worked so quickly."
+    },
+    {
+     "prompt": {
+      "ar": "خذ جملتين عاديتين وحولهما لبنية نادرة واحدة على الأقل.",
+      "en": "Take two ordinary sentences and rewrite them with at least one rare structure."
+     },
+     "hint": {
+      "ar": "Having ... / Not until ... did ...",
+      "en": "Having ... / Not until ... did ..."
+     },
+     "sample": "Ordinary: We finished the analysis and then we wrote the summary. Rare: Having finished the analysis, we wrote the summary. Ordinary: We only understood the problem on Monday. Rare: Not until Monday did we understand the problem."
+    }
+   ]
+  },
+  {
+   "id": "c2-u5",
+   "title": {
+    "ar": "تفاوض دبلوماسي",
+    "en": "A diplomatic negotiation"
+   },
+   "sub": {
+    "ar": "تفاوض بلغة محايدة ودقيقة",
+    "en": "Negotiate in careful, neutral language"
+   },
+   "situation": {
+    "ar": "وفدان بيتفاوضوا على تمديد اتفاق تعاون. اللغة محسوبة، وكل كلمة ليها وزن.",
+    "en": "Two delegations are negotiating an extension of a cooperation agreement. The language is careful, and every word carries weight."
+   },
+   "dialogue": [
+    [
+     "A",
+     "We would be prepared to consider an extension, provided that the review clause is retained.",
+     "نحن مستعدون للنظر في التمديد، بشرط الإبقاء على بند المراجعة."
+    ],
+    [
+     "B",
+     "That may prove difficult, given the timeline to which our partners have committed.",
+     "ده قد يكون صعبًا، نظرًا للجدول الزمني اللي التزم بيه شركاؤنا."
+    ],
+    [
+     "A",
+     "We had rather hoped the timeline might be revisited.",
+     "كنا نأمل إن الجدول الزمني يُعاد النظر فيه."
+    ],
+    [
+     "B",
+     "Were the timeline to be revisited, we would require certain assurances.",
+     "لو الجدول الزمني اتعاد النظر فيه، هنحتاج ضمانات معينة."
+    ],
+    [
+     "A",
+     "Such assurances could be given, albeit in general terms.",
+     "الضمانات دي ممكن تتقدم، وإن كان بشكل عام."
+    ],
+    [
+     "B",
+     "General terms would not suffice, I am afraid.",
+     "الشكل العام مش هيكفي، للأسف."
+    ],
+    [
+     "A",
+     "Then let us proceed on the understanding that both parties report quarterly.",
+     "يبقى نكمل على أساس إن الطرفين يقدموا تقرير كل ثلاثة شهور."
+    ],
+    [
+     "B",
+     "That we can accept, subject to confirmation from our capital.",
+     "ده نقدر نقبله، رهنا بتأكيد من العاصمة."
+    ]
+   ],
+   "vocab": [
+    [
+     "extension",
+     "تمديد",
+     "n",
+     "We agreed to an extension."
+    ],
+    [
+     "clause",
+     "بند",
+     "n",
+     "The review clause must stay."
+    ],
+    [
+     "assurance",
+     "ضمان",
+     "n",
+     "We need certain assurances."
+    ],
+    [
+     "timeline",
+     "جدول زمني",
+     "n",
+     "The timeline is tight."
+    ],
+    [
+     "retain",
+     "يبقي على",
+     "v",
+     "Retain the clause."
+    ],
+    [
+     "suffice",
+     "يكفي",
+     "v",
+     "General terms will not suffice."
+    ],
+    [
+     "albeit",
+     "وإن كان",
+     "conj",
+     "Progress, albeit slow."
+    ],
+    [
+     "subject to",
+     "رهنًا بـ",
+     "phr",
+     "Subject to confirmation."
+    ],
+    [
+     "understanding",
+     "تفاهم",
+     "n",
+     "On the understanding that..."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "التحفظ والتخفيف الدبلوماسي",
+     "en": "Diplomatic hedging and euphemism"
+    },
+    "ar": "الدبلوماسية بتستخدم صيغ بتقلل الالتزام المباشر:\nwould be prepared to / may prove difficult / we had rather hoped / it might be advisable.\nوالمبني للمجهول بيمحي الفاعل: assurances could be given.\nوالشرط المقلوب بيخلي الطلب أهدى: Were the timeline to be revisited, we would require...\nو subject to / on the understanding that / albeit = تحفظات دقيقة.",
+    "en": "Diplomatic language softens commitment: would be prepared to, may prove difficult, we had rather hoped. Passives hide the agent, inverted conditionals sound calmer, and subject to / on the understanding that / albeit carry precise reservations.",
+    "table": [
+     [
+      "الغرض",
+      "الصيغة"
+     ],
+     [
+      "تخفيف",
+      "may prove difficult"
+     ],
+     [
+      "تحفظ",
+      "subject to confirmation"
+     ],
+     [
+      "احتمال",
+      "it might be advisable"
+     ]
+    ],
+    "examples": [
+     [
+      "We would be prepared to consider an extension.",
+      "نحن مستعدون للنظر في التمديد."
+     ],
+     [
+      "Were the timeline to be revisited, we would require assurances.",
+      "لو اتعاد النظر في الجدول، هنحتاج ضمانات."
+     ],
+     [
+      "That we can accept, subject to confirmation.",
+      "ده نقدر نقبله، رهنا بالتأكيد."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "would / might بتقلل الالتزام، وده مقصود في التفاوض.",
+      "en": "would and might reduce commitment on purpose."
+     },
+     {
+      "ar": "albeit = although، وبعدها صفة أو عبارة مش جملة كاملة.",
+      "en": "albeit means although and takes a phrase, not a full clause."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "___ the timeline to be revisited, we would require assurances.",
+     [
+      "Were",
+      "If",
+      "Should",
+      "Had"
+     ],
+     0,
+     "شرط مقلوب رسمي: Were + الفاعل + to be.",
+     "Formal inverted conditional: Were ... to be."
+    ],
+    [
+     "Assurances could ___ in general terms.",
+     [
+      "be given",
+      "give",
+      "be giving",
+      "given"
+     ],
+     0,
+     "مبني للمجهول بعد ناقص: could be + التصريف التالت.",
+     "Passive after a modal: could be given."
+    ],
+    [
+     "General terms would not ___ , I am afraid.",
+     [
+      "suffice",
+      "suffices",
+      "suffice it",
+      "sufficing"
+     ],
+     0,
+     "suffice = يكفي، فعل مجرد بعد would not.",
+     "suffice after would not stays in the base form."
+    ],
+    [
+     "That we can accept, ___ confirmation from our capital.",
+     [
+      "subject to",
+      "subject",
+      "subjected to",
+      "subjective to"
+     ],
+     0,
+     "subject to = رهنًا بـ.",
+     "subject to means conditional on."
+    ],
+    [
+     "Progress was made, ___ slowly.",
+     [
+      "albeit",
+      "although",
+      "however",
+      "despite"
+     ],
+     0,
+     "albeit + صفة/ظرف، مش جملة.",
+     "albeit takes a word or phrase."
+    ],
+    [
+     "We proceed on the ___ that both parties report quarterly.",
+     [
+      "understanding",
+      "understand",
+      "understood",
+      "understandable"
+     ],
+     0,
+     "on the understanding that = على أساس إن.",
+     "The phrase is on the understanding that."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل تفاوضية بلغة محايدة وفيها تحفظ واحد على الأقل.",
+      "en": "Write 3 sentences of negotiation in neutral language with at least one reservation."
+     },
+     "hint": {
+      "ar": "استخدم: We would be prepared to ... / subject to ... / Were ... to ...",
+      "en": "Use: We would be prepared to ... / subject to ... / Were ... to ..."
+     },
+     "sample": "We would be prepared to support the proposal, subject to a written confirmation. Were the deadline to be extended, we would need additional resources. That may prove difficult, but we are willing to discuss it."
+    }
+   ]
+  },
+  {
+   "id": "c2-u6",
+   "title": {
+    "ar": "نقد أدبي",
+    "en": "Literary criticism"
+   },
+   "sub": {
+    "ar": "حلّل نصًا أدبيًا بدقة",
+    "en": "Analyse a literary text precisely"
+   },
+   "situation": {
+    "ar": "في ندوة أدبية، بيتم مناقشة رواية جديدة. الناقدة بتتكلم عن اللغة والسرد والمعنى بين السطور.",
+    "en": "At a literary seminar, a new novel is being discussed. The critic talks about language, narration and what lies beneath the surface."
+   },
+   "dialogue": [
+    [
+     "Critic",
+     "The novel opens with an image of a locked garden, which recurs in every chapter.",
+     "الرواية تبدأ بصورة جنينة مقفولة، وبتتكرر في كل فصل."
+    ],
+    [
+     "Host",
+     "What does the garden stand for?",
+     "الجنينة بترمز لإيه؟"
+    ],
+    [
+     "Critic",
+     "It functions less as a symbol than as a structural device.",
+     "هي بتشتغل أقل كرمز وأكتر كأداة بنائية."
+    ],
+    [
+     "Host",
+     "Some readers found the ending abrupt.",
+     "بعض القراء حسوا إن النهاية مفاجئة."
+    ],
+    [
+     "Critic",
+     "Abrupt, perhaps, but hardly careless; the omission is deliberate.",
+     "مفاجئة ممكن، لكن مش مهملة؛ الحذف مقصود."
+    ],
+    [
+     "Host",
+     "Would you call it a political novel?",
+     "تسميها رواية سياسية؟"
+    ],
+    [
+     "Critic",
+     "Not overtly. Its politics lie in what it refuses to explain.",
+     "مش بشكل صريح. سياستها في اللي بترفض تفسره."
+    ],
+    [
+     "Host",
+     "And the narrator, who never names herself?",
+     "والراوية، اللي عمرها ما ذكرت اسمها؟"
+    ],
+    [
+     "Critic",
+     "Her anonymity is precisely what gives the testimony its force.",
+     "عدم ذكر اسمها هو بالظبط اللي بيدي الشهادة قوتها."
+    ]
+   ],
+   "vocab": [
+    [
+     "narrator",
+     "راوي",
+     "n",
+     "The narrator is unreliable."
+    ],
+    [
+     "symbol",
+     "رمز",
+     "n",
+     "The garden is a symbol."
+    ],
+    [
+     "motif",
+     "فكرة متكررة",
+     "n",
+     "The locked door is a motif."
+    ],
+    [
+     "abrupt",
+     "مفاجئ",
+     "adj",
+     "The ending feels abrupt."
+    ],
+    [
+     "omission",
+     "حذف",
+     "n",
+     "The omission is deliberate."
+    ],
+    [
+     "overtly",
+     "بشكل صريح",
+     "adv",
+     "The novel is not overtly political."
+    ],
+    [
+     "testimony",
+     "شهادة",
+     "n",
+     "Her testimony carries weight."
+    ],
+    [
+     "anonymity",
+     "عدم ذكر الاسم",
+     "n",
+     "The anonymity is deliberate."
+    ],
+    [
+     "deliberate",
+     "مقصود",
+     "adj",
+     "That choice was deliberate."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الدقة النقدية: التقليل والتأكيد",
+     "en": "Critical precision: downtoning and emphasis"
+    },
+    "ar": "النقد الأدبي بيحتاج دقة في درجة التأكيد:\nless as a symbol than as a structural device (مقارنة متوازنة)\nAbrupt, perhaps, but hardly careless. (hardly = مش إطلاقًا، أقوى من not)\nprecisely what gives / hardly / not overtly / somewhat.\nوالحذف البلاغي (ellipsis) بيدي كثافة: Abrupt, perhaps. (بدل It is abrupt, perhaps)\nوالتأكيد بالجملة المشقوقة: It is the omission that matters.",
+    "en": "Critical writing calibrates certainty: less X than Y, hardly (= not at all), precisely, somewhat, not overtly. Ellipsis adds density, and cleft sentences focus the point (It is the omission that matters).",
+    "table": [
+     [
+      "الغرض",
+      "الصيغة"
+     ],
+     [
+      "تقليل",
+      "somewhat / hardly"
+     ],
+     [
+      "تأكيد",
+      "precisely / it is X that ..."
+     ],
+     [
+      "مقارنة",
+      "less X than Y"
+     ]
+    ],
+    "examples": [
+     [
+      "It functions less as a symbol than as a structural device.",
+      "بتشتغل أقل كرمز وأكتر كأداة بنائية."
+     ],
+     [
+      "Abrupt, perhaps, but hardly careless.",
+      "مفاجئة ممكن، لكن مش مهملة إطلاقًا."
+     ],
+     [
+      "Her anonymity is precisely what gives the testimony its force.",
+      "عدم ذكر اسمها هو بالظبط اللي بيدي الشهادة قوتها."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "hardly معناها تقريبًا مش، ومبتاخدش not تاني.",
+      "en": "hardly is already negative; do not add not."
+     },
+     {
+      "ar": "الجملة المشقوقة It is X that ... بتركز على X.",
+      "en": "A cleft sentence focuses on X."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "Abrupt, perhaps, but ___ careless.",
+     [
+      "hardly",
+      "not hardly",
+      "hard",
+      "harder"
+     ],
+     0,
+     "hardly = مش إطلاقًا، وممنوع not معاها.",
+     "hardly is negative on its own."
+    ],
+    [
+     "It functions ___ as a symbol than as a device.",
+     [
+      "less",
+      "least",
+      "little",
+      "fewer"
+     ],
+     0,
+     "التركيب: less X than Y.",
+     "The pattern is less X than Y."
+    ],
+    [
+     "___ the omission that matters, not the ending.",
+     [
+      "It is",
+      "There is",
+      "That is",
+      "This is"
+     ],
+     0,
+     "جملة مشقوقة للتأكيد: It is X that ...",
+     "Cleft sentence: It is X that ..."
+    ],
+    [
+     "Her anonymity is ___ what gives the testimony force.",
+     [
+      "precisely",
+      "precise",
+      "precision",
+      "preciseness"
+     ],
+     0,
+     "precisely = بالظبط، ظرف بيأكد.",
+     "precisely is an adverb of emphasis."
+    ],
+    [
+     "The novel is not ___ political.",
+     [
+      "overtly",
+      "overt",
+      "overtness",
+      "overting"
+     ],
+     0,
+     "overtly = بشكل صريح، ظرف.",
+     "overtly is the adverb."
+    ],
+    [
+     "The omission is deliberate, ___ careless.",
+     [
+      "not",
+      "nor",
+      "neither",
+      "no"
+     ],
+     0,
+     "النفي البسيط هنا: not careless.",
+     "Simple negation: not careless."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل نقدية عن كتاب أو فيلم، بدرجات تأكيد مختلفة.",
+      "en": "Write 3 sentences of criticism about a book or film, with different degrees of certainty."
+     },
+     "hint": {
+      "ar": "استخدم: less X than Y / hardly / precisely what ...",
+      "en": "Use: less X than Y / hardly / precisely what ..."
+     },
+     "sample": "The film works less as a thriller than as a study of grief. The ending is abrupt, but hardly careless. It is the silence between the scenes that carries the meaning."
+    }
+   ]
+  },
+  {
+   "id": "c2-u7",
+   "title": {
+    "ar": "صياغة قانونية",
+    "en": "Legal wording"
+   },
+   "sub": {
+    "ar": "اقرأ وصغ صياغة قانونية دقيقة",
+    "en": "Read and draft precise legal wording"
+   },
+   "situation": {
+    "ar": "محامي ومستشار بيقروا بند في عقد شراكة، وبيتناقشوا في معنى كل كلمة وكل استثناء.",
+    "en": "A lawyer and a consultant are reading a clause in a partnership agreement, discussing the meaning of every word and exception."
+   },
+   "dialogue": [
+    [
+     "Lawyer",
+     "The clause provides that the parties shall act in good faith, save where disclosure is required by law.",
+     "البند بينص إن الأطراف تتصرف بحسن نية، إلا حيث يفرض القانون الإفصاح."
+    ],
+    [
+     "Consultant",
+     "Does \"shall\" here impose a duty or merely express intent?",
+     "كلمة shall هنا بتفرض واجب ولا بتعبر عن نية بس؟"
+    ],
+    [
+     "Lawyer",
+     "It imposes a duty. Were it intended as guidance, it would read \"should\".",
+     "بتفرض واجب. لو كانت إرشاد، كانت هتكون should."
+    ],
+    [
+     "Consultant",
+     "And \"save where\"?",
+     "و save where؟"
+    ],
+    [
+     "Lawyer",
+     "It is equivalent to \"except where\", and it narrows the obligation.",
+     "معناها except where، وبتضيّق الالتزام."
+    ],
+    [
+     "Consultant",
+     "What if a party discloses in good faith but without authority?",
+     "ولو طرف أفصح بحسن نية بس من غير تفويض؟"
+    ],
+    [
+     "Lawyer",
+     "Then the exception would not apply, inasmuch as authority is a precondition.",
+     "يبقى الاستثناء مش هيتطبق، بما إن التفويض شرط مسبق."
+    ],
+    [
+     "Consultant",
+     "So the drafting should make that precondition explicit.",
+     "يبقى الصياغة لازم توضح الشرط ده صراحة."
+    ]
+   ],
+   "vocab": [
+    [
+     "shall",
+     "يجب / التزام",
+     "v",
+     "The parties shall act in good faith."
+    ],
+    [
+     "save where",
+     "إلا حيث",
+     "phr",
+     "Save where disclosure is required."
+    ],
+    [
+     "inasmuch as",
+     "بما إن",
+     "phr",
+     "Inasmuch as authority is a precondition."
+    ],
+    [
+     "precondition",
+     "شرط مسبق",
+     "n",
+     "Authority is a precondition."
+    ],
+    [
+     "obligation",
+     "التزام",
+     "n",
+     "The clause creates an obligation."
+    ],
+    [
+     "disclosure",
+     "إفصاح",
+     "n",
+     "Disclosure may be required by law."
+    ],
+    [
+     "good faith",
+     "حسن نية",
+     "n",
+     "Act in good faith."
+    ],
+    [
+     "drafting",
+     "صياغة",
+     "n",
+     "The drafting is ambiguous."
+    ],
+    [
+     "explicit",
+     "صريح",
+     "adj",
+     "Make the condition explicit."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "لغة الالتزام والصياغة الدقيقة",
+     "en": "Language of obligation and precise drafting"
+    },
+    "ar": "في القانون كل كلمة ليها وظيفة:\nshall = التزام، may = جواز، must = إلزام صريح، should = إرشاد.\nsave where / provided that / subject to = استثناءات وحدود.\nwhereas = تمهيد أو تباين بين بندين.\ninasmuch as / insofar as = تحديد النطاق.\nوالشرط المقلوب بيبين التحليل: Were it intended as guidance, it would read should.",
+    "en": "Legal precision: shall (duty), may (permission), must (explicit requirement), should (guidance). save where, provided that, subject to mark exceptions. whereas introduces recitals or contrast; inasmuch as limits scope.",
+    "table": [
+     [
+      "الكلمة",
+      "الوظيفة"
+     ],
+     [
+      "shall",
+      "التزام"
+     ],
+     [
+      "may",
+      "جواز"
+     ],
+     [
+      "save where",
+      "استثناء"
+     ],
+     [
+      "inasmuch as",
+      "تحديد النطاق"
+     ]
+    ],
+    "examples": [
+     [
+      "The parties shall act in good faith, save where disclosure is required by law.",
+      "الأطراف تتصرف بحسن نية إلا حيث يفرض القانون الإفصاح."
+     ],
+     [
+      "Were it intended as guidance, it would read \"should\".",
+      "لو كان المقصود إرشاد، كانت هتكون should."
+     ],
+     [
+      "The exception would not apply, inasmuch as authority is a precondition.",
+      "الاستثناء مش هيتطبق، بما إن التفويض شرط مسبق."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "shall في العقد مش مستقبل، هي التزام.",
+      "en": "In contracts shall is an obligation, not the future."
+     },
+     {
+      "ar": "save where = except where، وبتيجي قبل الاستثناء مباشرة.",
+      "en": "save where means except where."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "The parties ___ act in good faith.",
+     [
+      "shall",
+      "will",
+      "would",
+      "should"
+     ],
+     0,
+     "في العقد shall = التزام.",
+     "In contracts shall creates a duty."
+    ],
+    [
+     "The duty applies ___ where disclosure is required by law.",
+     [
+      "save",
+      "excepting",
+      "unless",
+      "beside"
+     ],
+     0,
+     "save where = إلا حيث.",
+     "save where means except where."
+    ],
+    [
+     "___ it intended as guidance, it would read \"should\".",
+     [
+      "Were",
+      "If",
+      "Should",
+      "Had"
+     ],
+     0,
+     "شرط مقلوب: Were it intended ...",
+     "Inverted conditional: Were it intended."
+    ],
+    [
+     "The exception would not apply, ___ authority is a precondition.",
+     [
+      "inasmuch as",
+      "as much as",
+      "in so far",
+      "so much as"
+     ],
+     0,
+     "inasmuch as = بما إن، وبتحدد السبب/النطاق.",
+     "inasmuch as gives the reason or scope."
+    ],
+    [
+     "The drafting should make the precondition ___ .",
+     [
+      "explicit",
+      "explicitly",
+      "explicitness",
+      "explicate"
+     ],
+     0,
+     "بعد make + مفعول بنستخدم صفة: explicit.",
+     "After make + object, use an adjective."
+    ],
+    [
+     "A party ___ disclose information only with authority.",
+     [
+      "may",
+      "shall",
+      "must",
+      "should"
+     ],
+     0,
+     "may = يجوز، مش إلزام.",
+     "may expresses permission."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل بصياغة قانونية دقيقة فيها التزام واستثناء وشرط.",
+      "en": "Write 3 sentences of precise legal wording with a duty, an exception and a condition."
+     },
+     "hint": {
+      "ar": "استخدم: shall ... / save where ... / provided that ...",
+      "en": "Use: shall ... / save where ... / provided that ..."
+     },
+     "sample": "The supplier shall deliver the goods by the agreed date. Save where delay is caused by force majeure, a penalty shall apply. Provided that notice is given in writing, the buyer may cancel the order."
+    }
+   ]
+  },
+  {
+   "id": "c2-u8",
+   "title": {
+    "ar": "نقاش في أخلاقيات الطب",
+    "en": "A medical ethics discussion"
+   },
+   "sub": {
+    "ar": "ناقش قرارًا طبيًا صعبًا بحساسية",
+    "en": "Weigh a hard medical decision with care"
+   },
+   "situation": {
+    "ar": "لجنة أخلاقيات في مستشفى بتناقش حالة مريض رافض علاجًا ضروريًا. النقاش محترم ودقيق.",
+    "en": "A hospital ethics committee is discussing a patient who refuses essential treatment. The discussion is respectful and precise."
+   },
+   "dialogue": [
+    [
+     "Chair",
+     "The patient has capacity and has refused the treatment twice.",
+     "المريض بكامل أهليته ورفض العلاج مرتين."
+    ],
+    [
+     "Doctor",
+     "Clinically, the treatment offers the only realistic chance of recovery.",
+     "من الناحية الطبية، العلاج هو الفرصة الواقعية الوحيدة للشفاء."
+    ],
+    [
+     "Ethicist",
+     "Granted. Yet where capacity is intact, refusal must be respected.",
+     "مسلّم. لكن حيث تكون الأهلية كاملة، لازم يُحترم الرفض."
+    ],
+    [
+     "Doctor",
+     "Even if the consequence is likely to be fatal?",
+     "حتى لو النتيجة على الأرجح مميتة؟"
+    ],
+    [
+     "Ethicist",
+     "Especially then. The temptation to override is strongest precisely where the stakes are highest.",
+     "بالأخص ساعتها. الرغبة في التجاوز بتكون أقوى بالظبط لما المخاطر أعلى."
+    ],
+    [
+     "Chair",
+     "Should we not at least ensure the decision is fully informed?",
+     "ألا يجب على الأقل نتأكد إن القرار مبني على معلومات كاملة؟"
+    ],
+    [
+     "Ethicist",
+     "That is not merely advisable; it is a precondition.",
+     "ده مش مستحسن بس؛ ده شرط مسبق."
+    ],
+    [
+     "Doctor",
+     "Then let us document the discussion and offer a second opinion.",
+     "يبقى نوثّق النقاش ونعرض رأي طبيب تاني."
+    ]
+   ],
+   "vocab": [
+    [
+     "capacity",
+     "أهلية القرار",
+     "n",
+     "The patient has capacity."
+    ],
+    [
+     "refusal",
+     "رفض",
+     "n",
+     "The refusal was repeated."
+    ],
+    [
+     "consent",
+     "موافقة",
+     "n",
+     "Informed consent is required."
+    ],
+    [
+     "override",
+     "يتجاوز",
+     "v",
+     "We cannot override a valid refusal."
+    ],
+    [
+     "stakes",
+     "المخاطر",
+     "n",
+     "The stakes are high."
+    ],
+    [
+     "precondition",
+     "شرط مسبق",
+     "n",
+     "Consent is a precondition."
+    ],
+    [
+     "advisable",
+     "مستحسن",
+     "adj",
+     "A second opinion is advisable."
+    ],
+    [
+     "fatal",
+     "مميت",
+     "adj",
+     "The outcome may be fatal."
+    ],
+    [
+     "document",
+     "يوثّق",
+     "v",
+     "Document the discussion."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "التخفيف والحذر الأخلاقي",
+     "en": "Careful hedging in ethical argument"
+    },
+    "ar": "النقاش الأخلاقي بيتجنب الجزم المطلق:\nlikely to be / may / must be respected / should we not at least ...\nوالجملة الشرطية بتعرض الحالة القصوى: Even if the consequence is likely to be fatal?\nوالتأكيد المقارن: strongest precisely where the stakes are highest.\nو not merely X; it is Y = مش بس كده، ده كمان.",
+    "en": "Ethical argument avoids absolutes: likely to be, may, must be respected, should we not at least. Conditionals test extreme cases, and not merely X; it is Y escalates a claim.",
+    "table": [
+     [
+      "الغرض",
+      "الصيغة"
+     ],
+     [
+      "تخفيف",
+      "likely to be / may"
+     ],
+     [
+      "اختبار الحالة",
+      "Even if ..."
+     ],
+     [
+      "تصعيد",
+      "not merely X; it is Y"
+     ]
+    ],
+    "examples": [
+     [
+      "Yet where capacity is intact, refusal must be respected.",
+      "لكن حيث تكون الأهلية كاملة، لازم يُحترم الرفض."
+     ],
+     [
+      "The temptation is strongest precisely where the stakes are highest.",
+      "الرغبة أقوى بالظبط لما المخاطر أعلى."
+     ],
+     [
+      "That is not merely advisable; it is a precondition.",
+      "ده مش مستحسن بس؛ ده شرط مسبق."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "must be respected مبني للمجهول لأنه مش مهم مين يحترم.",
+      "en": "The passive keeps the focus off who must act."
+     },
+     {
+      "ar": "not merely أقوى وأرسم من not only.",
+      "en": "not merely is more formal than not only."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "Where capacity is intact, refusal ___ be respected.",
+     [
+      "must",
+      "must to",
+      "musts",
+      "musting"
+     ],
+     0,
+     "must + مصدر مجرد.",
+     "must takes the base verb."
+    ],
+    [
+     "The temptation is strongest ___ where the stakes are highest.",
+     [
+      "precisely",
+      "precise",
+      "precision",
+      "preciseness"
+     ],
+     0,
+     "precisely = بالظبط، للتأكيد.",
+     "precisely adds emphasis."
+    ],
+    [
+     "That is not ___ advisable; it is a precondition.",
+     [
+      "merely",
+      "mere",
+      "merest",
+      "merit"
+     ],
+     0,
+     "not merely = مش بس.",
+     "not merely means not only."
+    ],
+    [
+     "___ the consequence is likely to be fatal, refusal stands.",
+     [
+      "Even if",
+      "Even",
+      "Even so",
+      "Even though"
+     ],
+     0,
+     "even if + جملة شرطية كاملة.",
+     "even if takes a full clause."
+    ],
+    [
+     "The decision should be fully ___ .",
+     [
+      "informed",
+      "inform",
+      "informing",
+      "information"
+     ],
+     0,
+     "fully informed = مبني على معلومات كاملة.",
+     "fully informed is the fixed phrase."
+    ],
+    [
+     "A second opinion is ___ .",
+     [
+      "advisable",
+      "advised",
+      "advising",
+      "advice"
+     ],
+     0,
+     "advisable صفة = مستحسن.",
+     "advisable is the adjective."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل تناقش قرارًا صعبًا بحذر واحترام.",
+      "en": "Write 3 sentences discussing a difficult decision with care and respect."
+     },
+     "hint": {
+      "ar": "استخدم: It is likely that ... / Even if ... / not merely ... but ...",
+      "en": "Use: It is likely that ... / Even if ... / not merely ... but ..."
+     },
+     "sample": "It is likely that the decision will be unpopular. Even if the outcome is uncertain, the process must be transparent. This is not merely advisable; it is a precondition for trust."
+    }
+   ]
+  },
+  {
+   "id": "c2-u9",
+   "title": {
+    "ar": "خطاب سياسي",
+    "en": "A political speech"
+   },
+   "sub": {
+    "ar": "اكتب خطابًا ببلاغة مؤثرة",
+    "en": "Write a speech with rhetorical force"
+   },
+   "situation": {
+    "ar": "سياسية بتكتب خطاب لمؤتمر عن التعليم. بتستخدم التكرار والتوازي والقلب عشان توصل الفكرة بقوة.",
+    "en": "A politician is writing a speech for a conference on education, using repetition, parallelism and inversion for force."
+   },
+   "dialogue": [
+    [
+     "Speaker",
+     "Never before have so many young people had access to so few opportunities.",
+     "عمر ما كان عند عدد كبير من الشباب وصول لعدد قليل من الفرص زي دلوقتي."
+    ],
+    [
+     "Speaker",
+     "We have the classrooms. We have the teachers. What we lack is the will.",
+     "عندنا الفصول. عندنا المدرسين. اللي ناقص هو الإرادة."
+    ],
+    [
+     "Speaker",
+     "Not only must we fund schools; we must trust them.",
+     "مش بس لازم نمول المدارس؛ لازم نثق فيها."
+    ],
+    [
+     "Speaker",
+     "So long as a child's postcode determines her future, we have not finished the work.",
+     "طالما إن الرمز البريدي للطفل بيحدد مستقبلها، إحنا ماخلصناش الشغل."
+    ],
+    [
+     "Speaker",
+     "Rarely has a generation been asked to do so much with so little.",
+     "نادرًا ما اطُلب من جيل يعمل بالكثير بالقليل ده."
+    ],
+    [
+     "Speaker",
+     "Little did we know, ten years ago, how quickly the ground would shift.",
+     "مكانش عندنا فكرة، عشر سنين فاتوا، الأرض هتتغير بالسرعة دي."
+    ],
+    [
+     "Speaker",
+     "It is not money that we lack. It is imagination.",
+     "اللي ناقص مش الفلوس. الناقص الخيال."
+    ],
+    [
+     "Speaker",
+     "Let us begin, then, not with a budget, but with a promise.",
+     "يبقى نبدأ، مش بميزانية، لكن بوعد."
+    ]
+   ],
+   "vocab": [
+    [
+     "rhetoric",
+     "بلاغة",
+     "n",
+     "The speech is full of rhetoric."
+    ],
+    [
+     "postcode",
+     "رمز بريدي",
+     "n",
+     "A postcode should not decide a future."
+    ],
+    [
+     "generation",
+     "جيل",
+     "n",
+     "This generation is impatient."
+    ],
+    [
+     "fund",
+     "يموّل",
+     "v",
+     "We must fund schools."
+    ],
+    [
+     "shift",
+     "يتغير",
+     "v",
+     "The ground has shifted."
+    ],
+    [
+     "promise",
+     "وعد",
+     "n",
+     "Begin with a promise."
+    ],
+    [
+     "parallelism",
+     "توازي",
+     "n",
+     "Parallelism makes a speech memorable."
+    ],
+    [
+     "emphasis",
+     "تأكيد",
+     "n",
+     "Inversion adds emphasis."
+    ],
+    [
+     "persuade",
+     "يقنع",
+     "v",
+     "The aim is to persuade."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "البلاغة: القلب والتوازي والتكرار",
+     "en": "Rhetoric: inversion, parallelism and repetition"
+    },
+    "ar": "الخطاب السياسي بيستخدم:\nالقلب بعد النفي: Never before have so many ... / Rarely has a generation ... / Little did we know ...\nالتوازي: We have the classrooms. We have the teachers. What we lack is the will.\nالجملة المشقوقة: It is not money that we lack. It is imagination.\nو so long as = طالما، و Let us = صيغة دعوة رسمية.",
+    "en": "Political rhetoric uses inversion after negatives (Never before have...), parallelism (We have X. We have Y.), cleft sentences (It is not money that we lack), and formal calls with Let us.",
+    "table": [
+     [
+      "الأداة",
+      "مثال"
+     ],
+     [
+      "قلب",
+      "Never before have we seen this."
+     ],
+     [
+      "توازي",
+      "We have the rooms. We have the staff."
+     ],
+     [
+      "شق",
+      "It is imagination that we lack."
+     ]
+    ],
+    "examples": [
+     [
+      "Never before have so many young people had so few opportunities.",
+      "عمر ما كان عند عدد كبير من الشباب فرص قليلة كده."
+     ],
+     [
+      "So long as a child's postcode determines her future, we have not finished.",
+      "طالما الرمز البريدي بيحدد المستقبل، ماخلصناش."
+     ],
+     [
+      "Little did we know how quickly the ground would shift.",
+      "مكانش عندنا فكرة الأرض هتتغير بالسرعة دي."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "Little did we know تركيب ثابت بمعنى مكانش عندنا فكرة.",
+      "en": "Little did we know is a fixed emphatic pattern."
+     },
+     {
+      "ar": "so long as = طالما، بشرط استمرار الحالة.",
+      "en": "so long as means for as long as."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "Never before ___ so many young people had so few opportunities.",
+     [
+      "have",
+      "had",
+      "did",
+      "were"
+     ],
+     0,
+     "القلب بعد Never before: have so many ... had.",
+     "Inversion after Never before: have ... had."
+    ],
+    [
+     "Little ___ we know how quickly things would change.",
+     [
+      "did",
+      "do",
+      "have",
+      "had"
+     ],
+     0,
+     "Little did we know تركيب ثابت.",
+     "Little did we know is fixed."
+    ],
+    [
+     "___ a generation been asked to do so much.",
+     [
+      "Rarely has",
+      "Rarely have",
+      "Rarely did",
+      "Rarely was"
+     ],
+     0,
+     "Rarely + has + الفاعل المفرد.",
+     "Rarely has + singular subject."
+    ],
+    [
+     "___ a child's postcode determines her future, we have not finished.",
+     [
+      "So long as",
+      "As long",
+      "So far as",
+      "Long as"
+     ],
+     0,
+     "so long as = طالما.",
+     "so long as means for as long as."
+    ],
+    [
+     "It is not money ___ we lack.",
+     [
+      "that",
+      "what",
+      "which",
+      "who"
+     ],
+     0,
+     "الجملة المشقوقة: It is X that ...",
+     "Cleft sentence: It is X that ..."
+    ],
+    [
+     "Let ___ begin with a promise.",
+     [
+      "us",
+      "we",
+      "our",
+      "ours"
+     ],
+     0,
+     "Let us + مصدر مجرد.",
+     "Let us + base verb."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل من خطاب مؤثر باستخدام القلب أو التوازي.",
+      "en": "Write 3 sentences from a persuasive speech using inversion or parallelism."
+     },
+     "hint": {
+      "ar": "استخدم: Never have we ... / We have X. We have Y. / It is not X that ...",
+      "en": "Use: Never have we ... / We have X. We have Y. / It is not X that ..."
+     },
+     "sample": "Never have so many people needed so few resources. We have the plans. We have the people. What we lack is patience."
+    }
+   ]
+  },
+  {
+   "id": "c2-u10",
+   "title": {
+    "ar": "السخرية والتقليل",
+    "en": "Irony and understatement"
+   },
+   "sub": {
+    "ar": "استخدم السخرية اللطيفة والتقليل",
+    "en": "Use dry irony and understatement"
+   },
+   "situation": {
+    "ar": "صحاب قاعدين بيتكلموا عن يوم صعب في الشغل. واحد بيحكي بالتقليل والسخرية، والتاني فاهم المقصود.",
+    "en": "Friends are talking about a hard day at work. One describes it with understatement and irony, and the other gets the point."
+   },
+   "dialogue": [
+    [
+     "Omar",
+     "So, how was the presentation?",
+     "المقدمة كانت إزاي؟"
+    ],
+    [
+     "Hana",
+     "Well, the projector failed, the client left early, and I lost my notes.",
+     "يعني، البروجيكتور باظ، والعميل مشي بدري، والملاحظات ضاعت مني."
+    ],
+    [
+     "Omar",
+     "A minor setback, then.",
+     "عقبة صغيرة يعني."
+    ],
+    [
+     "Hana",
+     "Quite. One might almost call it a catastrophe.",
+     "بالظبط. الواحد ممكن يسميها كارثة بالكاد."
+    ],
+    [
+     "Omar",
+     "And the client?",
+     "والعميل؟"
+    ],
+    [
+     "Hana",
+     "He was not entirely unimpressed.",
+     "هو مكانش غير متأثر تمامًا."
+    ],
+    [
+     "Omar",
+     "That bad?",
+     "لدرجة دي؟"
+    ],
+    [
+     "Hana",
+     "Let us say the silence was eloquent.",
+     "خلينا نقول إن السكوت كان معبر."
+    ],
+    [
+     "Omar",
+     "Well, tomorrow can hardly be worse.",
+     "على الأقل بكرة مش هيبقى أسوأ."
+    ]
+   ],
+   "vocab": [
+    [
+     "irony",
+     "سخرية",
+     "n",
+     "The remark was pure irony."
+    ],
+    [
+     "understatement",
+     "تقليل",
+     "n",
+     "A minor setback is an understatement."
+    ],
+    [
+     "setback",
+     "انتكاسة",
+     "n",
+     "It was a small setback."
+    ],
+    [
+     "eloquent",
+     "معبّر",
+     "adj",
+     "The silence was eloquent."
+    ],
+    [
+     "catastrophe",
+     "كارثة",
+     "n",
+     "The event was a catastrophe."
+    ],
+    [
+     "unimpressed",
+     "غير متأثر",
+     "adj",
+     "He was not unimpressed."
+    ],
+    [
+     "dry",
+     "جاف / ساخر بهدوء",
+     "adj",
+     "She has a dry sense of humour."
+    ],
+    [
+     "deadpan",
+     "بلا تعبير",
+     "adj",
+     "He answered deadpan."
+    ],
+    [
+     "litotes",
+     "نفي النقيض",
+     "n",
+     "Not unimpressed is litotes."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "السخرية والتقليل والنفي المزدوج",
+     "en": "Irony, understatement and litotes"
+    },
+    "ar": "التقليل (understatement) بيقول حاجة أصغر من الحقيقة:\nA minor setback. (وهي كارثة)\nوالنفي المزدوج (litotes) بيثبت بالعكس: He was not entirely unimpressed. (يعني كان متأثر)\nوالسخرية بتبان من التناقض بين الكلام والواقع: One might almost call it a catastrophe.\nو hardly / almost / rather بتخفف أو تزيد السخرية.",
+    "en": "Understatement describes something as smaller than it is (a minor setback for a disaster). Litotes affirms by denying the opposite (not entirely unimpressed). Irony comes from the gap between words and reality.",
+    "table": [
+     [
+      "الأداة",
+      "مثال"
+     ],
+     [
+      "تقليل",
+      "A minor setback."
+     ],
+     [
+      "نفي مزدوج",
+      "Not entirely unimpressed."
+     ],
+     [
+      "سخرية",
+      "One might almost call it a catastrophe."
+     ]
+    ],
+    "examples": [
+     [
+      "A minor setback, then.",
+      "عقبة صغيرة يعني."
+     ],
+     [
+      "He was not entirely unimpressed.",
+      "مكانش غير متأثر تمامًا."
+     ],
+     [
+      "Let us say the silence was eloquent.",
+      "خلينا نقول السكوت كان معبر."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "النفي المزدوج not un- بيدي معنى إيجابي لكن بحذر.",
+      "en": "Double negation gives a cautious positive."
+     },
+     {
+      "ar": "التقليل في الإنجليزية بيستخدم almost / rather / quite كتير.",
+      "en": "Understatement often leans on almost, rather and quite."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "He was not ___ unimpressed.",
+     [
+      "entirely",
+      "entire",
+      "all",
+      "whole"
+     ],
+     0,
+     "entirely = تمامًا، ظرف.",
+     "entirely is the adverb."
+    ],
+    [
+     "One might ___ call it a catastrophe.",
+     [
+      "almost",
+      "most",
+      "mostly",
+      "near"
+     ],
+     0,
+     "almost = تقريبًا.",
+     "almost means nearly."
+    ],
+    [
+     "Let us say the silence was ___ .",
+     [
+      "eloquent",
+      "eloquence",
+      "eloquently",
+      "eloquenting"
+     ],
+     0,
+     "بعد was بنستخدم صفة: eloquent.",
+     "After was, use the adjective."
+    ],
+    [
+     "A ___ setback, then.",
+     [
+      "minor",
+      "minority",
+      "minored",
+      "minoring"
+     ],
+     0,
+     "minor صفة = صغير.",
+     "minor is the adjective."
+    ],
+    [
+     "Tomorrow can ___ be worse.",
+     [
+      "hardly",
+      "hard",
+      "harder",
+      "hardest"
+     ],
+     0,
+     "hardly = بالكاد / مش متوقع.",
+     "hardly means barely."
+    ],
+    [
+     "The remark was pure ___ .",
+     [
+      "irony",
+      "ironic",
+      "ironically",
+      "ironize"
+     ],
+     0,
+     "بعد الصفة بنستخدم اسم: irony.",
+     "After an adjective, use the noun."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل تصف يومًا سيئًا بالتقليل أو السخرية.",
+      "en": "Write 3 sentences describing a bad day with understatement or irony."
+     },
+     "hint": {
+      "ar": "استخدم: A minor setback ... / not entirely ... / Let us say ...",
+      "en": "Use: A minor setback ... / not entirely ... / Let us say ..."
+     },
+     "sample": "The day was, let us say, eventful. The meeting was not entirely productive. Still, a minor setback is only a setback if you stop."
+    }
+   ]
+  }
+ ]
 }
