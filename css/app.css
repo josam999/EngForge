@@ -304,7 +304,8 @@ table.gram{width:100%;border-collapse:collapse;font-size:13.5px;min-width:340px}
 table.gram th,table.gram td{padding:9px 12px;text-align:start;border-bottom:1px solid var(--line)}
 table.gram th{background:var(--surface-2);font-weight:800;font-size:12.5px;color:var(--txt-2);white-space:nowrap}
 table.gram tr:last-child td{border-bottom:0}
-table.gram td.en{direction:ltr;text-align:left}
+table.gram td,table.gram th{display:table-cell}
+table.gram td.en{direction:ltr;text-align:left;display:table-cell}
 .ex-list{display:grid;gap:8px;margin-top:10px}
 .ex{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:flex-start}
 .ex .ex-txt{flex:1;min-width:0}
