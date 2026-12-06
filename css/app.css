@@ -68,7 +68,7 @@ input,textarea,select{font:inherit;color:inherit}
 .en-b{display:block;direction:ltr;unicode-bidi:isolate;text-align:left}
 
 /* ---------- shell ---------- */
-.app{min-height:100dvh;display:flex;flex-direction:column;padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
+.app{min-height:100dvh;display:flex;flex-direction:column;padding-bottom:0}
 .topbar{
   position:sticky;top:0;z-index:30;
   display:flex;align-items:center;justify-content:space-between;gap:12px;
@@ -93,20 +93,24 @@ input,textarea,select{font:inherit;color:inherit}
   border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--txt-2);
 }
 .stat .ico{font-size:13px;line-height:1}
-.view{flex:1;width:100%;max-width:var(--maxw);margin:0 auto;padding:18px 16px 32px;outline:none}
+.view{flex:1;width:100%;max-width:var(--maxw);margin:0 auto;padding:18px 16px calc(var(--tab-h) + env(safe-area-inset-bottom,0px) + 28px);outline:none}
 
 .tabbar{
   position:fixed;left:0;right:0;bottom:0;z-index:40;
   display:grid;grid-template-columns:repeat(5,1fr);
   background:rgba(9,15,26,.94);backdrop-filter:blur(16px);
   border-top:1px solid var(--line);
-  padding-bottom:env(safe-area-inset-bottom);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  overflow:hidden;
 }
 .tabbar a{
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
   height:var(--tab-h);font-size:11.5px;font-weight:700;color:var(--muted);
+  min-width:0;padding:0 3px;overflow:hidden;
   transition:color .15s;
 }
+.tabbar a > span:last-child{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  font-size:clamp(9px,2.75vw,11.5px);line-height:1.15;letter-spacing:-.1px}
 .tabbar .ti{font-size:19px;line-height:1;filter:grayscale(.35);transition:filter .15s}
 .tabbar a.active{color:var(--accent)}
 .tabbar a.active .ti{filter:none}
@@ -461,3 +465,8 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
 .sp-pair{font-size:14px;font-weight:700;letter-spacing:.2px}
 .li-row{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 .li-en{font-size:14px;font-weight:600;margin-bottom:6px}
+
+/* ---------- recording not available yet ---------- */
+.speak-na{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--muted);
+  background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;padding:3px 8px;line-height:1.2;white-space:nowrap}
+.speak-na .na-ico{font-size:11px;opacity:.8}
