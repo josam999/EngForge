@@ -225,6 +225,70 @@ async function loadPlacement() {
 
 
 /* split a mixed Arabic/English explanation into clean per-language lines */
+const AR_CH = /[\u0600-\u06FF]/;
+const LAT_CH = /[A-Za-z]/;
+
+/* split a string into runs of one script each, keeping the spaces */
+function scriptRuns(text) {
+  const parts = String(text == null ? '' : text).split(/(\s+)/);
+  const runs = [];
+  for (const p of parts) {
+    if (!p) continue;
+    const ar = (p.match(/[\u0600-\u06FF]/g) || []).length;
+    const la = (p.match(/[A-Za-z]/g) || []).length;
+    const kind = (ar && la) ? 'mix' : ar ? 'ar' : la ? 'en' : 'neu';
+    const last = runs[runs.length - 1];
+    if (kind === 'neu' && last) last.text += p;
+    else if (last && last.kind === kind) last.text += p;
+    else runs.push({ kind, text: p });
+  }
+  return runs;
+}
+
+/* every English run gets its own LTR isolate, so Arabic around it can never
+   reorder the English words or move a question mark to the wrong end */
+function isoHtml(text) {
+  return scriptRuns(text).map(r => r.kind === 'en'
+    ? `<bdi dir="ltr">${esc(r.text)}</bdi>`
+    : esc(r.text)).join('');
+}
+
+/* one string -> display lines, each line holding a single script.
+   A short English word inside an Arabic sentence stays inline (isolated);
+   a real English phrase gets its own line, and so does an Arabic label
+   sitting between English phrases. */
+function mixParts(text) {
+  const raw = String(text == null ? '' : text).trim();
+  if (!raw) return [];
+  const runs = scriptRuns(raw).map(r => ({ kind: r.kind, text: r.text.trim() })).filter(r => r.text);
+  if (!runs.length) return [];
+  const big = (r) => r.kind === 'en' ? (r.text.split(/\s+/).length >= 2 || r.text.length > 12)
+    : r.kind === 'ar' ? r.text.length > 4
+    : r.kind === 'mix' ? r.text.length > 6
+    : false;
+  const lines = [];
+  for (const r of runs) {
+    const cur = lines[lines.length - 1];
+    const clash = cur && big(r) && cur.runs.some(x => big(x) && x.kind !== r.kind && x.kind !== 'neu' && r.kind !== 'neu');
+    if (!cur || clash) lines.push({ runs: [r] });
+    else cur.runs.push(r);
+  }
+  return lines.map(l => {
+    const hasAr = l.runs.some(r => r.kind === 'ar' || r.kind === 'mix');
+    return { dir: hasAr ? 'rtl' : 'ltr', html: isoHtml(l.runs.map(r => r.text).join(' ')) };
+  });
+}
+
+/* a heading or title: each mixed line becomes its own block, never one line */
+function mixHtml(text) {
+  const parts = mixParts(text);
+  if (!parts.length) return '';
+  if (parts.length === 1) return parts[0].html;
+  return parts.map(x => `<span class="gb-line mix-line" dir="${x.dir}">${x.html}</span>`).join('');
+}
+
+/* body prose: keep the existing line splitting, then split each line by script
+   and isolate every English run */
 function bidiLines(text) {
   const latin = (str) => {
     const letters = str.match(/[A-Za-z]/g) || [];
@@ -239,10 +303,9 @@ function bidiLines(text) {
         parts.push(part.slice(0, i + 1), part.slice(i + 2));
       } else parts.push(part);
     });
-    return parts.map(part => {
-      const isEn = latin(part);
-      return `<div class="gb-line" dir="${isEn ? 'ltr' : 'rtl'}" style="text-align:${isEn ? 'left' : 'right'}">${esc(part.trim())}</div>`;
-    }).join('');
+    return parts.map(part => mixParts(part).map(x =>
+      `<span class="gb-line" dir="${x.dir}" style="display:block;text-align:${x.dir === 'ltr' ? 'left' : 'right'}">${x.html}</span>`
+    ).join('')).join('');
   }).join('');
 }
 
@@ -301,8 +364,8 @@ async function renderHome(my) {
   const hero = nx ? `
     <div class="hero">
       <div class="hero-top"><span class="chip accent">${esc(nx.level.code)}</span><span class="chip">${esc(t('home.continue'))}</span></div>
-      <h2>${esc(L(nx.unit.title))}</h2>
-      <p>${esc(L(nx.unit.sub))}</p>
+      <h2>${mixHtml(L(nx.unit.title))}</h2>
+      <p>${mixHtml(L(nx.unit.sub))}</p>
       <a class="btn btn-primary btn-block" href="#/unit/${esc(nx.level.id)}/${esc(nx.unit.id)}">${esc(isAr() ? 'افتح الوحدة' : 'Open unit')} ←</a>
     </div>` : `
     <div class="hero">
@@ -328,11 +391,11 @@ async function renderHome(my) {
       <div class="lc-top">
         <span class="lc-code">${esc(lv.code)}</span>
         <span class="lc-main">
-          <span class="lc-title">${esc(L(lv.title))}</span>
+          <span class="lc-title">${mixHtml(L(lv.title))}</span>
           <span class="lc-sub">${(lv.units || []).length} ${esc(t('level.units'))}${p.done ? ' · ' + p.done + ' ' + esc(t('level.done')) : ''}</span>
         </span>
       </div>
-      <div class="lc-desc">${esc(L(lv.desc))}</div>
+      <div class="lc-desc">${bidiLines(L(lv.desc))}</div>
       <div class="lc-foot">
         <span class="bar${p.pct === 100 ? ' ok' : ''}"><i style="width:${p.pct}%"></i></span>
         <span class="lc-pct">${p.pct}%</span>
@@ -360,8 +423,8 @@ async function renderLevel(my, levelId) {
     return `<a class="unit-row${st.done ? ' done' : ''}" href="#/unit/${esc(lv.id)}/${esc(u.id)}">
       <span class="unit-num">${st.done ? '✓' : (i + 1)}</span>
       <span class="unit-main">
-        <span class="unit-title">${esc(L(u.title))}</span>
-        <span class="unit-sub">${esc(L(u.sub))}</span>
+        <span class="unit-title">${mixHtml(L(u.title))}</span>
+        <span class="unit-sub">${mixHtml(L(u.sub))}</span>
       </span>
       <span class="unit-go">›</span>
     </a>`;
@@ -371,8 +434,8 @@ async function renderLevel(my, levelId) {
     <a class="small muted" href="#/">← ${esc(t('level.back'))}</a>
     <div class="page-head" style="margin-top:10px">
       <div class="chip-row" style="margin-bottom:8px"><span class="chip accent">${esc(lv.code)}</span><span class="chip">${(lv.units || []).length} ${esc(t('level.units'))}</span><span class="chip ok">${p.done} ${esc(t('level.done'))}</span></div>
-      <h1>${esc(L(lv.title))}</h1>
-      <p>${esc(L(lv.desc))}</p>
+      <h1>${mixHtml(L(lv.title))}</h1>
+      <p>${bidiLines(L(lv.desc))}</p>
     </div>
     <div class="bar${p.pct === 100 ? ' ok' : ''}" style="margin-bottom:16px"><i style="width:${p.pct}%"></i></div>
     <a class="card" href="#/accent/${esc(lv.id)}" style="display:block;text-decoration:none;margin-bottom:16px">
@@ -416,8 +479,8 @@ async function renderUnit(my, levelId, unitId, step) {
     <a class="small muted" href="#/level/${esc(lv.id)}">← ${esc(L(lv.title))}</a>
     <div class="page-head" style="margin-top:8px">
       <div class="chip-row" style="margin-bottom:8px"><span class="chip accent">${esc(lv.code)}</span>${st.done ? `<span class="chip ok">✓ ${esc(t('level.done'))}</span>` : ''}</div>
-      <h1 style="font-size:22px">${esc(L(unit.title))}</h1>
-      <p>${esc(L(unit.sub))}</p>
+      <h1 style="font-size:22px">${mixHtml(L(unit.title))}</h1>
+      <p>${mixHtml(L(unit.sub))}</p>
     </div>
     <div class="stepper">${stepper}</div>
     ${body}
@@ -471,7 +534,7 @@ function renderSituation(unit) {
   return `
     <div class="card">
       <div class="gram-title"><span class="chip accent">${esc(t('step.situation'))}</span></div>
-      <p class="situation" dir="auto">${esc(L(s))}</p>
+      <p class="situation">${bidiLines(L(s))}</p>
       <div class="dialogue">${lines}</div>
       <div class="btn-row">
         <button class="btn btn-soft" data-playall="1"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a8.5 8.5 0 0 1 0 12"/></svg> ${esc(t('situation.listenAll'))}</button>
@@ -541,13 +604,13 @@ function renderGrammar(unit) {
     </table></div>` : '';
   const ex = (g.examples || []).map(e => `
     <div class="ex"><div class="ex-txt"><span class="en-s">${esc(e.en)}</span><span class="ar-s">${esc(e.ar || '')}</span></div>${speakBtn(e.en)}</div>`).join('');
-  const tips = (g.tips || []).map(x => `<div class="tip"><span class="ti"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.8 1 .8 1.6V16h5.4v-.5c0-.6.3-1.2.8-1.6A6 6 0 0 0 12 3z"/></svg></span><span>${esc(L(x))}</span></div>`).join('');
+  const tips = (g.tips || []).map(x => `<div class="tip"><span class="ti"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.8 1 .8 1.6V16h5.4v-.5c0-.6.3-1.2.8-1.6A6 6 0 0 0 12 3z"/></svg></span><span>${bidiLines(L(x))}</span></div>`).join('');
   const primary = isAr() ? (g.ar || g.en || '') : (g.en || g.ar || '');
   const secondary = isAr() ? (g.en || '') : (g.ar || '');
   const showSecondary = secondary && secondary !== primary && secondary.length > 80;
   return `
     <div class="card">
-      <div class="gram-title"><span class="chip accent">${esc(t('step.grammar'))}</span><h3>${esc(L(g.title))}</h3></div>
+      <div class="gram-title"><span class="chip accent">${esc(t('step.grammar'))}</span><h3>${mixHtml(L(g.title))}</h3></div>
       <div class="gram-body" dir="auto">${bidiLines(primary)}</div>
       ${table}
       ${tips}
@@ -571,7 +634,7 @@ function renderPractice(lv, unit, st) {
     }).join('');
     const ex = a ? `<div class="explain" dir="auto" data-ok="${a.ok}" ? 'ok' : 'bad'}">
         <span class="tag">${a.ok ? '✓ ' + esc(t('practice.correct')) : '✕ ' + esc(t('practice.wrong')) + ' — ' + esc(q.opts[q.a])}</span>
-        ${esc(L(q.exp))}
+        ${bidiLines(L(q.exp))}
       </div>` : '';
     return `<div class="qcard" id="q${i}">
       <div class="qmeta"><span class="qnum num">${i + 1} / ${qs.length}</span>${a ? `<span class="chip ${a.ok ? 'ok' : ''}">${a.ok ? '✓' : '✕'}</span>` : ''}</div>
@@ -640,7 +703,7 @@ function wirePractice(lv, unit, st) {
         const exp = document.createElement('div');
         exp.className = 'explain ' + (ok ? 'ok' : 'bad');
         exp.setAttribute("dir","auto");
-        exp.innerHTML = `<span class="tag">${ok ? '\u2713 ' + esc(t('practice.correct')) : '\u2715 ' + esc(t('practice.wrong')) + ' \u2014 ' + esc(q.opts[q.a])}</span>${esc(L(q.exp))}`;
+        exp.innerHTML = `<span class="tag">${ok ? '\u2713 ' + esc(t('practice.correct')) : '\u2715 ' + esc(t('practice.wrong')) + ' \u2014 ' + esc(q.opts[q.a])}</span>${bidiLines(L(q.exp))}`;
         card.appendChild(exp);
         // keep the feedback visible on a phone screen
         try {
@@ -670,8 +733,8 @@ function renderWriting(lv, unit, st) {
     const draft = st.drafts[i] || '';
     return `<div class="card" style="margin-top:12px">
       <div class="qmeta"><span class="qnum">${i + 1} / ${tasks.length}</span></div>
-      <p style="font-weight:700;margin-bottom:4px">${esc(L(w.prompt))}</p>
-      ${w.hint ? `<p class="tiny muted">${esc(L(w.hint))}</p>` : ''}
+      <p style="font-weight:700;margin-bottom:4px">${bidiLines(L(w.prompt))}</p>
+      ${w.hint ? `<p class="tiny muted">${bidiLines(L(w.hint))}</p>` : ''}
       <textarea class="write" data-w="${i}" placeholder="${esc(isAr() ? 'اكتب هنا بالإنجليزي…' : 'Write here in English…')}">${esc(draft)}</textarea>
       <div class="wc"><span data-wc="${i}">${countWords(draft)} ${esc(t('writing.words'))}</span></div>
       <div class="btn-row" style="margin-top:8px">
@@ -860,18 +923,18 @@ function renderTestResult(qs, data) {
   }).join('');
 
   const weakHtml = weak.length ? weak.map(w => `<div class="card" style="margin-bottom:10px">
-      <div class="kv"><b>${esc(L({ ar: w.a.ar, en: w.a.en }))}</b><span class="num">${w.s.c} / ${w.s.n}</span></div>
+      <div class="kv"><b>${mixHtml(L({ ar: w.a.ar, en: w.a.en }))}</b><span class="num">${w.s.c} / ${w.s.n}</span></div>
       <div class="btn-row" style="margin-top:8px;flex-wrap:wrap">${linkChip(w.a)}</div>
     </div>`).join('') : `<p class="muted">${esc(isAr() ? 'مفيش نقطة ضعف واضحة في الاختبار ده.' : 'No clear weak area in this run.')}</p>`;
 
   const strongHtml = strong.length ? `<div class="card"><div class="tiny muted" style="margin-bottom:6px">${esc(isAr() ? 'قوي فيها' : 'Strong in')}</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px">${strong.slice(0, 6).map(s => `<span class="chip">${esc(L({ ar: s.a.ar, en: s.a.en }))}</span>`).join('')}</div></div>` : '';
+      <div style="display:flex;flex-wrap:wrap;gap:6px">${strong.slice(0, 6).map(s => `<span class="chip">${isoHtml(L({ ar: s.a.ar, en: s.a.en }))}</span>`).join('')}</div></div>` : '';
 
   const thinHtml = thin.length ? `<p class="tiny muted">${esc(isAr() ? 'نقط قليلة الأسئلة في النسخة دي، فمش بنحكم عليها: ' : 'Too few questions to judge: ')}${esc(thin.map(x => L({ ar: x.a.ar, en: x.a.en })).join('، '))}</p>` : '';
 
   view().innerHTML = `
     <div class="page-head"><div class="eyebrow">${esc(t('test.result'))}</div><h1>${esc(isAr() ? 'مستواك: ' : 'Your level: ')}${esc(recommend.toUpperCase())}</h1>
-      <p>${esc(L(blurb))}</p></div>
+      <p>${bidiLines(L(blurb))}</p></div>
     <div class="hero">
       <div class="hero-top"><span class="chip accent">${esc(t('test.recommend'))}</span><span class="num tiny muted">${score} / ${qs.length}</span></div>
       <h2 style="font-size:30px">${esc(recommend.toUpperCase())}</h2>
@@ -1171,12 +1234,12 @@ async function renderListening(my) {
     <div class="card card-flat" style="margin-bottom:12px">
       <div class="gram-title" style="margin-bottom:4px"><span class="chip accent">${esc(isAr() ? 'استماع' : 'Listening')}</span>
         <span class="chip num">${listen.i + 1} / ${listen.items.length}</span></div>
-      <p class="tiny muted" style="margin:0">${esc(L(q.q))}</p>
+      <p class="tiny muted" style="margin:0">${bidiLines(L(q.q))}</p>
     </div>
     <div class="qcard">
       <button class="btn btn-primary btn-block" data-play>🔊 ${esc(isAr() ? 'اسمع' : 'Play')}</button>
       <div class="opts" style="margin-top:12px">${opts}</div>
-      <div id="lexp">${picked ? `<div class="explain ${picked.ok ? 'ok' : 'bad'}" dir="auto"><span class="tag">${picked.ok ? '✓ ' + esc(t('practice.correct')) : '✕ ' + esc(t('practice.wrong')) + ' — ' + esc(q.opts[q.a])}</span>${esc(L(q.exp))}</div>` : ''}</div>
+      <div id="lexp">${picked ? `<div class="explain ${picked.ok ? 'ok' : 'bad'}" dir="auto"><span class="tag">${picked.ok ? '✓ ' + esc(t('practice.correct')) : '✕ ' + esc(t('practice.wrong')) + ' — ' + esc(q.opts[q.a])}</span>${bidiLines(L(q.exp))}</div>` : ''}</div>
       <div id="lnext">${picked ? `<button class="btn btn-primary btn-block" data-next style="margin-top:12px">${esc(listen.i >= listen.items.length - 1 ? (isAr() ? 'النتيجة' : 'See score') : (isAr() ? 'السؤال اللي بعده' : 'Next question'))}</button>` : ''}</div>
     </div>`;
   listenPlay(q.path);
@@ -1240,11 +1303,11 @@ async function renderAccent(my, levelId) {
         <td class="ipa-txt" dir="ltr">${esc(e.am)}</td></tr>`).join('');
     const hasEx = (s.examples || []).length && String((s.examples[0] || {}).br || '').startsWith('/');
     return `<div class="card" style="margin-bottom:12px">
-      <div class="gram-title" style="margin-bottom:8px"><span class="chip accent">${i + 1}</span><h3 style="margin:0">${esc(L(s.title))}</h3></div>
+      <div class="gram-title" style="margin-bottom:8px"><span class="chip accent">${i + 1}</span><h3 style="margin:0">${mixHtml(L(s.title))}</h3></div>
       ${ipaBox('BrE', s.br.ipa, 'br')}${ipaBox('AmE', s.am.ipa, 'am')}
       ${hasEx ? `<table class="acc-tbl"><thead><tr><th></th><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th></tr></thead><tbody>${ex}</tbody></table>` : ''}
-      <p class="small" style="margin:10px 0 0" dir="auto">${esc(L(s.note))}</p>
-      ${s.tip && L(s.tip) ? `<p class="tiny muted" style="margin:6px 0 0" dir="auto">${esc(L(s.tip))}</p>` : ''}
+      <p class="small" style="margin:10px 0 0">${bidiLines(L(s.note))}</p>
+      ${s.tip && L(s.tip) ? `<p class="tiny muted" style="margin:6px 0 0">${bidiLines(L(s.tip))}</p>` : ''}
     </div>`;
   }).join('');
 
@@ -1255,13 +1318,13 @@ async function renderAccent(my, levelId) {
 
   const spelling = (m.spelling || []).length ? `<div class="card" style="margin-bottom:12px">
       <h3 style="margin:0 0 8px">${esc(isAr() ? 'الإملاء' : 'Spelling')}</h3>
-      ${(m.spelling || []).map(r => `<div class="sp-row"><div class="sp-pair" dir="ltr"><b>${esc(r.br)}</b><span class="muted"> → </span><b>${esc(r.am)}</b></div><div class="tiny muted" dir="auto">${esc(L(r.rule))}</div></div>`).join('')}</div>` : '';
+      ${(m.spelling || []).map(r => `<div class="sp-row"><div class="sp-pair" dir="ltr"><b>${esc(r.br)}</b><span class="muted"> → </span><b>${esc(r.am)}</b></div><div class="tiny muted">${bidiLines(L(r.rule))}</div></div>`).join('')}</div>` : '';
 
   const usage = (m.usage || []).length ? `<div class="card" style="margin-bottom:12px">
       <h3 style="margin:0 0 8px">${esc(isAr() ? 'استخدام وذوق لغوي' : 'Usage and register')}</h3>
       <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'المعنى' : 'Meaning')}</th></tr></thead>
       <tbody>${(m.usage || []).map(r => `<tr><td dir="ltr">${esc(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table>
-      ${(m.usage || []).filter(r => L(r.note)).map(r => `<p class="tiny muted" dir="auto" style="margin:6px 0 0">${esc(L(r.note))}</p>`).join('')}</div>` : '';
+      ${(m.usage || []).filter(r => L(r.note)).map(r => `<p class="tiny muted" style="margin:6px 0 0">${bidiLines(L(r.note))}</p>`).join('')}</div>` : '';
 
   const listen = (m.listen || []).length ? `<div class="card" style="margin-bottom:12px">
       <h3 style="margin:0 0 8px">${esc(isAr() ? 'أمثلة للسمع' : 'Listening examples')}</h3>
@@ -1269,7 +1332,7 @@ async function renderAccent(my, levelId) {
         <div class="li-en" dir="ltr">${esc(r.en)} ${accSpeakBtn(r.en)}</div>
         <div class="ipa br" dir="ltr"><span class="ipa-lbl">BrE</span><span class="ipa-txt">${esc(r.brIpa)}</span></div>
         <div class="ipa am" dir="ltr"><span class="ipa-lbl">AmE</span><span class="ipa-txt">${esc(r.amIpa)}</span></div>
-        <div class="tiny muted" dir="auto">${esc(L(r.note))}</div>
+        <div class="tiny muted">${bidiLines(L(r.note))}</div>
         ${tts.hasRecording(r.en)
           ? `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل بصوت الكورس الأمريكي — النسخة البريطانية مكتوبة فقط' : 'Recording is the American course voice — British audio is text only')}</div>`
           : `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل لسه مش متاح — النطق مكتوب فقط' : 'Recording not available yet — text only')}</div>`}
@@ -1292,8 +1355,8 @@ async function renderAccent(my, levelId) {
     <a class="small muted" href="#/level/${esc(levelId)}">← ${esc(L((lv && lv.title) || { ar: levelId, en: levelId }))}</a>
     <div class="page-head" style="margin-top:10px">
       <div class="chip-row" style="margin-bottom:8px"><span class="chip accent">${esc((lv && lv.code) || levelId)}</span><span class="chip">${esc(isAr() ? 'بريطاني × أمريكي' : 'British × American')}</span></div>
-      <h1>${esc(L(m.title))}</h1>
-      <p>${esc(L(m.intro))}</p>
+      <h1>${mixHtml(L(m.title))}</h1>
+      <p>${bidiLines(L(m.intro))}</p>
     </div>
     ${sounds}
     ${vocab}
