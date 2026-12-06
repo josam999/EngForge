@@ -9,7 +9,7 @@ const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
 let audioMap = null;
 const audioReady = (async () => {
   try {
-    const r = await fetch('audio/index.json', { cache: 'force-cache' });
+    const r = await fetch('audio/index.json', { cache: 'no-cache' });
     audioMap = r.ok ? ((await r.json()).items || {}) : {};
   } catch (e) { audioMap = {}; }
   return audioMap;
