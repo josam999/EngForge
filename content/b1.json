@@ -1,419 +1,2561 @@
 {
-  "id": "b1",
-  "code": "B1",
-  "title": { "ar": "المتوسط", "en": "Intermediate" },
-  "desc": { "ar": "شكوى في فندق، خطة سفر، اجتماع شغل، إيميل رسمي، عادات صحية، وخبر في الجرنال. هنا بتدخل المضارع التام والشرط والمبني للمجهول.", "en": "Complaints, planning, meetings, formal email, habits and news. Present perfect, conditionals and the passive." },
-  "units": [
+ "id": "b1",
+ "code": "B1",
+ "title": {
+  "ar": "المتوسط",
+  "en": "Intermediate"
+ },
+ "desc": {
+  "ar": "شكوى في فندق، خطة سفر، اجتماع شغل، إيميل رسمي، عادات صحية، وخبر في الجرنال. هنا بتدخل المضارع التام والشرط والمبني للمجهول.",
+  "en": "Complaints, planning, meetings, formal email, habits and news. Present perfect, conditionals and the passive."
+ },
+ "units": [
+  {
+   "id": "b1-u1",
+   "title": {
+    "ar": "شكوى في فندق",
+    "en": "A complaint at a hotel"
+   },
+   "sub": {
+    "ar": "تشتكي من مشكلة وتفهم رد الاستقبال",
+    "en": "Complaining and understanding the reply"
+   },
+   "situation": {
+    "ar": "عمر في فندق في الغردقة. التكييف بايظ من امبارح، اتصل بالفني ومحدش جه، فنزل للاستقبال يشتكي. موظف الاستقبال لقى له أوضة تانية بنفس السعر.",
+    "en": "Omar is in a hotel in Hurghada. The air conditioning has not worked since last night, he called the technician and nobody came, so he goes down to reception to complain. The receptionist finds him another room at the same price."
+   },
+   "dialogue": [
+    [
+     "Omar",
+     "Good evening. I have a problem with my room.",
+     "مساء الخير. عندي مشكلة في أوضتي."
+    ],
+    [
+     "Receptionist",
+     "I am sorry. What has happened?",
+     "آسف. حصل إيه؟"
+    ],
+    [
+     "Omar",
+     "The air conditioning hasn't worked since last night.",
+     "التكييف مش شغال من امبارح بالليل."
+    ],
+    [
+     "Receptionist",
+     "Have you told the technician?",
+     "بلغت الفني؟"
+    ],
+    [
+     "Omar",
+     "Yes, I called him two hours ago, but nobody came.",
+     "أيوه، كلمته من ساعتين، بس محدش جه."
+    ],
+    [
+     "Receptionist",
+     "I apologise. We have just found another room for you.",
+     "أعتذر. لسه لقينا لك أوضة تانية."
+    ],
+    [
+     "Omar",
+     "Thank you. Have you changed the price?",
+     "شكراً. غيرتوا السعر؟"
+    ],
+    [
+     "Receptionist",
+     "No, the price stays the same.",
+     "لا، السعر زي ما هو."
+    ]
+   ],
+   "vocab": [
+    [
+     "air conditioning",
+     "تكييف",
+     "n",
+     "The air conditioning is broken."
+    ],
+    [
+     "technician",
+     "فني",
+     "n",
+     "The technician is coming today."
+    ],
+    [
+     "complain",
+     "يشتكي",
+     "v",
+     "I want to complain about my room."
+    ],
+    [
+     "refund",
+     "استرداد فلوس",
+     "n",
+     "I asked for a refund."
+    ],
+    [
+     "apologise",
+     "يعتذر",
+     "v",
+     "The hotel apologised for the problem."
+    ],
+    [
+     "since",
+     "من وقت",
+     "prep",
+     "It hasn't worked since last night."
+    ],
+    [
+     "already",
+     "خلاص / بالفعل",
+     "adv",
+     "I have already called him."
+    ],
+    [
+     "yet",
+     "لسه",
+     "adv",
+     "Nobody has come yet."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع التام مقابل الماضي البسيط",
+     "en": "Present perfect vs past simple"
+    },
+    "ar": "المضارع التام: have / has + التصريف التالت (worked, seen, been, gone).\nبيربط حاجة حصلت في الماضي بأثرها دلوقتي، ومن غير وقت محدد:\nThe AC hasn't worked since last night. — التكييف مش شغال من امبارح.\nمع since (نقطة بداية) و for (مدة):\nsince last night / since 2020 / for two hours / for three years\njust = لسه حالاً، already = خلاص، yet = لسه (نفي وسؤال).\nالماضي البسيط لما الوقت يكون محدد وخلص:\nI called him two hours ago. / She saw the manager yesterday.\nمش بنقول I have called him two hours ago.",
+    "en": "Present perfect links a past action to now and avoids a finished time. Use since for a starting point and for for a duration; just, already, yet. Past simple needs a finished time (ago, yesterday, last night).",
+    "table": [
+     [
+      "الزمن",
+      "المثال",
+      "امتى نستخدمه"
+     ],
+     [
+      "مضارع تام",
+      "It hasn't worked since last night.",
+      "مفيش وقت محدد، الأثر لسه"
+     ],
+     [
+      "ماضي بسيط",
+      "I called him two hours ago.",
+      "وقت محدد خلص"
+     ],
+     [
+      "مضارع تام",
+      "We have just found a room.",
+      "لسه حصل"
+     ],
+     [
+      "ماضي بسيط",
+      "She saw the manager yesterday.",
+      "امبارح"
+     ]
+    ],
+    "examples": [
+     [
+      "I have lived in Cairo for five years.",
+      "عايش في القاهرة من خمس سنين."
+     ],
+     [
+      "Have you told the technician yet?",
+      "بلغت الفني ولا لسه؟"
+     ],
+     [
+      "Nobody came two hours ago.",
+      "محدش جه من ساعتين."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو في الجملة ago أو yesterday أو last week، استخدم الماضي البسيط وخلاص. المضارع التام مش بيقبلهم.",
+      "en": "ago / yesterday / last week force past simple."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "The AC ___ worked since last night.",
+     [
+      "hasn't",
+      "didn't",
+      "don't",
+      "isn't"
+     ],
+     0,
+     "since بتدل على المضارع التام.",
+     "since needs present perfect."
+    ],
+    [
+     "I ___ him two hours ago.",
+     [
+      "have called",
+      "called",
+      "call",
+      "calling"
+     ],
+     1,
+     "ago = وقت محدد، فماضي بسيط.",
+     "ago = past simple."
+    ],
+    [
+     "We have ___ found another room.",
+     [
+      "just",
+      "yet",
+      "since",
+      "ago"
+     ],
+     0,
+     "just = لسه حالاً.",
+     "just = a moment ago."
+    ],
+    [
+     "Have you told the technician ___?",
+     [
+      "already",
+      "yet",
+      "just",
+      "since"
+     ],
+     1,
+     "yet في السؤال.",
+     "yet in questions."
+    ],
+    [
+     "I have lived here ___ three years.",
+     [
+      "since",
+      "for",
+      "ago",
+      "from"
+     ],
+     1,
+     "for + مدة.",
+     "for + duration."
+    ],
+    [
+     "She ___ the manager yesterday.",
+     [
+      "has seen",
+      "saw",
+      "sees",
+      "seeing"
+     ],
+     1,
+     "yesterday = ماضي بسيط.",
+     "yesterday = past simple."
+    ]
+   ],
+   "writing": [
     {
-      "id": "b1-u1",
-      "title": { "ar": "شكوى في فندق", "en": "A complaint at a hotel" },
-      "sub": { "ar": "تشتكي من مشكلة وتفهم رد الاستقبال", "en": "Complaining and understanding the reply" },
-      "situation": {
-        "ar": "عمر في فندق في الغردقة. التكييف بايظ من امبارح، اتصل بالفني ومحدش جه، فنزل للاستقبال يشتكي. موظف الاستقبال لقى له أوضة تانية بنفس السعر.",
-        "en": "Omar is in a hotel in Hurghada. The air conditioning has not worked since last night, he called the technician and nobody came, so he goes down to reception to complain. The receptionist finds him another room at the same price."
-      },
-      "dialogue": [
-        ["Omar", "Good evening. I have a problem with my room.", "مساء الخير. عندي مشكلة في أوضتي."],
-        ["Receptionist", "I am sorry. What has happened?", "آسف. حصل إيه؟"],
-        ["Omar", "The air conditioning hasn't worked since last night.", "التكييف مش شغال من امبارح بالليل."],
-        ["Receptionist", "Have you told the technician?", "بلغت الفني؟"],
-        ["Omar", "Yes, I called him two hours ago, but nobody came.", "أيوه، كلمته من ساعتين، بس محدش جه."],
-        ["Receptionist", "I apologise. We have just found another room for you.", "أعتذر. لسه لقينا لك أوضة تانية."],
-        ["Omar", "Thank you. Have you changed the price?", "شكراً. غيرتوا السعر؟"],
-        ["Receptionist", "No, the price stays the same.", "لا، السعر زي ما هو."]
-      ],
-      "vocab": [
-        ["air conditioning", "تكييف", "n", "The air conditioning is broken."],
-        ["technician", "فني", "n", "The technician is coming today."],
-        ["complain", "يشتكي", "v", "I want to complain about my room."],
-        ["refund", "استرداد فلوس", "n", "I asked for a refund."],
-        ["apologise", "يعتذر", "v", "The hotel apologised for the problem."],
-        ["since", "من وقت", "prep", "It hasn't worked since last night."],
-        ["already", "خلاص / بالفعل", "adv", "I have already called him."],
-        ["yet", "لسه", "adv", "Nobody has come yet."]
-      ],
-      "grammar": {
-        "title": { "ar": "المضارع التام مقابل الماضي البسيط", "en": "Present perfect vs past simple" },
-        "ar": "المضارع التام: have / has + التصريف التالت (worked, seen, been, gone).\nبيربط حاجة حصلت في الماضي بأثرها دلوقتي، ومن غير وقت محدد:\nThe AC hasn't worked since last night. — التكييف مش شغال من امبارح.\nمع since (نقطة بداية) و for (مدة):\nsince last night / since 2020 / for two hours / for three years\njust = لسه حالاً، already = خلاص، yet = لسه (نفي وسؤال).\nالماضي البسيط لما الوقت يكون محدد وخلص:\nI called him two hours ago. / She saw the manager yesterday.\nمش بنقول I have called him two hours ago.",
-        "en": "Present perfect links a past action to now and avoids a finished time. Use since for a starting point and for for a duration; just, already, yet. Past simple needs a finished time (ago, yesterday, last night).",
-        "table": [
-          ["الزمن", "المثال", "امتى نستخدمه"],
-          ["مضارع تام", "It hasn't worked since last night.", "مفيش وقت محدد، الأثر لسه"],
-          ["ماضي بسيط", "I called him two hours ago.", "وقت محدد خلص"],
-          ["مضارع تام", "We have just found a room.", "لسه حصل"],
-          ["ماضي بسيط", "She saw the manager yesterday.", "امبارح"]
-        ],
-        "examples": [
-          ["I have lived in Cairo for five years.", "عايش في القاهرة من خمس سنين."],
-          ["Have you told the technician yet?", "بلغت الفني ولا لسه؟"],
-          ["Nobody came two hours ago.", "محدش جه من ساعتين."]
-        ],
-        "tips": [
-          { "ar": "لو في الجملة ago أو yesterday أو last week، استخدم الماضي البسيط وخلاص. المضارع التام مش بيقبلهم.", "en": "ago / yesterday / last week force past simple." }
-        ]
-      },
-      "questions": [
-        ["The AC ___ worked since last night.", ["hasn't", "didn't", "don't", "isn't"], 0, "since بتدل على المضارع التام.", "since needs present perfect."],
-        ["I ___ him two hours ago.", ["have called", "called", "call", "calling"], 1, "ago = وقت محدد، فماضي بسيط.", "ago = past simple."],
-        ["We have ___ found another room.", ["just", "yet", "since", "ago"], 0, "just = لسه حالاً.", "just = a moment ago."],
-        ["Have you told the technician ___?", ["already", "yet", "just", "since"], 1, "yet في السؤال.", "yet in questions."],
-        ["I have lived here ___ three years.", ["since", "for", "ago", "from"], 1, "for + مدة.", "for + duration."],
-        ["She ___ the manager yesterday.", ["has seen", "saw", "sees", "seeing"], 1, "yesterday = ماضي بسيط.", "yesterday = past simple."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب شكوى قصيرة في فندق: المشكلة، بقالها قد إيه، وإنك اشتكيت ومحدش جه.", "en": "Write a short hotel complaint: the problem, how long it has lasted, and that nobody came." },
-          "hint": { "ar": "I have a problem with ... / It hasn't ... since ... / I called ... ago.", "en": "I have a problem with ... / It hasn't ... since ... / I called ... ago." },
-          "sample": "I have a problem with my room. The air conditioning hasn't worked since last night. I called the technician two hours ago but nobody has come yet. Could you change my room, please?"
-        },
-        {
-          "prompt": { "ar": "اكتب رد مؤدب من موظف الاستقبال على الشكوى.", "en": "Write a polite reply from the receptionist to the complaint." },
-          "hint": { "ar": "I am sorry ... / We have just ... / I apologise ...", "en": "I am sorry ... / We have just ... / I apologise ..." },
-          "sample": "I am very sorry about the problem. We have just found another room for you, and the price stays the same. I apologise for the delay."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب شكوى قصيرة في فندق: المشكلة، بقالها قد إيه، وإنك اشتكيت ومحدش جه.",
+      "en": "Write a short hotel complaint: the problem, how long it has lasted, and that nobody came."
+     },
+     "hint": {
+      "ar": "I have a problem with ... / It hasn't ... since ... / I called ... ago.",
+      "en": "I have a problem with ... / It hasn't ... since ... / I called ... ago."
+     },
+     "sample": "I have a problem with my room. The air conditioning hasn't worked since last night. I called the technician two hours ago but nobody has come yet. Could you change my room, please?"
     },
     {
-      "id": "b1-u2",
-      "title": { "ar": "خطة سفر", "en": "Planning a trip" },
-      "sub": { "ar": "تخطط على حسب الجو والشرط الأول", "en": "Planning around conditions" },
-      "situation": {
-        "ar": "عمر وسارة بيفكروا يسافروا دهب في الويك إند. الخطة كلها مربوطة بالجو: لو الجو حلو هيغوصوا، ولو مطر هيفضلوا في القاهرة.",
-        "en": "Omar and Sara are thinking about a weekend in Dahab. The whole plan depends on the weather: if it is good they will dive, if it rains they will stay in Cairo."
-      },
-      "dialogue": [
-        ["Sara", "Have you decided about the trip?", "قررت في موضوع الرحلة؟"],
-        ["Omar", "Not yet. If the weather is good, we will go to Dahab.", "لسه. لو الجو حلو، هنروح دهب."],
-        ["Sara", "If we go, will you book the bus?", "لو رحنا، هتحجز الأتوبيس؟"],
-        ["Omar", "Yes. And if the bus is full, we will take the car.", "أيوه. ولو الأتوبيس مليان، هناخد العربية."],
-        ["Sara", "What if it rains?", "ولو نزل مطر؟"],
-        ["Omar", "If it rains, we will stay in Cairo and study.", "لو نزل مطر، هنقعد في القاهرة وندرس."],
-        ["Sara", "Deal. I will check the forecast tonight.", "اتفقنا. هشوف توقعات الجو النهارده بالليل."]
-      ],
-      "vocab": [
-        ["forecast", "توقعات الجو", "n", "I will check the forecast."],
-        ["book", "يحجز", "v", "I will book the bus."],
-        ["full", "مليان", "adj", "The bus is full."],
-        ["dive", "يغوص", "v", "We will dive in Dahab."],
-        ["trip", "رحلة", "n", "The trip is next weekend."],
-        ["weather", "جو", "n", "The weather is good."],
-        ["decide", "يقرر", "v", "Have you decided yet?"],
-        ["unless", "إلا لو", "conj", "Unless it rains, we will go."]
-      ],
-      "grammar": {
-        "title": { "ar": "الشرط الأول: if + مضارع، will + فعل", "en": "First conditional" },
-        "ar": "الشرط الأول بيتكلم عن حاجة ممكنة في المستقبل:\nIf the weather is good, we will go to Dahab.\nالشكل: if + مضارع بسيط , will + الفعل الأصلي.\nمهم جدًا: مبنحطش will بعد if:\nIf it will rain ✗ — If it rains ✓\nunless = if not:\nUnless it rains, we will go. — إلا لو نزل مطر، هنروح.\nممكن نستخدم can / might بدل will لو الحاجة مش مؤكدة.",
-        "en": "First conditional: if + present simple, will + base verb. Never will after if. unless means if not.",
-        "table": [
-          ["الشرط", "النتيجة"],
-          ["If the weather is good,", "we will go to Dahab."],
-          ["If the bus is full,", "we will take the car."],
-          ["Unless it rains,", "we will leave on Friday."],
-          ["If you book now,", "it will be cheaper."]
-        ],
-        "examples": [
-          ["If it rains, we will stay in Cairo.", "لو نزل مطر، هنقعد في القاهرة."],
-          ["Unless the bus is full, we will take it.", "إلا لو الأتوبيس مليان، هناخده."],
-          ["If you come early, we can have coffee first.", "لو جيت بدري، نقدر نشرب قهوة الأول."]
-        ],
-        "tips": [
-          { "ar": "الفاصلة بين الشرط والنتيجة بتتشال لو بدأت بالنتيجة: We will go if the weather is good.", "en": "No comma when the result comes first." }
-        ]
-      },
-      "questions": [
-        ["If the weather ___ good, we will go.", ["is", "will be", "was", "be"], 0, "بعد if بنستخدم المضارع البسيط.", "After if: present simple."],
-        ["If it ___, we will stay at home.", ["rains", "will rain", "rained", "raining"], 0, "مفيش will بعد if.", "No will after if."],
-        ["I will call you if I ___ late.", ["will be", "am", "was", "be"], 1, "الشرط في المضارع البسيط.", "Condition in present simple."],
-        ["___ it rains, we will cancel the trip.", ["Unless", "If", "When", "Because"], 1, "لو نزل مطر = if it rains.", "If it rains."],
-        ["We ___ take the car if the bus is full.", ["will", "are", "do", "have"], 0, "النتيجة بـ will.", "Result takes will."],
-        ["If you ___ the tickets, I will pay for dinner.", ["book", "will book", "booked", "booking"], 0, "بعد if مضارع بسيط.", "After if: present simple."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 خطط بشرط: لو حصل كذا، هعمل كذا.", "en": "Write 3 conditional plans: if this happens, I will do that." },
-          "hint": { "ar": "If ... , I will ... / Unless ... , I will ...", "en": "If ... , I will ... / Unless ... , I will ..." },
-          "sample": "If the weather is good, I will go to the beach. If my friend is free, we will travel together. Unless it rains, we will leave on Friday morning."
-        },
-        {
-          "prompt": { "ar": "اكتب رسالة لصاحبك تقترح عليه خطة سفر بشرطين.", "en": "Write a message to a friend proposing a trip with two conditions." },
-          "hint": { "ar": "If we leave early, ... / If the tickets are expensive, ...", "en": "If we leave early, ... / If the tickets are expensive, ..." },
-          "sample": "If we leave early on Friday, we will arrive before lunch. If the tickets are too expensive, we will take the bus instead."
-        }
-      ]
-    },
-    {
-      "id": "b1-u3",
-      "title": { "ar": "اجتماع شغل", "en": "A team meeting" },
-      "sub": { "ar": "تقترح وتطلب بأدب وتتكلم عن حاجة تخيلية", "en": "Suggesting, requesting politely, imagining" },
-      "situation": {
-        "ar": "اجتماع فريق قبل تسليم تقرير يوم الخميس. عمر عايز وقت أكتر للمراجعة، والمدير عايز ملخص قصير الأول.",
-        "en": "A team meeting before a Thursday deadline. Omar wants more time to check the numbers, and the manager wants a short summary first."
-      },
-      "dialogue": [
-        ["Manager", "We need to finish the report by Thursday.", "محتاجين نخلص التقرير قبل الخميس."],
-        ["Omar", "If we had more time, we could check the numbers again.", "لو كان عندنا وقت أكتر، كنا نقدر نراجع الأرقام تاني."],
-        ["Manager", "Could you send me the draft today?", "ممكن تبعتلي المسودة النهارده؟"],
-        ["Omar", "Of course. Would you mind if I changed the format?", "طبعاً. تمانع لو غيرت الشكل؟"],
-        ["Manager", "Not at all. I would rather see a short summary first.", "ولا يهمني. أنا أفضل أشوف ملخص قصير الأول."],
-        ["Omar", "I will add a one-page summary.", "هضيف ملخص صفحة واحدة."],
-        ["Manager", "That would be great.", "ده هيبقى ممتاز."]
-      ],
-      "vocab": [
-        ["draft", "مسودة", "n", "Send me the draft today."],
-        ["deadline", "آخر ميعاد", "n", "The deadline is Thursday."],
-        ["summary", "ملخص", "n", "Add a short summary."],
-        ["format", "شكل / تنسيق", "n", "Can I change the format?"],
-        ["suggest", "يقترح", "v", "I suggest a shorter report."],
-        ["agree", "يوافق", "v", "I agree with you."],
-        ["prefer", "يفضل", "v", "I prefer a short summary."],
-        ["would rather", "أفضل", "phrase", "I would rather start now."]
-      ],
-      "grammar": {
-        "title": { "ar": "الشرط التاني والطلب المؤدب", "en": "Second conditional and polite requests" },
-        "ar": "الشرط التاني لحاجة تخيلية أو مش حقيقية في الحاضر:\nIf we had more time, we could check the numbers.\nلو كان عندنا وقت (احنا مش عندنا)، كنا نقدر نراجع.\nالشكل: if + ماضي بسيط , would / could + الفعل الأصلي.\nالطلب المؤدب في الشغل:\nCould you send me the draft? — ممكن تبعتلي المسودة؟\nWould you mind changing the format? — تمانع تغير الشكل؟\nالرد: Not at all. (مفيش مشكلة)\nI would rather + فعل = أفضل: I would rather see a summary first.",
-        "en": "Second conditional for unreal present situations: if + past simple, would/could + base. Polite requests: Could you ...? Would you mind + -ing?",
-        "table": [
-          ["الشكل", "المثال", "المعنى"],
-          ["if + past, would + base", "If I had time, I would help.", "تخيلي في الحاضر"],
-          ["Could you ...?", "Could you send it today?", "طلب مؤدب"],
-          ["Would you mind + ing?", "Would you mind waiting?", "طلب ألطف"],
-          ["I would rather + base", "I would rather start now.", "تفضيل"]
-        ],
-        "examples": [
-          ["If I were the manager, I would change the deadline.", "لو كنت المدير، كنت غيرت الموعد النهائي."],
-          ["Could you check these numbers, please?", "ممكن تراجع الأرقام دي لو سمحت؟"],
-          ["Would you mind sending it by email?", "تمانع تبعتها بالإيميل؟"]
-        ],
-        "tips": [
-          { "ar": "بعد Would you mind بنستخدم الفعل + ing، مش to: Would you mind opening the window?", "en": "Would you mind + -ing." }
-        ]
-      },
-      "questions": [
-        ["If I ___ more time, I would check everything.", ["have", "had", "will have", "having"], 1, "الشرط التاني: ماضي بسيط بعد if.", "Second conditional: past simple after if."],
-        ["If we had a car, we ___ drive to Dahab.", ["will", "would", "can", "are"], 1, "النتيجة: would + فعل.", "Result: would + base."],
-        ["___ you send me the draft, please?", ["Could", "Do", "Are", "Have"], 0, "الطلب المؤدب بـ Could you.", "Polite request: Could you."],
-        ["Would you mind ___ the format?", ["change", "changing", "to change", "changed"], 1, "بعد would you mind الفعل + ing.", "Would you mind + -ing."],
-        ["I would rather ___ a summary first.", ["see", "to see", "seeing", "saw"], 0, "بعد would rather الفعل الأصلي.", "would rather + base verb."],
-        ["If he ___ harder, he would finish on time.", ["works", "worked", "will work", "working"], 1, "if + ماضي بسيط.", "if + past simple."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 طلبات مؤدبة لزميل شغل.", "en": "Write 3 polite requests to a colleague." },
-          "hint": { "ar": "Could you ...? / Would you mind ...?", "en": "Could you ...? / Would you mind ...?" },
-          "sample": "Could you send me the draft today? Would you mind checking the numbers before Thursday? Could you also add a short summary?"
-        },
-        {
-          "prompt": { "ar": "اكتب جملتين تخيل فيهما حاجة مش موجودة عندك دلوقتي.", "en": "Write two sentences imagining something you don't have now." },
-          "hint": { "ar": "If I had ... , I would ...", "en": "If I had ... , I would ..." },
-          "sample": "If I had a bigger office, I would put a second screen on my desk. If we had more time, we could test everything properly."
-        }
-      ]
-    },
-    {
-      "id": "b1-u4",
-      "title": { "ar": "إيميل رسمي", "en": "A formal email" },
-      "sub": { "ar": "تكتب للمورد عن تأخير التسليم", "en": "Writing to a supplier about a late delivery" },
-      "situation": {
-        "ar": "شركة عمر استلمت طلب متأخر تلات أسابيع. عمر بيكتب إيميل رسمي للمورد مع منى، وبيراجعوا الصيغة سوا قبل الإرسال.",
-        "en": "Omar's company is waiting for an order that is three weeks late. He drafts a formal email to the supplier with Mona and they check the wording before sending."
-      },
-      "dialogue": [
-        ["Omar", "I am writing to the supplier about the late delivery.", "بكتب للمورد عن التأخير في التسليم."],
-        ["Mona", "Keep it formal. The order was placed three weeks ago.", "خليها رسمية. الطلب اتعمل من تلات أسابيع."],
-        ["Omar", "Should I say the goods have not been delivered?", "أقول إن البضاعة ما اتسلمتش؟"],
-        ["Mona", "Yes, and ask when they will be sent.", "أيوه، واسأل هيتبعتوا امتى."],
-        ["Omar", "I have written: The invoice was sent twice.", "كتبت: الفاتورة اتبعتت مرتين."],
-        ["Mona", "Good. End with: I look forward to your reply.", "تمام. اختم بـ: في انتظار ردكم."],
-        ["Omar", "Done. I will send it now.", "خلصت. هبعتها دلوقتي."]
-      ],
-      "vocab": [
-        ["supplier", "مورد", "n", "The supplier is late."],
-        ["delivery", "تسليم", "n", "The delivery is three weeks late."],
-        ["invoice", "فاتورة", "n", "The invoice was sent twice."],
-        ["goods", "بضاعة", "n", "The goods have not been delivered."],
-        ["order", "طلب / أوردر", "n", "The order was placed in April."],
-        ["attach", "يرفق", "v", "Please find the file attached."],
-        ["regarding", "بخصوص", "prep", "I am writing regarding the delivery."],
-        ["look forward to", "في انتظار", "phrase", "I look forward to your reply."]
-      ],
-      "grammar": {
-        "title": { "ar": "المبني للمجهول والإيميل الرسمي", "en": "The passive and formal email" },
-        "ar": "المبني للمجهول بيحول التركيز من اللي عمل الحاجة للحاجة نفسها:\nThey placed the order → The order was placed.\nالشكل: be + التصريف التالت.\nالمضارع: The invoice is sent every month.\nالماضي: The order was placed three weeks ago.\nالتام: The goods have not been delivered.\nالرسمي في الإيميل:\nI am writing regarding ... / Please find the file attached. / I look forward to your reply.\nوبنتجنب الاختصارات: I am مش I'm، و do not مش don't.",
-        "en": "Passive: be + past participle, focus on the action or object. Formal email openers and closers, and no contractions.",
-        "table": [
-          ["الزمن", "المبني للمعلوم", "المبني للمجهول"],
-          ["مضارع", "We send the invoice.", "The invoice is sent."],
-          ["ماضي", "They placed the order.", "The order was placed."],
-          ["تام", "They have not delivered the goods.", "The goods have not been delivered."],
-          ["مستقبل", "We will send it tomorrow.", "It will be sent tomorrow."]
-        ],
-        "examples": [
-          ["The order was placed three weeks ago.", "الطلب اتعمل من تلات أسابيع."],
-          ["Please find the invoice attached.", "تجد الفاتورة مرفقة."],
-          ["I am writing regarding the late delivery.", "بكتب بخصوص التأخير في التسليم."]
-        ],
-        "tips": [
-          { "ar": "في الإيميل الرسمي متكتبش I'm أو don't. اكتب I am و do not.", "en": "Formal writing avoids contractions." }
-        ]
-      },
-      "questions": [
-        ["The order ___ placed three weeks ago.", ["was", "were", "is", "has"], 0, "الطلب مفرد والماضي مجهول: was placed.", "Singular past passive: was placed."],
-        ["The goods have not ___ delivered.", ["be", "been", "being", "was"], 1, "التام المجهول: have been + التصريف التالت.", "Perfect passive: have been."],
-        ["The invoice ___ sent twice.", ["was", "were", "have", "has"], 0, "الفاتورة مفرد: was sent.", "Singular: was sent."],
-        ["Please find the report ___.", ["attached", "attach", "attaching", "attaches"], 0, "attached = مرفق.", "attached."],
-        ["I look forward ___ your reply.", ["to", "for", "at", "on"], 0, "look forward to + اسم.", "look forward to."],
-        ["Our office ___ in Cairo.", ["is located", "locates", "locating", "locate"], 0, "المبني للمجهول: is located.", "Passive: is located."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب إيميل رسمي قصير للمورد: الطلب اتأخر 3 أسابيع، البضاعة ما وصلتش، واسأل امتى هتتبعت.", "en": "Write a short formal email to a supplier: the order is three weeks late, the goods have not arrived, ask when they will be sent." },
-          "hint": { "ar": "I am writing regarding ... / The order was placed ... / I look forward to ...", "en": "I am writing regarding ... / The order was placed ... / I look forward to ..." },
-          "sample": "Dear Sir, I am writing regarding order 4471. The order was placed three weeks ago, but the goods have not been delivered. Please confirm when they will be sent. I look forward to your reply. Regards, Omar."
-        },
-        {
-          "prompt": { "ar": "حول الجملتين للمبني للمجهول: They sent the invoice. / They have not delivered the goods.", "en": "Rewrite in the passive: They sent the invoice. / They have not delivered the goods." },
-          "hint": { "ar": "be + التصريف التالت", "en": "be + past participle" },
-          "sample": "The invoice was sent. The goods have not been delivered."
-        }
-      ]
-    },
-    {
-      "id": "b1-u5",
-      "title": { "ar": "صحة وعادات", "en": "Health and habits" },
-      "sub": { "ar": "تحكي عن عادة قديمة وقواعد جديدة", "en": "Old habits and new rules" },
-      "situation": {
-        "ar": "عمر اشترك في جيم بعد سنين من غير رياضة. المدرب بيسأله عن عاداته القديمة، وبيشرحله القواعد: لازم تبدأ بالراحة، ومش لازم تيجي كل يوم.",
-        "en": "Omar joins a gym after years without exercise. The trainer asks about his old habits and explains the rules: start slowly, and you don't have to come every day."
-      },
-      "dialogue": [
-        ["Trainer", "Do you exercise every day?", "بتتمرن كل يوم؟"],
-        ["Omar", "I used to play football, but I stopped two years ago.", "كنت بلعب كورة، بس بطلت من سنتين."],
-        ["Trainer", "You have to start slowly.", "لازم تبدأ بالراحة."],
-        ["Omar", "Must I come every day?", "لازم أجي كل يوم؟"],
-        ["Trainer", "No, you don't have to. Three times a week is enough.", "لا، مش لازم. تلات مرات في الأسبوع كفاية."],
-        ["Omar", "I should change my diet too, right?", "المفروض أغير أكلي كمان، صح؟"],
-        ["Trainer", "Yes, you should, but you don't have to give up coffee.", "أيوه المفروض، بس مش لازم تبطل قهوة."]
-      ],
-      "vocab": [
-        ["used to", "كان بيعمل (وبطّل)", "phrase", "I used to play football."],
-        ["exercise", "يتمرن", "v", "I exercise three times a week."],
-        ["give up", "يبطل", "v", "He gave up smoking."],
-        ["diet", "نظام أكل", "n", "I should change my diet."],
-        ["routine", "روتين", "n", "My routine is simple."],
-        ["injury", "إصابة", "n", "He had a knee injury."],
-        ["habit", "عادة", "n", "Reading is a good habit."],
-        ["enough", "كفاية", "adj", "Three times a week is enough."]
-      ],
-      "grammar": {
-        "title": { "ar": "used to وقواعد الالتزام", "en": "used to and modals of obligation" },
-        "ar": "used to + الفعل الأصلي: عادة كانت موجودة وبقت خلاص:\nI used to play football. — كنت بلعب كورة (وبطّلت).\nالسؤال: Did you use to play? (من غير d)\nالنفي: I didn't use to exercise.\nقواعد الالتزام:\nmust = لازم، قوي، من المتكلم.\nhave to = لازم، قاعدة من بره (شغل، قانون).\ndon't have to = مش لازم، مسموح متعملش.\nmustn't = ممنوع.\nshould = المفروض / نصيحة.",
-        "en": "used to + base for past habits that stopped. must / have to for obligation, don't have to for no obligation, mustn't for prohibition, should for advice.",
-        "table": [
-          ["الكلمة", "المعنى", "مثال"],
-          ["used to", "كان بيعمل وبطّل", "I used to play football."],
-          ["must", "لازم (قوي)", "You must wear shoes here."],
-          ["have to", "لازم (قاعدة)", "I have to work on Sunday."],
-          ["don't have to", "مش لازم", "You don't have to come."],
-          ["mustn't", "ممنوع", "You mustn't smoke here."],
-          ["should", "المفروض", "You should rest."]
-        ],
-        "examples": [
-          ["I used to play football every Friday.", "كنت بلعب كورة كل جمعة."],
-          ["You don't have to come every day.", "مش لازم تيجي كل يوم."],
-          ["You mustn't use the machines without a trainer.", "ممنوع تستخدم الأجهزة من غير مدرب."]
-        ],
-        "tips": [
-          { "ar": "خد بالك: don't have to = مش لازم، لكن mustn't = ممنوع. الاتنين مختلفين تمامًا.", "en": "don't have to = not necessary; mustn't = forbidden." }
-        ]
-      },
-      "questions": [
-        ["I ___ play football, but I stopped.", ["used to", "use to", "am used to", "used"], 0, "العادة القديمة: used to + فعل.", "Past habit: used to + base."],
-        ["You ___ come every day. Three times is enough.", ["mustn't", "don't have to", "shouldn't", "can't"], 1, "مش لازم = don't have to.", "Not necessary: don't have to."],
-        ["She ___ smoke here. It is forbidden.", ["doesn't have to", "mustn't", "shouldn't", "needn't"], 1, "ممنوع = mustn't.", "Forbidden: mustn't."],
-        ["I ___ change my diet.", ["should", "have to", "must", "can"], 0, "نصيحة: should.", "Advice: should."],
-        ["Did you ___ play tennis?", ["used to", "use to", "using to", "used"], 1, "بعد did بنقول use to من غير d.", "After did: use to."],
-        ["He ___ work on Fridays. It is a company rule.", ["has to", "should", "used to", "mustn't"], 0, "قاعدة من الشركة: has to.", "External rule: has to."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل عن عادة قديمة عندك بطلتها.", "en": "Write 3 sentences about an old habit you stopped." },
-          "hint": { "ar": "I used to ... / I stopped ... years ago.", "en": "I used to ... / I stopped ... years ago." },
-          "sample": "I used to play football every Friday with my friends. I used to wake up at six to run. I stopped two years ago because of work."
-        },
-        {
-          "prompt": { "ar": "اكتب 3 قواعد في شغلك أو جامعتك بـ have to و mustn't.", "en": "Write 3 rules at your work or university using have to and mustn't." },
-          "hint": { "ar": "You have to ... / You mustn't ...", "en": "You have to ... / You mustn't ..." },
-          "sample": "You have to arrive before nine. You have to wear your ID card. You mustn't smoke inside the building."
-        }
-      ]
-    },
-    {
-      "id": "b1-u6",
-      "title": { "ar": "خبر في الجرنال", "en": "A news story" },
-      "sub": { "ar": "تنقل كلام غيرك وتحكي عن حاجة بجملة وصفية", "en": "Reporting what others said" },
-      "situation": {
-        "ar": "سارة وعمر بيتكلموا عن خبر افتتاح خط مترو جديد. بينقلوا كلام الوزير، وبيتكلموا عن الناس اللي هيستفيدوا.",
-        "en": "Sara and Omar discuss the news of a new metro line opening. They report what the minister said and talk about the people who will benefit."
-      },
-      "dialogue": [
-        ["Sara", "Did you read the news? They said the new metro line opened.", "قريت الخبر؟ قالوا إن خط المترو الجديد اتفتح."],
-        ["Omar", "Yes, the minister said it would open in March.", "أيوه، الوزير قال إنه هيفتح في مارس."],
-        ["Sara", "He also said the ticket price would not change.", "قال كمان إن سعر التذكرة مش هيتغير."],
-        ["Omar", "The line, which cost six billion pounds, is the longest in Africa.", "الخط، اللي كلف ستة مليار جنيه، هو الأطول في أفريقيا."],
-        ["Sara", "People who live in the east will save an hour a day.", "الناس اللي عايشين في الشرق هيوفروا ساعة في اليوم."],
-        ["Omar", "My colleague told me he would try it on Friday.", "زميلي قالي إنه هيجربه الجمعة."],
-        ["Sara", "Let us go together.", "تعال نروح مع بعض."]
-      ],
-      "vocab": [
-        ["news", "أخبار", "n", "Did you read the news?"],
-        ["minister", "وزير", "n", "The minister opened the line."],
-        ["announce", "يعلن", "v", "They announced a new price."],
-        ["according to", "حسب", "phrase", "According to the report, it is open."],
-        ["line", "خط", "n", "The new line is the longest."],
-        ["save time", "يوفر وقت", "phrase", "The metro saves time."],
-        ["report", "تقرير / خبر", "n", "The report says the price is stable."],
-        ["opening", "افتتاح", "n", "The opening was on Sunday."]
-      ],
-      "grammar": {
-        "title": { "ar": "الكلام المنقول والجمل الوصفية", "en": "Reported speech and relative clauses" },
-        "ar": "الكلام المنقول: بننقل كلام حد تاني من غير علامات تنصيص:\n\"It will open in March.\" → He said it would open in March.\nبنرجع الزمن خطوة:\nwill → would / is → was / can → could / have → had\nsay + الجملة، لكن tell + الشخص:\nHe said that ... / He told me that ...\nالجمل الوصفية:\nwho للناس: People who live in the east ...\nwhich / that للأشياء: The line, which cost six billion pounds, ...",
-        "en": "Reported speech shifts the tense back one step. say + clause; tell + person + clause. Relative clauses: who for people, which/that for things.",
-        "table": [
-          ["الكلام الأصلي", "الكلام المنقول"],
-          ["\"It will open.\"", "He said it would open."],
-          ["\"The price is stable.\"", "She said the price was stable."],
-          ["\"I can try it.\"", "He said he could try it."],
-          ["\"We have finished.\"", "They said they had finished."]
-        ],
-        "examples": [
-          ["He said it would open in March.", "قال إنه هيفتح في مارس."],
-          ["People who live in the east will save time.", "الناس اللي عايشين في الشرق هيوفروا وقت."],
-          ["The line, which cost six billion pounds, is the longest.", "الخط، اللي كلف ستة مليار جنيه، هو الأطول."]
-        ],
-        "tips": [
-          { "ar": "بعد say بنحط الجملة على طول، وبعد tell بنحط الشخص الأول: He told me ... مش He said me.", "en": "He said that ... / He told me that ..." }
-        ]
-      },
-      "questions": [
-        ["He said it ___ open in March.", ["will", "would", "is", "was"], 1, "will بترجع would في الكلام المنقول.", "will → would."],
-        ["She told ___ the price would not change.", ["me", "to me", "I", "my"], 0, "tell + الشخص على طول.", "tell + person."],
-        ["The line, ___ cost six billion pounds, is the longest.", ["who", "which", "where", "whose"], 1, "which للأشياء.", "which for things."],
-        ["People ___ live in the east will save time.", ["which", "who", "where", "what"], 1, "who للناس.", "who for people."],
-        ["According ___ the report, the line is open.", ["to", "for", "with", "at"], 0, "according to = حسب.", "according to."],
-        ["The station ___ we met is the biggest in the city.", ["which", "where", "who", "when"], 1, "where للمكان.", "where for places."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل تنقل فيها كلام زميلك في الشغل عن خطة أو اجتماع.", "en": "Write 3 sentences reporting what a colleague said about a plan or a meeting." },
-          "hint": { "ar": "He said (that) ... / She told me (that) ...", "en": "He said (that) ... / She told me (that) ..." },
-          "sample": "My manager said the meeting would start at ten. She told me the report was ready. She also said we could leave early on Thursday."
-        },
-        {
-          "prompt": { "ar": "اكتب ملخص قصير لخبر، واستخدم جملة وصفية بـ which أو who.", "en": "Write a short news summary using a relative clause with which or who." },
-          "hint": { "ar": "According to ... / ..., which ... / People who ...", "en": "According to ... / ..., which ... / People who ..." },
-          "sample": "According to the news, the city opened a new metro line, which cost six billion pounds. People who live in the east will save an hour every day."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب رد مؤدب من موظف الاستقبال على الشكوى.",
+      "en": "Write a polite reply from the receptionist to the complaint."
+     },
+     "hint": {
+      "ar": "I am sorry ... / We have just ... / I apologise ...",
+      "en": "I am sorry ... / We have just ... / I apologise ..."
+     },
+     "sample": "I am very sorry about the problem. We have just found another room for you, and the price stays the same. I apologise for the delay."
     }
-  ]
+   ]
+  },
+  {
+   "id": "b1-u2",
+   "title": {
+    "ar": "خطة سفر",
+    "en": "Planning a trip"
+   },
+   "sub": {
+    "ar": "تخطط على حسب الجو والشرط الأول",
+    "en": "Planning around conditions"
+   },
+   "situation": {
+    "ar": "عمر وسارة بيفكروا يسافروا دهب في الويك إند. الخطة كلها مربوطة بالجو: لو الجو حلو هيغوصوا، ولو مطر هيفضلوا في القاهرة.",
+    "en": "Omar and Sara are thinking about a weekend in Dahab. The whole plan depends on the weather: if it is good they will dive, if it rains they will stay in Cairo."
+   },
+   "dialogue": [
+    [
+     "Sara",
+     "Have you decided about the trip?",
+     "قررت في موضوع الرحلة؟"
+    ],
+    [
+     "Omar",
+     "Not yet. If the weather is good, we will go to Dahab.",
+     "لسه. لو الجو حلو، هنروح دهب."
+    ],
+    [
+     "Sara",
+     "If we go, will you book the bus?",
+     "لو رحنا، هتحجز الأتوبيس؟"
+    ],
+    [
+     "Omar",
+     "Yes. And if the bus is full, we will take the car.",
+     "أيوه. ولو الأتوبيس مليان، هناخد العربية."
+    ],
+    [
+     "Sara",
+     "What if it rains?",
+     "ولو نزل مطر؟"
+    ],
+    [
+     "Omar",
+     "If it rains, we will stay in Cairo and study.",
+     "لو نزل مطر، هنقعد في القاهرة وندرس."
+    ],
+    [
+     "Sara",
+     "Deal. I will check the forecast tonight.",
+     "اتفقنا. هشوف توقعات الجو النهارده بالليل."
+    ]
+   ],
+   "vocab": [
+    [
+     "forecast",
+     "توقعات الجو",
+     "n",
+     "I will check the forecast."
+    ],
+    [
+     "book",
+     "يحجز",
+     "v",
+     "I will book the bus."
+    ],
+    [
+     "full",
+     "مليان",
+     "adj",
+     "The bus is full."
+    ],
+    [
+     "dive",
+     "يغوص",
+     "v",
+     "We will dive in Dahab."
+    ],
+    [
+     "trip",
+     "رحلة",
+     "n",
+     "The trip is next weekend."
+    ],
+    [
+     "weather",
+     "جو",
+     "n",
+     "The weather is good."
+    ],
+    [
+     "decide",
+     "يقرر",
+     "v",
+     "Have you decided yet?"
+    ],
+    [
+     "unless",
+     "إلا لو",
+     "conj",
+     "Unless it rains, we will go."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الشرط الأول: if + مضارع، will + فعل",
+     "en": "First conditional"
+    },
+    "ar": "الشرط الأول بيتكلم عن حاجة ممكنة في المستقبل:\nIf the weather is good, we will go to Dahab.\nالشكل: if + مضارع بسيط , will + الفعل الأصلي.\nمهم جدًا: مبنحطش will بعد if:\nIf it will rain ✗ — If it rains ✓\nunless = if not:\nUnless it rains, we will go. — إلا لو نزل مطر، هنروح.\nممكن نستخدم can / might بدل will لو الحاجة مش مؤكدة.",
+    "en": "First conditional: if + present simple, will + base verb. Never will after if. unless means if not.",
+    "table": [
+     [
+      "الشرط",
+      "النتيجة"
+     ],
+     [
+      "If the weather is good,",
+      "we will go to Dahab."
+     ],
+     [
+      "If the bus is full,",
+      "we will take the car."
+     ],
+     [
+      "Unless it rains,",
+      "we will leave on Friday."
+     ],
+     [
+      "If you book now,",
+      "it will be cheaper."
+     ]
+    ],
+    "examples": [
+     [
+      "If it rains, we will stay in Cairo.",
+      "لو نزل مطر، هنقعد في القاهرة."
+     ],
+     [
+      "Unless the bus is full, we will take it.",
+      "إلا لو الأتوبيس مليان، هناخده."
+     ],
+     [
+      "If you come early, we can have coffee first.",
+      "لو جيت بدري، نقدر نشرب قهوة الأول."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الفاصلة بين الشرط والنتيجة بتتشال لو بدأت بالنتيجة: We will go if the weather is good.",
+      "en": "No comma when the result comes first."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "If the weather ___ good, we will go.",
+     [
+      "is",
+      "will be",
+      "was",
+      "be"
+     ],
+     0,
+     "بعد if بنستخدم المضارع البسيط.",
+     "After if: present simple."
+    ],
+    [
+     "If it ___, we will stay at home.",
+     [
+      "rains",
+      "will rain",
+      "rained",
+      "raining"
+     ],
+     0,
+     "مفيش will بعد if.",
+     "No will after if."
+    ],
+    [
+     "I will call you if I ___ late.",
+     [
+      "will be",
+      "am",
+      "was",
+      "be"
+     ],
+     1,
+     "الشرط في المضارع البسيط.",
+     "Condition in present simple."
+    ],
+    [
+     "___ it rains, we will cancel the trip.",
+     [
+      "Unless",
+      "If",
+      "When",
+      "Because"
+     ],
+     1,
+     "لو نزل مطر = if it rains.",
+     "If it rains."
+    ],
+    [
+     "We ___ take the car if the bus is full.",
+     [
+      "will",
+      "are",
+      "do",
+      "have"
+     ],
+     0,
+     "النتيجة بـ will.",
+     "Result takes will."
+    ],
+    [
+     "If you ___ the tickets, I will pay for dinner.",
+     [
+      "book",
+      "will book",
+      "booked",
+      "booking"
+     ],
+     0,
+     "بعد if مضارع بسيط.",
+     "After if: present simple."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 خطط بشرط: لو حصل كذا، هعمل كذا.",
+      "en": "Write 3 conditional plans: if this happens, I will do that."
+     },
+     "hint": {
+      "ar": "If ... , I will ... / Unless ... , I will ...",
+      "en": "If ... , I will ... / Unless ... , I will ..."
+     },
+     "sample": "If the weather is good, I will go to the beach. If my friend is free, we will travel together. Unless it rains, we will leave on Friday morning."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب رسالة لصاحبك تقترح عليه خطة سفر بشرطين.",
+      "en": "Write a message to a friend proposing a trip with two conditions."
+     },
+     "hint": {
+      "ar": "If we leave early, ... / If the tickets are expensive, ...",
+      "en": "If we leave early, ... / If the tickets are expensive, ..."
+     },
+     "sample": "If we leave early on Friday, we will arrive before lunch. If the tickets are too expensive, we will take the bus instead."
+    }
+   ]
+  },
+  {
+   "id": "b1-u3",
+   "title": {
+    "ar": "اجتماع شغل",
+    "en": "A team meeting"
+   },
+   "sub": {
+    "ar": "تقترح وتطلب بأدب وتتكلم عن حاجة تخيلية",
+    "en": "Suggesting, requesting politely, imagining"
+   },
+   "situation": {
+    "ar": "اجتماع فريق قبل تسليم تقرير يوم الخميس. عمر عايز وقت أكتر للمراجعة، والمدير عايز ملخص قصير الأول.",
+    "en": "A team meeting before a Thursday deadline. Omar wants more time to check the numbers, and the manager wants a short summary first."
+   },
+   "dialogue": [
+    [
+     "Manager",
+     "We need to finish the report by Thursday.",
+     "محتاجين نخلص التقرير قبل الخميس."
+    ],
+    [
+     "Omar",
+     "If we had more time, we could check the numbers again.",
+     "لو كان عندنا وقت أكتر، كنا نقدر نراجع الأرقام تاني."
+    ],
+    [
+     "Manager",
+     "Could you send me the draft today?",
+     "ممكن تبعتلي المسودة النهارده؟"
+    ],
+    [
+     "Omar",
+     "Of course. Would you mind if I changed the format?",
+     "طبعاً. تمانع لو غيرت الشكل؟"
+    ],
+    [
+     "Manager",
+     "Not at all. I would rather see a short summary first.",
+     "ولا يهمني. أنا أفضل أشوف ملخص قصير الأول."
+    ],
+    [
+     "Omar",
+     "I will add a one-page summary.",
+     "هضيف ملخص صفحة واحدة."
+    ],
+    [
+     "Manager",
+     "That would be great.",
+     "ده هيبقى ممتاز."
+    ]
+   ],
+   "vocab": [
+    [
+     "draft",
+     "مسودة",
+     "n",
+     "Send me the draft today."
+    ],
+    [
+     "deadline",
+     "آخر ميعاد",
+     "n",
+     "The deadline is Thursday."
+    ],
+    [
+     "summary",
+     "ملخص",
+     "n",
+     "Add a short summary."
+    ],
+    [
+     "format",
+     "شكل / تنسيق",
+     "n",
+     "Can I change the format?"
+    ],
+    [
+     "suggest",
+     "يقترح",
+     "v",
+     "I suggest a shorter report."
+    ],
+    [
+     "agree",
+     "يوافق",
+     "v",
+     "I agree with you."
+    ],
+    [
+     "prefer",
+     "يفضل",
+     "v",
+     "I prefer a short summary."
+    ],
+    [
+     "would rather",
+     "أفضل",
+     "phrase",
+     "I would rather start now."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الشرط التاني والطلب المؤدب",
+     "en": "Second conditional and polite requests"
+    },
+    "ar": "الشرط التاني لحاجة تخيلية أو مش حقيقية في الحاضر:\nIf we had more time, we could check the numbers.\nلو كان عندنا وقت (احنا مش عندنا)، كنا نقدر نراجع.\nالشكل: if + ماضي بسيط , would / could + الفعل الأصلي.\nالطلب المؤدب في الشغل:\nCould you send me the draft? — ممكن تبعتلي المسودة؟\nWould you mind changing the format? — تمانع تغير الشكل؟\nالرد: Not at all. (مفيش مشكلة)\nI would rather + فعل = أفضل: I would rather see a summary first.",
+    "en": "Second conditional for unreal present situations: if + past simple, would/could + base. Polite requests: Could you ...? Would you mind + -ing?",
+    "table": [
+     [
+      "الشكل",
+      "المثال",
+      "المعنى"
+     ],
+     [
+      "if + past, would + base",
+      "If I had time, I would help.",
+      "تخيلي في الحاضر"
+     ],
+     [
+      "Could you ...?",
+      "Could you send it today?",
+      "طلب مؤدب"
+     ],
+     [
+      "Would you mind + ing?",
+      "Would you mind waiting?",
+      "طلب ألطف"
+     ],
+     [
+      "I would rather + base",
+      "I would rather start now.",
+      "تفضيل"
+     ]
+    ],
+    "examples": [
+     [
+      "If I were the manager, I would change the deadline.",
+      "لو كنت المدير، كنت غيرت الموعد النهائي."
+     ],
+     [
+      "Could you check these numbers, please?",
+      "ممكن تراجع الأرقام دي لو سمحت؟"
+     ],
+     [
+      "Would you mind sending it by email?",
+      "تمانع تبعتها بالإيميل؟"
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "بعد Would you mind بنستخدم الفعل + ing، مش to: Would you mind opening the window?",
+      "en": "Would you mind + -ing."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "If I ___ more time, I would check everything.",
+     [
+      "have",
+      "had",
+      "will have",
+      "having"
+     ],
+     1,
+     "الشرط التاني: ماضي بسيط بعد if.",
+     "Second conditional: past simple after if."
+    ],
+    [
+     "If we had a car, we ___ drive to Dahab.",
+     [
+      "will",
+      "would",
+      "can",
+      "are"
+     ],
+     1,
+     "النتيجة: would + فعل.",
+     "Result: would + base."
+    ],
+    [
+     "___ you send me the draft, please?",
+     [
+      "Could",
+      "Do",
+      "Are",
+      "Have"
+     ],
+     0,
+     "الطلب المؤدب بـ Could you.",
+     "Polite request: Could you."
+    ],
+    [
+     "Would you mind ___ the format?",
+     [
+      "change",
+      "changing",
+      "to change",
+      "changed"
+     ],
+     1,
+     "بعد would you mind الفعل + ing.",
+     "Would you mind + -ing."
+    ],
+    [
+     "I would rather ___ a summary first.",
+     [
+      "see",
+      "to see",
+      "seeing",
+      "saw"
+     ],
+     0,
+     "بعد would rather الفعل الأصلي.",
+     "would rather + base verb."
+    ],
+    [
+     "If he ___ harder, he would finish on time.",
+     [
+      "works",
+      "worked",
+      "will work",
+      "working"
+     ],
+     1,
+     "if + ماضي بسيط.",
+     "if + past simple."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 طلبات مؤدبة لزميل شغل.",
+      "en": "Write 3 polite requests to a colleague."
+     },
+     "hint": {
+      "ar": "Could you ...? / Would you mind ...?",
+      "en": "Could you ...? / Would you mind ...?"
+     },
+     "sample": "Could you send me the draft today? Would you mind checking the numbers before Thursday? Could you also add a short summary?"
+    },
+    {
+     "prompt": {
+      "ar": "اكتب جملتين تخيل فيهما حاجة مش موجودة عندك دلوقتي.",
+      "en": "Write two sentences imagining something you don't have now."
+     },
+     "hint": {
+      "ar": "If I had ... , I would ...",
+      "en": "If I had ... , I would ..."
+     },
+     "sample": "If I had a bigger office, I would put a second screen on my desk. If we had more time, we could test everything properly."
+    }
+   ]
+  },
+  {
+   "id": "b1-u4",
+   "title": {
+    "ar": "إيميل رسمي",
+    "en": "A formal email"
+   },
+   "sub": {
+    "ar": "تكتب للمورد عن تأخير التسليم",
+    "en": "Writing to a supplier about a late delivery"
+   },
+   "situation": {
+    "ar": "شركة عمر استلمت طلب متأخر تلات أسابيع. عمر بيكتب إيميل رسمي للمورد مع منى، وبيراجعوا الصيغة سوا قبل الإرسال.",
+    "en": "Omar's company is waiting for an order that is three weeks late. He drafts a formal email to the supplier with Mona and they check the wording before sending."
+   },
+   "dialogue": [
+    [
+     "Omar",
+     "I am writing to the supplier about the late delivery.",
+     "بكتب للمورد عن التأخير في التسليم."
+    ],
+    [
+     "Mona",
+     "Keep it formal. The order was placed three weeks ago.",
+     "خليها رسمية. الطلب اتعمل من تلات أسابيع."
+    ],
+    [
+     "Omar",
+     "Should I say the goods have not been delivered?",
+     "أقول إن البضاعة ما اتسلمتش؟"
+    ],
+    [
+     "Mona",
+     "Yes, and ask when they will be sent.",
+     "أيوه، واسأل هيتبعتوا امتى."
+    ],
+    [
+     "Omar",
+     "I have written: The invoice was sent twice.",
+     "كتبت: الفاتورة اتبعتت مرتين."
+    ],
+    [
+     "Mona",
+     "Good. End with: I look forward to your reply.",
+     "تمام. اختم بـ: في انتظار ردكم."
+    ],
+    [
+     "Omar",
+     "Done. I will send it now.",
+     "خلصت. هبعتها دلوقتي."
+    ]
+   ],
+   "vocab": [
+    [
+     "supplier",
+     "مورد",
+     "n",
+     "The supplier is late."
+    ],
+    [
+     "delivery",
+     "تسليم",
+     "n",
+     "The delivery is three weeks late."
+    ],
+    [
+     "invoice",
+     "فاتورة",
+     "n",
+     "The invoice was sent twice."
+    ],
+    [
+     "goods",
+     "بضاعة",
+     "n",
+     "The goods have not been delivered."
+    ],
+    [
+     "order",
+     "طلب / أوردر",
+     "n",
+     "The order was placed in April."
+    ],
+    [
+     "attach",
+     "يرفق",
+     "v",
+     "Please find the file attached."
+    ],
+    [
+     "regarding",
+     "بخصوص",
+     "prep",
+     "I am writing regarding the delivery."
+    ],
+    [
+     "look forward to",
+     "في انتظار",
+     "phrase",
+     "I look forward to your reply."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المبني للمجهول والإيميل الرسمي",
+     "en": "The passive and formal email"
+    },
+    "ar": "المبني للمجهول بيحول التركيز من اللي عمل الحاجة للحاجة نفسها:\nThey placed the order → The order was placed.\nالشكل: be + التصريف التالت.\nالمضارع: The invoice is sent every month.\nالماضي: The order was placed three weeks ago.\nالتام: The goods have not been delivered.\nالرسمي في الإيميل:\nI am writing regarding ... / Please find the file attached. / I look forward to your reply.\nوبنتجنب الاختصارات: I am مش I'm، و do not مش don't.",
+    "en": "Passive: be + past participle, focus on the action or object. Formal email openers and closers, and no contractions.",
+    "table": [
+     [
+      "الزمن",
+      "المبني للمعلوم",
+      "المبني للمجهول"
+     ],
+     [
+      "مضارع",
+      "We send the invoice.",
+      "The invoice is sent."
+     ],
+     [
+      "ماضي",
+      "They placed the order.",
+      "The order was placed."
+     ],
+     [
+      "تام",
+      "They have not delivered the goods.",
+      "The goods have not been delivered."
+     ],
+     [
+      "مستقبل",
+      "We will send it tomorrow.",
+      "It will be sent tomorrow."
+     ]
+    ],
+    "examples": [
+     [
+      "The order was placed three weeks ago.",
+      "الطلب اتعمل من تلات أسابيع."
+     ],
+     [
+      "Please find the invoice attached.",
+      "تجد الفاتورة مرفقة."
+     ],
+     [
+      "I am writing regarding the late delivery.",
+      "بكتب بخصوص التأخير في التسليم."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "في الإيميل الرسمي متكتبش I'm أو don't. اكتب I am و do not.",
+      "en": "Formal writing avoids contractions."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "The order ___ placed three weeks ago.",
+     [
+      "was",
+      "were",
+      "is",
+      "has"
+     ],
+     0,
+     "الطلب مفرد والماضي مجهول: was placed.",
+     "Singular past passive: was placed."
+    ],
+    [
+     "The goods have not ___ delivered.",
+     [
+      "be",
+      "been",
+      "being",
+      "was"
+     ],
+     1,
+     "التام المجهول: have been + التصريف التالت.",
+     "Perfect passive: have been."
+    ],
+    [
+     "The invoice ___ sent twice.",
+     [
+      "was",
+      "were",
+      "have",
+      "has"
+     ],
+     0,
+     "الفاتورة مفرد: was sent.",
+     "Singular: was sent."
+    ],
+    [
+     "Please find the report ___.",
+     [
+      "attached",
+      "attach",
+      "attaching",
+      "attaches"
+     ],
+     0,
+     "attached = مرفق.",
+     "attached."
+    ],
+    [
+     "I look forward ___ your reply.",
+     [
+      "to",
+      "for",
+      "at",
+      "on"
+     ],
+     0,
+     "look forward to + اسم.",
+     "look forward to."
+    ],
+    [
+     "Our office ___ in Cairo.",
+     [
+      "is located",
+      "locates",
+      "locating",
+      "locate"
+     ],
+     0,
+     "المبني للمجهول: is located.",
+     "Passive: is located."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب إيميل رسمي قصير للمورد: الطلب اتأخر 3 أسابيع، البضاعة ما وصلتش، واسأل امتى هتتبعت.",
+      "en": "Write a short formal email to a supplier: the order is three weeks late, the goods have not arrived, ask when they will be sent."
+     },
+     "hint": {
+      "ar": "I am writing regarding ... / The order was placed ... / I look forward to ...",
+      "en": "I am writing regarding ... / The order was placed ... / I look forward to ..."
+     },
+     "sample": "Dear Sir, I am writing regarding order 4471. The order was placed three weeks ago, but the goods have not been delivered. Please confirm when they will be sent. I look forward to your reply. Regards, Omar."
+    },
+    {
+     "prompt": {
+      "ar": "حول الجملتين للمبني للمجهول: They sent the invoice. / They have not delivered the goods.",
+      "en": "Rewrite in the passive: They sent the invoice. / They have not delivered the goods."
+     },
+     "hint": {
+      "ar": "be + التصريف التالت",
+      "en": "be + past participle"
+     },
+     "sample": "The invoice was sent. The goods have not been delivered."
+    }
+   ]
+  },
+  {
+   "id": "b1-u5",
+   "title": {
+    "ar": "صحة وعادات",
+    "en": "Health and habits"
+   },
+   "sub": {
+    "ar": "تحكي عن عادة قديمة وقواعد جديدة",
+    "en": "Old habits and new rules"
+   },
+   "situation": {
+    "ar": "عمر اشترك في جيم بعد سنين من غير رياضة. المدرب بيسأله عن عاداته القديمة، وبيشرحله القواعد: لازم تبدأ بالراحة، ومش لازم تيجي كل يوم.",
+    "en": "Omar joins a gym after years without exercise. The trainer asks about his old habits and explains the rules: start slowly, and you don't have to come every day."
+   },
+   "dialogue": [
+    [
+     "Trainer",
+     "Do you exercise every day?",
+     "بتتمرن كل يوم؟"
+    ],
+    [
+     "Omar",
+     "I used to play football, but I stopped two years ago.",
+     "كنت بلعب كورة، بس بطلت من سنتين."
+    ],
+    [
+     "Trainer",
+     "You have to start slowly.",
+     "لازم تبدأ بالراحة."
+    ],
+    [
+     "Omar",
+     "Must I come every day?",
+     "لازم أجي كل يوم؟"
+    ],
+    [
+     "Trainer",
+     "No, you don't have to. Three times a week is enough.",
+     "لا، مش لازم. تلات مرات في الأسبوع كفاية."
+    ],
+    [
+     "Omar",
+     "I should change my diet too, right?",
+     "المفروض أغير أكلي كمان، صح؟"
+    ],
+    [
+     "Trainer",
+     "Yes, you should, but you don't have to give up coffee.",
+     "أيوه المفروض، بس مش لازم تبطل قهوة."
+    ]
+   ],
+   "vocab": [
+    [
+     "used to",
+     "كان بيعمل (وبطّل)",
+     "phrase",
+     "I used to play football."
+    ],
+    [
+     "exercise",
+     "يتمرن",
+     "v",
+     "I exercise three times a week."
+    ],
+    [
+     "give up",
+     "يبطل",
+     "v",
+     "He gave up smoking."
+    ],
+    [
+     "diet",
+     "نظام أكل",
+     "n",
+     "I should change my diet."
+    ],
+    [
+     "routine",
+     "روتين",
+     "n",
+     "My routine is simple."
+    ],
+    [
+     "injury",
+     "إصابة",
+     "n",
+     "He had a knee injury."
+    ],
+    [
+     "habit",
+     "عادة",
+     "n",
+     "Reading is a good habit."
+    ],
+    [
+     "enough",
+     "كفاية",
+     "adj",
+     "Three times a week is enough."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "used to وقواعد الالتزام",
+     "en": "used to and modals of obligation"
+    },
+    "ar": "used to + الفعل الأصلي: عادة كانت موجودة وبقت خلاص:\nI used to play football. — كنت بلعب كورة (وبطّلت).\nالسؤال: Did you use to play? (من غير d)\nالنفي: I didn't use to exercise.\nقواعد الالتزام:\nmust = لازم، قوي، من المتكلم.\nhave to = لازم، قاعدة من بره (شغل، قانون).\ndon't have to = مش لازم، مسموح متعملش.\nmustn't = ممنوع.\nshould = المفروض / نصيحة.",
+    "en": "used to + base for past habits that stopped. must / have to for obligation, don't have to for no obligation, mustn't for prohibition, should for advice.",
+    "table": [
+     [
+      "الكلمة",
+      "المعنى",
+      "مثال"
+     ],
+     [
+      "used to",
+      "كان بيعمل وبطّل",
+      "I used to play football."
+     ],
+     [
+      "must",
+      "لازم (قوي)",
+      "You must wear shoes here."
+     ],
+     [
+      "have to",
+      "لازم (قاعدة)",
+      "I have to work on Sunday."
+     ],
+     [
+      "don't have to",
+      "مش لازم",
+      "You don't have to come."
+     ],
+     [
+      "mustn't",
+      "ممنوع",
+      "You mustn't smoke here."
+     ],
+     [
+      "should",
+      "المفروض",
+      "You should rest."
+     ]
+    ],
+    "examples": [
+     [
+      "I used to play football every Friday.",
+      "كنت بلعب كورة كل جمعة."
+     ],
+     [
+      "You don't have to come every day.",
+      "مش لازم تيجي كل يوم."
+     ],
+     [
+      "You mustn't use the machines without a trainer.",
+      "ممنوع تستخدم الأجهزة من غير مدرب."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "خد بالك: don't have to = مش لازم، لكن mustn't = ممنوع. الاتنين مختلفين تمامًا.",
+      "en": "don't have to = not necessary; mustn't = forbidden."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ play football, but I stopped.",
+     [
+      "used to",
+      "use to",
+      "am used to",
+      "used"
+     ],
+     0,
+     "العادة القديمة: used to + فعل.",
+     "Past habit: used to + base."
+    ],
+    [
+     "You ___ come every day. Three times is enough.",
+     [
+      "mustn't",
+      "don't have to",
+      "shouldn't",
+      "can't"
+     ],
+     1,
+     "مش لازم = don't have to.",
+     "Not necessary: don't have to."
+    ],
+    [
+     "She ___ smoke here. It is forbidden.",
+     [
+      "doesn't have to",
+      "mustn't",
+      "shouldn't",
+      "needn't"
+     ],
+     1,
+     "ممنوع = mustn't.",
+     "Forbidden: mustn't."
+    ],
+    [
+     "I ___ change my diet.",
+     [
+      "should",
+      "have to",
+      "must",
+      "can"
+     ],
+     0,
+     "نصيحة: should.",
+     "Advice: should."
+    ],
+    [
+     "Did you ___ play tennis?",
+     [
+      "used to",
+      "use to",
+      "using to",
+      "used"
+     ],
+     1,
+     "بعد did بنقول use to من غير d.",
+     "After did: use to."
+    ],
+    [
+     "He ___ work on Fridays. It is a company rule.",
+     [
+      "has to",
+      "should",
+      "used to",
+      "mustn't"
+     ],
+     0,
+     "قاعدة من الشركة: has to.",
+     "External rule: has to."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن عادة قديمة عندك بطلتها.",
+      "en": "Write 3 sentences about an old habit you stopped."
+     },
+     "hint": {
+      "ar": "I used to ... / I stopped ... years ago.",
+      "en": "I used to ... / I stopped ... years ago."
+     },
+     "sample": "I used to play football every Friday with my friends. I used to wake up at six to run. I stopped two years ago because of work."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب 3 قواعد في شغلك أو جامعتك بـ have to و mustn't.",
+      "en": "Write 3 rules at your work or university using have to and mustn't."
+     },
+     "hint": {
+      "ar": "You have to ... / You mustn't ...",
+      "en": "You have to ... / You mustn't ..."
+     },
+     "sample": "You have to arrive before nine. You have to wear your ID card. You mustn't smoke inside the building."
+    }
+   ]
+  },
+  {
+   "id": "b1-u6",
+   "title": {
+    "ar": "خبر في الجرنال",
+    "en": "A news story"
+   },
+   "sub": {
+    "ar": "تنقل كلام غيرك وتحكي عن حاجة بجملة وصفية",
+    "en": "Reporting what others said"
+   },
+   "situation": {
+    "ar": "سارة وعمر بيتكلموا عن خبر افتتاح خط مترو جديد. بينقلوا كلام الوزير، وبيتكلموا عن الناس اللي هيستفيدوا.",
+    "en": "Sara and Omar discuss the news of a new metro line opening. They report what the minister said and talk about the people who will benefit."
+   },
+   "dialogue": [
+    [
+     "Sara",
+     "Did you read the news? They said the new metro line opened.",
+     "قريت الخبر؟ قالوا إن خط المترو الجديد اتفتح."
+    ],
+    [
+     "Omar",
+     "Yes, the minister said it would open in March.",
+     "أيوه، الوزير قال إنه هيفتح في مارس."
+    ],
+    [
+     "Sara",
+     "He also said the ticket price would not change.",
+     "قال كمان إن سعر التذكرة مش هيتغير."
+    ],
+    [
+     "Omar",
+     "The line, which cost six billion pounds, is the longest in Africa.",
+     "الخط، اللي كلف ستة مليار جنيه، هو الأطول في أفريقيا."
+    ],
+    [
+     "Sara",
+     "People who live in the east will save an hour a day.",
+     "الناس اللي عايشين في الشرق هيوفروا ساعة في اليوم."
+    ],
+    [
+     "Omar",
+     "My colleague told me he would try it on Friday.",
+     "زميلي قالي إنه هيجربه الجمعة."
+    ],
+    [
+     "Sara",
+     "Let us go together.",
+     "تعال نروح مع بعض."
+    ]
+   ],
+   "vocab": [
+    [
+     "news",
+     "أخبار",
+     "n",
+     "Did you read the news?"
+    ],
+    [
+     "minister",
+     "وزير",
+     "n",
+     "The minister opened the line."
+    ],
+    [
+     "announce",
+     "يعلن",
+     "v",
+     "They announced a new price."
+    ],
+    [
+     "according to",
+     "حسب",
+     "phrase",
+     "According to the report, it is open."
+    ],
+    [
+     "line",
+     "خط",
+     "n",
+     "The new line is the longest."
+    ],
+    [
+     "save time",
+     "يوفر وقت",
+     "phrase",
+     "The metro saves time."
+    ],
+    [
+     "report",
+     "تقرير / خبر",
+     "n",
+     "The report says the price is stable."
+    ],
+    [
+     "opening",
+     "افتتاح",
+     "n",
+     "The opening was on Sunday."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الكلام المنقول والجمل الوصفية",
+     "en": "Reported speech and relative clauses"
+    },
+    "ar": "الكلام المنقول: بننقل كلام حد تاني من غير علامات تنصيص:\n\"It will open in March.\" → He said it would open in March.\nبنرجع الزمن خطوة:\nwill → would / is → was / can → could / have → had\nsay + الجملة، لكن tell + الشخص:\nHe said that ... / He told me that ...\nالجمل الوصفية:\nwho للناس: People who live in the east ...\nwhich / that للأشياء: The line, which cost six billion pounds, ...",
+    "en": "Reported speech shifts the tense back one step. say + clause; tell + person + clause. Relative clauses: who for people, which/that for things.",
+    "table": [
+     [
+      "الكلام الأصلي",
+      "الكلام المنقول"
+     ],
+     [
+      "\"It will open.\"",
+      "He said it would open."
+     ],
+     [
+      "\"The price is stable.\"",
+      "She said the price was stable."
+     ],
+     [
+      "\"I can try it.\"",
+      "He said he could try it."
+     ],
+     [
+      "\"We have finished.\"",
+      "They said they had finished."
+     ]
+    ],
+    "examples": [
+     [
+      "He said it would open in March.",
+      "قال إنه هيفتح في مارس."
+     ],
+     [
+      "People who live in the east will save time.",
+      "الناس اللي عايشين في الشرق هيوفروا وقت."
+     ],
+     [
+      "The line, which cost six billion pounds, is the longest.",
+      "الخط، اللي كلف ستة مليار جنيه، هو الأطول."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "بعد say بنحط الجملة على طول، وبعد tell بنحط الشخص الأول: He told me ... مش He said me.",
+      "en": "He said that ... / He told me that ..."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "He said it ___ open in March.",
+     [
+      "will",
+      "would",
+      "is",
+      "was"
+     ],
+     1,
+     "will بترجع would في الكلام المنقول.",
+     "will → would."
+    ],
+    [
+     "She told ___ the price would not change.",
+     [
+      "me",
+      "to me",
+      "I",
+      "my"
+     ],
+     0,
+     "tell + الشخص على طول.",
+     "tell + person."
+    ],
+    [
+     "The line, ___ cost six billion pounds, is the longest.",
+     [
+      "who",
+      "which",
+      "where",
+      "whose"
+     ],
+     1,
+     "which للأشياء.",
+     "which for things."
+    ],
+    [
+     "People ___ live in the east will save time.",
+     [
+      "which",
+      "who",
+      "where",
+      "what"
+     ],
+     1,
+     "who للناس.",
+     "who for people."
+    ],
+    [
+     "According ___ the report, the line is open.",
+     [
+      "to",
+      "for",
+      "with",
+      "at"
+     ],
+     0,
+     "according to = حسب.",
+     "according to."
+    ],
+    [
+     "The station ___ we met is the biggest in the city.",
+     [
+      "which",
+      "where",
+      "who",
+      "when"
+     ],
+     1,
+     "where للمكان.",
+     "where for places."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل تنقل فيها كلام زميلك في الشغل عن خطة أو اجتماع.",
+      "en": "Write 3 sentences reporting what a colleague said about a plan or a meeting."
+     },
+     "hint": {
+      "ar": "He said (that) ... / She told me (that) ...",
+      "en": "He said (that) ... / She told me (that) ..."
+     },
+     "sample": "My manager said the meeting would start at ten. She told me the report was ready. She also said we could leave early on Thursday."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب ملخص قصير لخبر، واستخدم جملة وصفية بـ which أو who.",
+      "en": "Write a short news summary using a relative clause with which or who."
+     },
+     "hint": {
+      "ar": "According to ... / ..., which ... / People who ...",
+      "en": "According to ... / ..., which ... / People who ..."
+     },
+     "sample": "According to the news, the city opened a new metro line, which cost six billion pounds. People who live in the east will save an hour every day."
+    }
+   ]
+  },
+  {
+   "id": "b1-u7",
+   "title": {
+    "ar": "الشنطة ضاعت",
+    "en": "Lost luggage at the airport"
+   },
+   "sub": {
+    "ar": "اتكلم مع خدمة العملاء عن شنطة ضايعة",
+    "en": "Report a lost bag and ask what happens next"
+   },
+   "situation": {
+    "ar": "كريم وصل القاهرة وجرّ الشنطة مش موجودة على السير. بيتكلم مع موظف في مكتب المفقودات.",
+    "en": "Karim landed in Cairo and his suitcase is not on the belt. He talks to a member of staff at the lost luggage desk."
+   },
+   "dialogue": [
+    [
+     "Karim",
+     "Excuse me. My suitcase has not arrived.",
+     "لو سمحت. شنطتي مجتش."
+    ],
+    [
+     "Staff",
+     "Which flight were you on?",
+     "حضرتك كنت على أنهي رحلة؟"
+    ],
+    [
+     "Karim",
+     "Flight MS 985 from Dubai. The bag was checked in at the desk.",
+     "رحلة MS 985 من دبي. الشنطة اتسجلت على الكاونتر."
+    ],
+    [
+     "Staff",
+     "I am sorry. Has it been found yet?",
+     "أنا آسف. هل اتعرفت عليها؟"
+    ],
+    [
+     "Karim",
+     "No, nothing has been found. I have been waiting for forty minutes.",
+     "لأ، مفيش حاجة اتلقت. أنا مستني أربعين دقيقة."
+    ],
+    [
+     "Staff",
+     "The bags are being checked now. Please fill in this form.",
+     "بيتم فحص الشنط دلوقتي. لو سمحت املا الاستمارة دي."
+    ],
+    [
+     "Karim",
+     "Will my bag be sent to my hotel?",
+     "الشنطة هتتبعت للفندق؟"
+    ],
+    [
+     "Staff",
+     "Yes. It will be delivered as soon as it is found.",
+     "أيوه. هتتسلم أول ما تتلاقى."
+    ]
+   ],
+   "vocab": [
+    [
+     "suitcase",
+     "شنطة سفر",
+     "n",
+     "My suitcase is missing."
+    ],
+    [
+     "luggage",
+     "أمتعة",
+     "n",
+     "The luggage is on the belt."
+    ],
+    [
+     "belt",
+     "سير الشنط",
+     "n",
+     "Wait at the belt."
+    ],
+    [
+     "flight",
+     "رحلة جوية",
+     "n",
+     "My flight was delayed."
+    ],
+    [
+     "check in",
+     "يسجّل الشنطة",
+     "phr",
+     "The bag was checked in at the desk."
+    ],
+    [
+     "deliver",
+     "يوصل",
+     "v",
+     "It will be delivered to your hotel."
+    ],
+    [
+     "fill in",
+     "يملا",
+     "phr",
+     "Please fill in this form."
+    ],
+    [
+     "report",
+     "يبلّغ",
+     "v",
+     "I need to report a lost bag."
+    ],
+    [
+     "compensation",
+     "تعويض",
+     "n",
+     "You can ask for compensation."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المبني للمجهول",
+     "en": "The passive voice"
+    },
+    "ar": "بنستخدم المبني للمجهول لما المهم هو الحاجة اللي حصلت مش اللي عملها.\nالتكوين: am/is/are/was/were + التصريف التالت.\nThe bag was checked in at the desk. (الشنطة اتسجلت)\nThe bags are being checked now. (بيتم فحصها دلوقتي)\nIt will be delivered tomorrow. (هتتسلم بكرة)\nولو عايز تقول مين عمل الحاجة بنستخدم by: The form was filled in by the passenger.",
+    "en": "Use the passive when the action matters more than the doer: was/were + past participle, is/are being + past participle, will be + past participle. Add by + person when the doer matters.",
+    "table": [
+     [
+      "الزمن",
+      "المبني للمجهول"
+     ],
+     [
+      "مضارع بسيط",
+      "The bag is checked."
+     ],
+     [
+      "ماضي بسيط",
+      "The bag was checked."
+     ],
+     [
+      "مستمر",
+      "The bag is being checked."
+     ],
+     [
+      "مستقبل",
+      "The bag will be checked."
+     ]
+    ],
+    "examples": [
+     [
+      "My suitcase has not been found.",
+      "شنطتي متلقتش."
+     ],
+     [
+      "The bags are being checked now.",
+      "الشنط بيتم فحصها دلوقتي."
+     ],
+     [
+      "It will be delivered to your hotel.",
+      "هتتسلم للفندق بتاعك."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الفعل في المبني للمجهول دايمًا التصريف التالت: checked, delivered, found.",
+      "en": "The passive always uses the past participle."
+     },
+     {
+      "ar": "لو عايز تقول مين عمل الحاجة، ضيف by في الآخر.",
+      "en": "Add by + doer when you need to say who did it."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "My suitcase ___ at the desk.",
+     [
+      "was checked in",
+      "checked in",
+      "is checking in",
+      "has check in"
+     ],
+     0,
+     "المبني للمجهول في الماضي: was + التصريف التالت.",
+     "Past passive: was + past participle."
+    ],
+    [
+     "The bags ___ at the moment.",
+     [
+      "are being checked",
+      "are checking",
+      "check",
+      "is checked"
+     ],
+     0,
+     "مضارع مستمر مبني للمجهول: are being + التصريف التالت.",
+     "Present continuous passive: are being + past participle."
+    ],
+    [
+     "Your bag ___ to the hotel tomorrow.",
+     [
+      "will be delivered",
+      "will deliver",
+      "delivers",
+      "is deliver"
+     ],
+     0,
+     "مستقبل مبني للمجهول: will be + التصريف التالت.",
+     "Future passive: will be + past participle."
+    ],
+    [
+     "The form ___ by the passenger.",
+     [
+      "was filled in",
+      "filled in",
+      "was filling",
+      "fills"
+     ],
+     0,
+     "was filled in = اتليت.",
+     "was filled in = the form was completed."
+    ],
+    [
+     "Has the bag ___ yet?",
+     [
+      "been found",
+      "found",
+      "be find",
+      "finding"
+     ],
+     0,
+     "المضارع التام المبني للمجهول: has been + التصريف التالت.",
+     "Present perfect passive: has been + past participle."
+    ],
+    [
+     "Nothing ___ about the delay so far.",
+     [
+      "has been said",
+      "has said",
+      "said",
+      "is saying"
+     ],
+     0,
+     "has been said = ماتقالش حاجة.",
+     "has been said = nothing was said."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن مشكلة في السفر باستخدام المبني للمجهول.",
+      "en": "Write 3 sentences about a travel problem using the passive."
+     },
+     "hint": {
+      "ar": "استخدم: My flight was delayed ... / The bag was ... / I was told ...",
+      "en": "Use: My flight was delayed ... / The bag was ... / I was told ..."
+     },
+     "sample": "My flight was delayed for two hours. My suitcase was not put on the plane. I was told that it would be delivered to my hotel the next day."
+    }
+   ]
+  },
+  {
+   "id": "b1-u8",
+   "title": {
+    "ar": "مشكلة في البنك",
+    "en": "A problem with the bank"
+   },
+   "sub": {
+    "ar": "اتكلم في التليفون عن مشكلة في الكارت",
+    "en": "Explain a card problem on the phone"
+   },
+   "situation": {
+    "ar": "هدى لقت مبلغ غريب في حسابها. بتتصل بالبنك وبتشرح المشكلة وتطلب حل.",
+    "en": "Huda has found a strange charge on her account. She calls the bank, explains the problem and asks for a solution."
+   },
+   "dialogue": [
+    [
+     "Huda",
+     "Hello. I would like to report a problem with my card.",
+     "أهلاً. عايزة أبلّغ عن مشكلة في الكارت."
+    ],
+    [
+     "Agent",
+     "Can you tell me what happened?",
+     "ممكن تحكيلي حصل إيه؟"
+    ],
+    [
+     "Huda",
+     "A payment of two hundred pounds was taken from my account yesterday.",
+     "اتخصم مبلغ ميتين جنيه من حسابي إمبارح."
+    ],
+    [
+     "Agent",
+     "Did you make that payment yourself?",
+     "انتي عملتي الدفع ده بنفسك؟"
+    ],
+    [
+     "Huda",
+     "No. I have never used that website.",
+     "لأ. أنا عمري ما استخدمت الموقع ده."
+    ],
+    [
+     "Agent",
+     "I see. Has your card been used abroad recently?",
+     "فهمت. الكارت اشتغل بره البلد قريب؟"
+    ],
+    [
+     "Huda",
+     "No, it hasn't. I have been at home all week.",
+     "لأ. أنا كنت في البيت الأسبوع كله."
+    ],
+    [
+     "Agent",
+     "We will block the card and open a case. You will get the money back within ten days.",
+     "هنوقف الكارت ونفتح شكوى. الفلوس هترجعلك في خلال عشرة أيام."
+    ]
+   ],
+   "vocab": [
+    [
+     "account",
+     "حساب",
+     "n",
+     "Check your account balance."
+    ],
+    [
+     "payment",
+     "دفعة",
+     "n",
+     "A payment was taken."
+    ],
+    [
+     "charge",
+     "مبلغ مخصوم",
+     "n",
+     "There is a strange charge."
+    ],
+    [
+     "block",
+     "يوقف",
+     "v",
+     "We will block your card."
+    ],
+    [
+     "refund",
+     "استرداد",
+     "n",
+     "You will get a refund."
+    ],
+    [
+     "case",
+     "شكوى / ملف",
+     "n",
+     "We have opened a case."
+    ],
+    [
+     "receipt",
+     "إيصال",
+     "n",
+     "Keep the receipt."
+    ],
+    [
+     "take out",
+     "يسحب",
+     "phr",
+     "Money was taken out of my account."
+    ],
+    [
+     "get back",
+     "يسترجع",
+     "phr",
+     "I want to get my money back."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع التام مع just, already, yet, never",
+     "en": "Present perfect with just, already, yet, never"
+    },
+    "ar": "المضارع التام بيربط الماضي بالحاضر: have/has + التصريف التالت.\njust = لسه حالاً: The money has just arrived.\nalready = خلاص: I have already called the bank.\nalready في الإثبات، و yet في النفي والسؤال: It has not arrived yet. / Have you called yet?\nnever = عمري ما: I have never used that website.\nوبنستخدم for مع المدة و since مع نقطة البداية: for two days / since Monday.",
+    "en": "Present perfect links past to present: have/has + past participle. Use just (a moment ago), already (sooner than expected), yet (in negatives and questions), never (at no time), for + period, since + starting point.",
+    "table": [
+     [
+      "الكلمة",
+      "المعنى",
+      "مثال"
+     ],
+     [
+      "just",
+      "لسه حالاً",
+      "It has just arrived."
+     ],
+     [
+      "already",
+      "خلاص",
+      "I have already paid."
+     ],
+     [
+      "yet",
+      "لسه (نفي/سؤال)",
+      "It has not arrived yet."
+     ],
+     [
+      "never",
+      "عمري ما",
+      "I have never used it."
+     ]
+    ],
+    "examples": [
+     [
+      "I have never used that website.",
+      "عمري ما استخدمت الموقع ده."
+     ],
+     [
+      "The money has just arrived.",
+      "الفلوس لسه واصلة."
+     ],
+     [
+      "Have you called the bank yet?",
+      "كلمت البنك ولا لسه؟"
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "already مش بنستخدمها في النفي، بنستخدم yet.",
+      "en": "Use yet in negatives, not already."
+     },
+     {
+      "ar": "for + مدة، since + وقت محدد: for three days / since Friday.",
+      "en": "for + period, since + point in time."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I have ___ used that website.",
+     [
+      "never",
+      "yet",
+      "already",
+      "just now"
+     ],
+     0,
+     "never = عمري ما، وبتيجي قبل الفعل.",
+     "never comes before the past participle."
+    ],
+    [
+     "The refund has not arrived ___.",
+     [
+      "yet",
+      "already",
+      "just",
+      "never"
+     ],
+     0,
+     "في النفي بنستخدم yet في الآخر.",
+     "Use yet at the end of negatives."
+    ],
+    [
+     "She has ___ called the bank, so we can relax.",
+     [
+      "already",
+      "yet",
+      "never",
+      "still"
+     ],
+     0,
+     "already = خلصت الحاجة بدري.",
+     "already means sooner than expected."
+    ],
+    [
+     "I have been at home ___ Monday.",
+     [
+      "since",
+      "for",
+      "from",
+      "during"
+     ],
+     0,
+     "since مع نقطة بداية محددة.",
+     "since takes a starting point."
+    ],
+    [
+     "They have worked here ___ three years.",
+     [
+      "for",
+      "since",
+      "from",
+      "ago"
+     ],
+     0,
+     "for مع مدة زمنية.",
+     "for takes a period."
+    ],
+    [
+     "The money has ___ arrived, so I can pay now.",
+     [
+      "just",
+      "yet",
+      "ever",
+      "since"
+     ],
+     0,
+     "just = لسه حالاً.",
+     "just means a moment ago."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن مشكلة حصلتلك أو لحد تعرفه، باستخدام just / already / yet.",
+      "en": "Write 3 sentences about a problem you or someone you know had, using just / already / yet."
+     },
+     "hint": {
+      "ar": "استخدم: I have already ... / It has not ... yet. / I have just ...",
+      "en": "Use: I have already ... / It has not ... yet. / I have just ..."
+     },
+     "sample": "I have already called the bank twice. They have not sent the new card yet. They have just told me that it will arrive on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "b1-u9",
+   "title": {
+    "ar": "شكوى من الجيران",
+    "en": "A neighbour complaint"
+   },
+   "sub": {
+    "ar": "اتكلم بهدوء مع الجار عن صوت عالي",
+    "en": "Raise a complaint with a neighbour politely"
+   },
+   "situation": {
+    "ar": "أحمد ساكن في الدور الأول، والجار اللي فوقه بيعمل حفلات لحد الفجر. قرر يطلع يتكلم معاه بهدوء.",
+    "en": "Ahmed lives on the first floor, and the neighbour above him has parties until dawn. He decides to go up and talk calmly."
+   },
+   "dialogue": [
+    [
+     "Ahmed",
+     "Hi, sorry to knock so late. Do you have a minute?",
+     "أهلاً، آسف إني بخبط متأخر. عندك دقيقة؟"
+    ],
+    [
+     "Neighbour",
+     "Sure. Is everything okay?",
+     "أكيد. في حاجة؟"
+    ],
+    [
+     "Ahmed",
+     "Not really. If the music stays this loud, I will not be able to sleep.",
+     "مش أوي. لو الموسيقى فضلت بالصوت ده، مش هعرف أنام."
+    ],
+    [
+     "Neighbour",
+     "Oh, I am sorry. I did not realise it was that loud.",
+     "أوه، أنا آسف. مقالش بالي إنه عالي كده."
+    ],
+    [
+     "Ahmed",
+     "If you turn it down a little, we will both be fine.",
+     "لو وطّيت الصوت شوية، إحنا الاتنين هنبقى تمام."
+    ],
+    [
+     "Neighbour",
+     "Of course. I will lower it now.",
+     "طبعًا. هوطّيه دلوقتي."
+    ],
+    [
+     "Ahmed",
+     "Thank you. If the party finishes before midnight, nobody will complain.",
+     "شكرًا. لو الحفلة خلصت قبل نص الليل، محدش هيتشكى."
+    ],
+    [
+     "Neighbour",
+     "Understood. Thanks for telling me instead of calling the police.",
+     "فهمت. شكرًا إنك قلتلي بدل ما تكلم البوليس."
+    ]
+   ],
+   "vocab": [
+    [
+     "neighbour",
+     "جار",
+     "n",
+     "My neighbour is friendly."
+    ],
+    [
+     "noise",
+     "صوت عالي",
+     "n",
+     "The noise wakes me up."
+    ],
+    [
+     "complain",
+     "يتشكى",
+     "v",
+     "I do not want to complain."
+    ],
+    [
+     "turn down",
+     "يوطّي الصوت",
+     "phr",
+     "Please turn the music down."
+    ],
+    [
+     "lower",
+     "يخفض",
+     "v",
+     "I will lower the volume."
+    ],
+    [
+     "realise",
+     "ياخد باله",
+     "v",
+     "I did not realise it was late."
+    ],
+    [
+     "polite",
+     "مؤدب",
+     "adj",
+     "Be polite when you complain."
+    ],
+    [
+     "midnight",
+     "نص الليل",
+     "n",
+     "The party ends at midnight."
+    ],
+    [
+     "knock",
+     "يخبط",
+     "v",
+     "Knock on the door."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الشرط الأول والثاني",
+     "en": "First and second conditionals"
+    },
+    "ar": "الشرط الأول (حقيقي وممكن): If + مضارع بسيط, will + مصدر.\nIf the music stays loud, I will not sleep.\nالشرط الثاني (خيالي أو غير محتمل): If + ماضي بسيط, would + مصدر.\nIf I were you, I would talk to him. (لو كنت مكانك)\nومع if في الشرط التاني بنستخدم were مع كل الضمائر: If I were rich...\nوممنوع will بعد if في الحالتين.",
+    "en": "First conditional for real possibilities: If + present simple, will + base verb. Second conditional for unreal or unlikely situations: If + past simple, would + base verb (If I were you...). Never use will after if.",
+    "table": [
+     [
+      "النوع",
+      "التكوين",
+      "مثال"
+     ],
+     [
+      "الأول",
+      "If + present, will + verb",
+      "If you turn it down, we will be fine."
+     ],
+     [
+      "الثاني",
+      "If + past, would + verb",
+      "If I were you, I would complain."
+     ]
+    ],
+    "examples": [
+     [
+      "If the music stays loud, I will not sleep.",
+      "لو الموسيقى فضلت عالية، مش هنام."
+     ],
+     [
+      "If you turned it down, we would both be happy.",
+      "لو وطّيت الصوت، إحنا الاتنين هنبقى مبسوطين."
+     ],
+     [
+      "If I were you, I would speak to him tonight.",
+      "لو كنت مكانك، كنت هكلمه الليلة."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "ممنوع will بعد if: نقول If it rains، مش If it will rain.",
+      "en": "No will after if."
+     },
+     {
+      "ar": "الشرط التاني بنستخدمه للخيال أو النصيحة: If I were you...",
+      "en": "Second conditional is for imaginary situations and advice."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "If the music stays loud, I ___ sleep.",
+     [
+      "will not",
+      "would not",
+      "do not",
+      "am not"
+     ],
+     0,
+     "شرط أول: will في الجزء التاني.",
+     "First conditional: will in the result."
+    ],
+    [
+     "If I ___ you, I would talk to him.",
+     [
+      "were",
+      "was",
+      "am",
+      "will be"
+     ],
+     0,
+     "If I were you هي الصيغة الثابتة للنصيحة.",
+     "If I were you is the fixed form for advice."
+    ],
+    [
+     "If you turned it down, we ___ both be happy.",
+     [
+      "would",
+      "will",
+      "are",
+      "do"
+     ],
+     0,
+     "شرط تاني: would + مصدر.",
+     "Second conditional: would + base verb."
+    ],
+    [
+     "If she ___ early, she will catch the bus.",
+     [
+      "leaves",
+      "will leave",
+      "left",
+      "leaving"
+     ],
+     0,
+     "بعد if بنستخدم المضارع البسيط.",
+     "Present simple after if."
+    ],
+    [
+     "I will call the police if he ___ again.",
+     [
+      "does it",
+      "will do it",
+      "did it",
+      "doing it"
+     ],
+     0,
+     "الشرط الأول: مضارع بسيط بعد if.",
+     "First conditional: present simple after if."
+    ],
+    [
+     "If we had more time, we ___ the problem calmly.",
+     [
+      "would discuss",
+      "will discuss",
+      "discuss",
+      "discussed"
+     ],
+     0,
+     "شرط تاني: would + مصدر.",
+     "Second conditional: would + base verb."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن مشكلة مع الجيران أو في الشغل باستخدام if.",
+      "en": "Write 3 sentences about a problem with neighbours or at work using if."
+     },
+     "hint": {
+      "ar": "استخدم: If ... , I will ... / If I were you, I would ...",
+      "en": "Use: If ... , I will ... / If I were you, I would ..."
+     },
+     "sample": "If my neighbour plays loud music again, I will speak to him politely. If I were him, I would invite the neighbours to the party. If we talk calmly, we will solve the problem."
+    }
+   ]
+  },
+  {
+   "id": "b1-u10",
+   "title": {
+    "ar": "بعد مقابلة الشغل",
+    "en": "After a job interview"
+   },
+   "sub": {
+    "ar": "احكيلنا عن مقابلة شغل ونتيجتها",
+    "en": "Describe an interview and what you learned"
+   },
+   "situation": {
+    "ar": "نور رجعت من مقابلة شغل وحكت لصاحبتها إيه اللي حصل، وإيه اللي كانت هتعمله لو دخلت الوظيفة.",
+    "en": "Nour came back from a job interview and told her friend what happened, and what she would do if she got the job."
+   },
+   "dialogue": [
+    [
+     "Friend",
+     "How did the interview go?",
+     "المقابلة كانت إزاي؟"
+    ],
+    [
+     "Nour",
+     "It went well. They asked me about my last job.",
+     "كانت حلوة. سألوني عن شغلي اللي فات."
+    ],
+    [
+     "Friend",
+     "Have they told you anything yet?",
+     "قالولك حاجة لحد دلوقتي؟"
+    ],
+    [
+     "Nour",
+     "Not yet. They said they would call by Thursday.",
+     "لسه. قالوا هيتصلوا قبل الخميس."
+    ],
+    [
+     "Friend",
+     "What would you do if they offered you the job?",
+     "هتعملي إيه لو عرضوا عليكي الوظيفة؟"
+    ],
+    [
+     "Nour",
+     "I would accept, but I would ask for a higher salary.",
+     "هقبل، بس هطلب مرتب أعلى."
+    ],
+    [
+     "Friend",
+     "And if they said no?",
+     "ولو قالوا لأ؟"
+    ],
+    [
+     "Nour",
+     "Then I would keep looking. I have already applied for two more jobs.",
+     "يبقى هكمل أدور. أنا خلاص قدمت في وظيفتين تانيين."
+    ]
+   ],
+   "vocab": [
+    [
+     "interview",
+     "مقابلة",
+     "n",
+     "The interview went well."
+    ],
+    [
+     "apply for",
+     "يقدم على",
+     "phr",
+     "I applied for two jobs."
+    ],
+    [
+     "salary",
+     "مرتب",
+     "n",
+     "I would ask for a higher salary."
+    ],
+    [
+     "offer",
+     "يعرض",
+     "v",
+     "They offered me the job."
+    ],
+    [
+     "experience",
+     "خبرة",
+     "n",
+     "I have five years of experience."
+    ],
+    [
+     "skill",
+     "مهارة",
+     "n",
+     "Communication is an important skill."
+    ],
+    [
+     "accept",
+     "يقبل",
+     "v",
+     "I would accept the offer."
+    ],
+    [
+     "keep looking",
+     "يكمل يدور",
+     "phr",
+     "I will keep looking for work."
+    ],
+    [
+     "confident",
+     "واثق",
+     "adj",
+     "Try to sound confident."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الشرط الثاني والكلام المنقول",
+     "en": "Second conditional and reported speech"
+    },
+    "ar": "الشرط الثاني بنستخدمه للحالات الخيالية أو اللي مش متأكدين منها: If they offered me the job, I would accept.\nومعاه بنستخدم would في الجزء التاني دايمًا.\nوالكلام المنقول: لو الفعل الأساسي ماضي، بنأخر الزمن خطوة:\n\"We will call you\" → They said they would call me.\n\"I am busy\" → She said she was busy.\nو will بتتحول would، و can بتتحول could.",
+    "en": "Second conditional for imagined situations: If they offered me the job, I would accept. In reported speech after a past verb, move the tense back one step: will → would, can → could, present → past.",
+    "table": [
+     [
+      "المباشر",
+      "المنقول"
+     ],
+     [
+      "\"We will call you.\"",
+      "They said they would call me."
+     ],
+     [
+      "\"I am busy.\"",
+      "She said she was busy."
+     ],
+     [
+      "\"I can start now.\"",
+      "He said he could start then."
+     ]
+    ],
+    "examples": [
+     [
+      "If they offered me the job, I would accept.",
+      "لو عرضوا عليا الوظيفة، هقبل."
+     ],
+     [
+      "They said they would call by Thursday.",
+      "قالوا هيتصلوا قبل الخميس."
+     ],
+     [
+      "I would ask for a higher salary.",
+      "هطلب مرتب أعلى."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "في الكلام المنقول بنغيّر الضمائر كمان: me / my.",
+      "en": "Reported speech changes pronouns too."
+     },
+     {
+      "ar": "would مش بتتغير تاني في الكلام المنقول.",
+      "en": "would stays would in reported speech."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "If they ___ me the job, I would accept.",
+     [
+      "offered",
+      "offer",
+      "will offer",
+      "offering"
+     ],
+     0,
+     "شرط تاني: ماضي بسيط بعد if.",
+     "Second conditional: past simple after if."
+    ],
+    [
+     "They said they ___ call on Thursday.",
+     [
+      "would",
+      "will",
+      "are",
+      "have"
+     ],
+     0,
+     "will بتتحول would في الكلام المنقول.",
+     "will becomes would in reported speech."
+    ],
+    [
+     "She said she ___ busy that day.",
+     [
+      "was",
+      "is",
+      "will be",
+      "be"
+     ],
+     0,
+     "is بتتحول was في الكلام المنقول.",
+     "is becomes was in reported speech."
+    ],
+    [
+     "He told me he ___ start immediately.",
+     [
+      "could",
+      "can",
+      "will can",
+      "is can"
+     ],
+     0,
+     "can بتتحول could.",
+     "can becomes could."
+    ],
+    [
+     "I would ask for more money if I ___ you.",
+     [
+      "were",
+      "was",
+      "am",
+      "be"
+     ],
+     0,
+     "If I were you هي الصيغة الثابتة.",
+     "If I were you is the fixed form."
+    ],
+    [
+     "What ___ you do if they said no?",
+     [
+      "would",
+      "will",
+      "do",
+      "did"
+     ],
+     0,
+     "شرط تاني: would في السؤال.",
+     "Second conditional question: would."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن مقابلة عمل: إيه اللي قالوه، وإيه اللي كنت هتعمله.",
+      "en": "Write 3 sentences about a job interview: what they said, and what you would do."
+     },
+     "hint": {
+      "ar": "استخدم: They said ... / If they offered me ..., I would ...",
+      "en": "Use: They said ... / If they offered me ..., I would ..."
+     },
+     "sample": "They said they would answer by Monday. They told me the job was difficult but interesting. If they offered me the job, I would accept and start immediately."
+    }
+   ]
+  }
+ ]
 }
