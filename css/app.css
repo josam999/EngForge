@@ -445,3 +445,19 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
 .gram-body .gb-line{font-size:15px;color:var(--txt-2);margin:0 0 8px;line-height:1.7}
 .gram-body .gb-line:last-child{margin-bottom:0}
 .gram-more .gram-body .gb-line{font-size:13.5px}
+
+/* ---------- accent module ---------- */
+.ipa{display:flex;gap:8px;align-items:baseline;padding:8px 10px;border-radius:10px;margin:6px 0;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.ipa.br{border-color:rgba(255,138,60,.35)}
+.ipa.am{border-color:rgba(80,170,255,.35)}
+.ipa-lbl{font-size:10.5px;font-weight:800;letter-spacing:.4px;color:var(--muted);flex:0 0 auto}
+.ipa-txt{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.5;word-break:break-word;text-align:left;flex:1 1 auto}
+.acc-tbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}
+.acc-tbl th{text-align:start;font-size:11px;color:var(--muted);font-weight:700;padding:4px 6px;border-bottom:1px solid var(--line)}
+.acc-tbl td{padding:6px;border-bottom:1px solid rgba(255,255,255,.04);vertical-align:top}
+.acc-w{font-weight:700}
+.spk{background:none;border:0;color:var(--accent);cursor:pointer;font-size:13px;padding:0 4px;line-height:1}
+.sp-row{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.sp-pair{font-size:14px;font-weight:700;letter-spacing:.2px}
+.li-row{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.li-en{font-size:14px;font-weight:600;margin-bottom:6px}
