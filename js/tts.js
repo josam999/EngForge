@@ -1,9 +1,5 @@
-/* EngForge — speech: recorded audio first, device voice as fallback */
+/* EngForge — speech: recorded audio only. The device voice is never used. */
 import { get, save } from './store.js';
-
-let voices = [];
-let ready = false;
-const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
 /* Recorded audio index: exact sentence -> file. Generated once, no key ships. */
 let audioMap = null;
@@ -20,48 +16,9 @@ export const audioReadyPromise = audioReady;
 export function hasRecording(text) {
   return !!(audioMap && text && audioMap[String(text).trim()]);
 }
-
-function loadVoices() {
-  if (!supported) return;
-  voices = window.speechSynthesis.getVoices() || [];
-  if (voices.length) ready = true;
-}
-
-if (supported) {
-  loadVoices();
-  if (typeof window.speechSynthesis.addEventListener === 'function') {
-    window.speechSynthesis.addEventListener('voiceschanged', loadVoices);
-  } else {
-    window.speechSynthesis.onvoiceschanged = loadVoices;
-  }
-}
-
-export function isSupported() { return supported; }
-
-export function englishVoices() {
-  if (!supported) return [];
-  if (!voices.length) loadVoices();
-  return voices.filter(v => /^en(-|_|$)/i.test(v.lang || ''));
-}
-
-export function pickVoice() {
-  if (!supported) return null;
-  const all = englishVoices();
-  if (!all.length) return null;
-  const chosen = get().settings.voice;
-  if (chosen) {
-    const hit = all.find(v => v.voiceURI === chosen || v.name === chosen);
-    if (hit) return hit;
-  }
-  const prefer = [
-    v => /^en-US$/i.test(v.lang) && /google|samantha|natural|aria|jenny/i.test(v.name),
-    v => /^en-GB$/i.test(v.lang) && /google|daniel|serena/i.test(v.name),
-    v => /^en-US$/i.test(v.lang),
-    v => /^en-GB$/i.test(v.lang),
-  ];
-  for (const p of prefer) { const hit = all.find(p); if (hit) return hit; }
-  return all[0];
-}
+export function isSupported() { return true; }
+export function englishVoices() { return []; }
+export function pickVoice() { return null; }
 
 let current = null;
 let onEnd = null;
@@ -87,29 +44,21 @@ export function speak(text, opts = {}) {
   const rate = opts.rate || get().settings.rate || 0.9;
   if (audioMap && audioMap[t]) return playFile(audioMap[t], rate, opts.onEnd);
   if (!audioMap) {
-    audioReady.then(map => {
-      if (map && map[t]) playFile(map[t], rate, opts.onEnd);
-      else speakBrowser(t, opts);
-    });
+    audioReady.then(map => { if (map && map[t]) playFile(map[t], rate, opts.onEnd); });
     return true;
   }
-  return speakBrowser(t, opts);
+  return false; /* no recording: stay silent rather than use the device voice */
 }
 
-function speakBrowser(text, opts = {}) {
-  if (!supported || !text) return false;
-  try { window.speechSynthesis.cancel(); } catch (e) {}
-  const u = new SpeechSynthesisUtterance(String(text));
-  const v = pickVoice();
-  if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-US'; }
-  u.rate = opts.rate || get().settings.rate || 0.9;
-  u.pitch = 1;
-  if (opts.onEnd) onEnd = opts.onEnd;
-  u.onend = () => { current = null; if (onEnd) { const f = onEnd; onEnd = null; f(); } };
-  u.onerror = () => { current = null; if (onEnd) { const f = onEnd; onEnd = null; f(); } };
-  current = u;
-  try { window.speechSynthesis.speak(u); } catch (e) { current = null; return false; }
-  return true;
+/* Warm the offline cache for the recordings a page needs. */
+export function warm(texts) {
+  const paths = [];
+  for (const t of texts || []) {
+    const k = String(t || '').trim();
+    if (k && audioMap && audioMap[k]) paths.push(audioMap[k]);
+  }
+  paths.forEach(p => { fetch(p, { cache: 'force-cache' }).catch(() => {}); });
+  return paths.length;
 }
 
 export function stop() {
@@ -118,12 +67,9 @@ export function stop() {
     try { audioEl.pause(); audioEl.src = ''; } catch (e) {}
     audioEl = null;
   }
-  if (!supported) return;
-  try { window.speechSynthesis.cancel(); } catch (e) {}
-  current = null;
 }
 
-export function speaking() { return !!(current || audioEl); }
+export function speaking() { return !!audioEl; }
 
 export function setRate(r) {
   get().settings.rate = r;

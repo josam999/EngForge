@@ -6,7 +6,7 @@ import { listeningBank } from './listening.js';
 /* ============================== i18n ============================== */
 const STR = {
   ar: {
-    'nav.home': 'الرئيسية', 'nav.listening': 'استماع', 'nav.review': 'مراجعة', 'nav.test': 'تحديد المستوى', 'nav.settings': 'إعدادات',
+    'nav.home': 'الرئيسية', 'nav.listening': 'استماع', 'nav.review': 'مراجعة', 'nav.test': 'المستوى', 'nav.settings': 'إعدادات',
     'app.tagline': 'من صفر لـ C2، بالعربي خطوة بخطوة',
     'home.start': 'ابدأ من هنا', 'home.startDesc': 'مش عارف تبدأ منين؟ امتحان قصير (24 سؤال) يقولك مستواك ويحدد لك نقطة البداية.',
     'home.zero': 'أو ابدأ من الصفر', 'home.continue': 'كمّل من حيث وقفت', 'home.levels': 'المستويات',
@@ -137,7 +137,12 @@ function updateChips() {
   document.documentElement.lang = isAr() ? 'ar' : 'en';
   document.documentElement.dir = isAr() ? 'rtl' : 'ltr';
   document.body.dir = isAr() ? 'rtl' : 'ltr';
-  $$('[data-i18n]').forEach(n => { n.textContent = t(n.dataset.i18n); });
+  $$('[data-i18n]').forEach(n => {
+    if (!n.dataset.i18nDefault) n.dataset.i18nDefault = (n.textContent || '').trim();
+    const txt = t(n.dataset.i18n);
+    /* never print a raw key: if the dictionary misses, keep the markup's own label */
+    n.textContent = (txt && txt !== n.dataset.i18n) ? txt : (n.dataset.i18nDefault || '');
+  });
 }
 
 /* ============================== content ============================== */
@@ -249,6 +254,7 @@ async function route() {
   const parts = hash.split('/').filter(Boolean);
   const v = view();
   tts.stop();
+  if (tts.audioReadyPromise) await tts.audioReadyPromise;
 
   setTab(parts[0] || '');
 
@@ -262,6 +268,8 @@ async function route() {
     else if (parts[0] === 'review') { await renderReview(my); }
     else if (parts[0] === 'settings') { await renderSettings(my); }
     else { v.innerHTML = `<div class="empty"><div class="big">404</div><p>404</p><a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`; }
+    /* cache this page's recordings so it still plays offline */
+    if (my === routeToken) tts.warm(Array.from(document.querySelectorAll('[data-speak],[data-say]')).map(b => b.dataset.speak || b.dataset.say));
   } catch (err) {
     if (my !== routeToken) return;
     v.innerHTML = `<div class="card"><h2>${esc(isAr() ? 'حصلت مشكلة في تحميل المحتوى' : 'Could not load content')}</h2>
@@ -439,6 +447,10 @@ function allAnswered(st) {
 }
 
 function speakBtn(text) {
+  if (!tts.hasRecording(text)) {
+    /* no recording: say so in both languages instead of playing the device voice */
+    return `<span class="speak-na" dir="auto"><span class="na-ico">🔇</span><span class="na-txt">${esc(isAr() ? 'التسجيل مش متاح لسه' : 'recording not available yet')}</span></span>`;
+  }
   return `<button class="speak" data-speak="${esc(text)}" aria-label="play"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a8.5 8.5 0 0 1 0 12"/></svg></button>`;
 }
 
@@ -863,6 +875,14 @@ async function renderSettings(my) {
 
   view().innerHTML = `
     <div class="page-head"><h1>${esc(t('settings.title'))}</h1></div>
+    <a class="card" href="#/listening" data-settings-listening="1" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;margin-bottom:12px">
+      <span style="font-size:22px;line-height:1">🎧</span>
+      <span style="flex:1;min-width:0">
+        <span class="sr-title" style="display:block">${esc(isAr() ? 'اختبار الاستماع' : 'Listening test')}</span>
+        <span class="sr-sub" style="display:block">${esc(isAr() ? 'تسمع جملة وتختار معناها الصح' : 'Hear a sentence and pick the right meaning')}</span>
+      </span>
+      <span class="muted" style="font-size:20px">‹</span>
+    </a>
     <div class="card">
       <div class="setting-row">
         <div class="sr-main"><div class="sr-title">${esc(t('settings.lang'))}</div></div>
@@ -873,16 +893,11 @@ async function renderSettings(my) {
         <div class="seg"><button data-tr="1" class="${s.settings.translations ? 'on' : ''}">${isAr() ? 'شغال' : 'On'}</button><button data-tr="0" class="${!s.settings.translations ? 'on' : ''}">${isAr() ? 'مقفول' : 'Off'}</button></div>
       </div>
       <div class="setting-row">
-        <div class="sr-main"><div class="sr-title">${esc(t('settings.voice'))}</div><div class="sr-sub">${voices.length} ${isAr() ? 'صوت متاح' : 'voices'}</div></div>
-        <select class="sel" id="voiceSel">${voiceOpts}</select>
+        <div class="sr-main"><div class="sr-title">${esc(t('settings.voice'))}</div><div class="sr-sub">${esc(isAr() ? 'تسجيلات جاهزة (Alice). مفيش صوت آلي.' : 'Ready-made recordings (Alice). No device voice.')}</div></div>
       </div>
       <div class="setting-row">
         <div class="sr-main"><div class="sr-title">${esc(t('settings.rate'))}</div><div class="sr-sub"><span id="rateVal">${(s.settings.rate || 0.9).toFixed(1)}</span>×</div></div>
         <input type="range" id="rateRange" min="0.6" max="1.3" step="0.1" value="${s.settings.rate || 0.9}">
-      </div>
-      <div class="setting-row">
-        <div class="sr-main"><div class="sr-title">${esc(isAr() ? 'جرّب الصوت' : 'Test the voice')}</div></div>
-        <button class="btn btn-ghost" data-testvoice="1">🔊</button>
       </div>
     </div>
 
