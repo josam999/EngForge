@@ -1,5 +1,5 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v7';
+const CACHE = 'engforge-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const ASSETS = [
   './js/store.js',
   './js/tts.js',
   './js/listening.js',
+  './content/accents.json',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
