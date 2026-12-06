@@ -1,5 +1,5 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v15';
+const CACHE = 'engforge-v16';
 const ASSETS = [
   './',
   './index.html',
