@@ -1,347 +1,2533 @@
 {
-  "id": "b2",
-  "code": "B2",
-  "title": { "ar": "فوق المتوسط", "en": "Upper-intermediate" },
-  "desc": { "ar": "تفاوض، مقابلة عمل متقدمة، نقاش، كتابة أكاديمية، وخدمة عملاء صعبة. الشرح بقى إنجليزي أكتر والعربي بيقل.", "en": "Negotiation, senior interviews, debate, academic writing and difficult customers. Explanations lean more on English now." },
-  "units": [
+ "id": "b2",
+ "code": "B2",
+ "title": {
+  "ar": "فوق المتوسط",
+  "en": "Upper-intermediate"
+ },
+ "desc": {
+  "ar": "تفاوض، مقابلة عمل متقدمة، نقاش، كتابة أكاديمية، وخدمة عملاء صعبة. الشرح بقى إنجليزي أكتر والعربي بيقل.",
+  "en": "Negotiation, senior interviews, debate, academic writing and difficult customers. Explanations lean more on English now."
+ },
+ "units": [
+  {
+   "id": "b2-u1",
+   "title": {
+    "ar": "التفاوض على سعر",
+    "en": "Negotiating a price"
+   },
+   "sub": {
+    "ar": "تفاوض على عقد برنامج وتطلب خصم",
+    "en": "Negotiating a software contract"
+   },
+   "situation": {
+    "ar": "عمر بيفاوض شركة برامج على عقد سنوي بـ 40 ألف جنيه. عايز خصم مقابل عقد سنتين، والشركة عايزة توقيع الشهر ده.",
+    "en": "Omar is negotiating a software contract priced at 40,000 pounds a year. He wants a discount for a two-year deal; the vendor wants a signature this month."
+   },
+   "dialogue": [
+    [
+     "Vendor",
+     "Our price is 40,000 pounds for the year.",
+     "سعرنا 40 ألف جنيه في السنة."
+    ],
+    [
+     "Omar",
+     "That is higher than we expected. If we had known, we would have asked earlier.",
+     "ده أعلى من المتوقع. لو كنا عارفين، كنا سألنا بدري."
+    ],
+    [
+     "Vendor",
+     "I understand. How many users do you need?",
+     "فاهم. محتاجين كام مستخدم؟"
+    ],
+    [
+     "Omar",
+     "Twenty. Would you consider a discount for a two-year contract?",
+     "عشرين. تمانع تفكر في خصم لعقد سنتين؟"
+    ],
+    [
+     "Vendor",
+     "We could offer ten percent if you sign this month.",
+     "نقدر نقدم عشرة في المية لو مضيتوا الشهر ده."
+    ],
+    [
+     "Omar",
+     "Let me discuss it with my manager. I will get back to you by Thursday.",
+     "خليني أشوفها مع مديري. هرد عليك قبل الخميس."
+    ],
+    [
+     "Vendor",
+     "That works for us.",
+     "ده مناسب لنا."
+    ]
+   ],
+   "vocab": [
+    [
+     "quote",
+     "عرض سعر",
+     "n",
+     "Their quote is 40,000 pounds."
+    ],
+    [
+     "discount",
+     "خصم",
+     "n",
+     "We could offer a discount."
+    ],
+    [
+     "contract",
+     "عقد",
+     "n",
+     "A two-year contract."
+    ],
+    [
+     "terms",
+     "شروط",
+     "n",
+     "The terms are acceptable."
+    ],
+    [
+     "negotiate",
+     "يتفاوض",
+     "v",
+     "We are negotiating the price."
+    ],
+    [
+     "budget",
+     "ميزانية",
+     "n",
+     "It is over our budget."
+    ],
+    [
+     "upfront",
+     "مقدمًا",
+     "adv",
+     "They want payment upfront."
+    ],
+    [
+     "get back to",
+     "يرد على",
+     "phrase",
+     "I will get back to you by Thursday."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الشرط التالت ولغة التفاوض المؤدبة",
+     "en": "Third conditional and hedging"
+    },
+    "ar": "الشرط التالت لحاجة مستحيلة في الماضي:\nIf we had known, we would have asked earlier.\nلو كنا عارفين (ومكناش)، كنا سألنا بدري.\nالشكل: if + had + التصريف التالت , would have + التصريف التالت.\nفي التفاوض بنستخدم لغة مش حادة (hedging) عشان مسيبش للطرف التاني باب:\nThat is higher than we expected.\nWould you consider ...?\nWe might be able to ...\nThat could be difficult.\nبدل: That is too expensive. (حادة) → That is more than we budgeted for. (أهدى)",
+    "en": "Third conditional for unreal past: if + had + past participle, would have + past participle. Hedging softens a negotiation: higher than expected, would you consider, we might be able to, that could be difficult.",
+    "table": [
+     [
+      "الشكل",
+      "المثال",
+      "المعنى"
+     ],
+     [
+      "if + had + p.p.",
+      "If we had known, ...",
+      "ماضي مستحيل"
+     ],
+     [
+      "would have + p.p.",
+      "... we would have asked.",
+      "نتيجة مستحيلة"
+     ],
+     [
+      "hedging",
+      "That is higher than we expected.",
+      "اعتراض مؤدب"
+     ],
+     [
+      "hedging",
+      "We might be able to ...",
+      "مرونة"
+     ]
+    ],
+    "examples": [
+     [
+      "If they had offered ten percent, we would have signed.",
+      "لو كانوا قدموا عشرة في المية، كنا مضينا."
+     ],
+     [
+      "Would you consider a longer contract?",
+      "تمانع تفكر في عقد أطول؟"
+     ],
+     [
+      "That could be difficult for our budget.",
+      "ده ممكن يكون صعب على ميزانيتنا."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الشرط التالت دايمًا عن الماضي. لو بتتكلم عن المستقبل استخدم الشرط الأول أو التاني.",
+      "en": "Third conditional is always about the past."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "If we had known, we ___ asked earlier.",
+     [
+      "would have",
+      "would",
+      "had",
+      "will have"
+     ],
+     0,
+     "النتيجة في الشرط التالت: would have + تصريف تالت.",
+     "Third conditional result: would have + p.p."
+    ],
+    [
+     "If they ___ the discount, we would have signed.",
+     [
+      "offer",
+      "offered",
+      "had offered",
+      "have offered"
+     ],
+     2,
+     "الشرط: had + تصريف تالت.",
+     "Condition: had + p.p."
+    ],
+    [
+     "Would you ___ a two-year contract?",
+     [
+      "consider",
+      "considering",
+      "considered",
+      "considers"
+     ],
+     0,
+     "بعد would you الفعل الأصلي.",
+     "After would you: base verb."
+    ],
+    [
+     "We ___ be able to pay in two parts.",
+     [
+      "might",
+      "will can",
+      "would can",
+      "must to"
+     ],
+     0,
+     "might be able to = ممكن نقدر.",
+     "might be able to."
+    ],
+    [
+     "That is ___ than we expected.",
+     [
+      "high",
+      "higher",
+      "highest",
+      "more high"
+     ],
+     1,
+     "مقارنة: higher than.",
+     "Comparative: higher than."
+    ],
+    [
+     "I will ___ back to you by Thursday.",
+     [
+      "get",
+      "got",
+      "getting",
+      "gets"
+     ],
+     0,
+     "بعد will الفعل الأصلي.",
+     "After will: base verb."
+    ]
+   ],
+   "writing": [
     {
-      "id": "b2-u1",
-      "title": { "ar": "التفاوض على سعر", "en": "Negotiating a price" },
-      "sub": { "ar": "تفاوض على عقد برنامج وتطلب خصم", "en": "Negotiating a software contract" },
-      "situation": {
-        "ar": "عمر بيفاوض شركة برامج على عقد سنوي بـ 40 ألف جنيه. عايز خصم مقابل عقد سنتين، والشركة عايزة توقيع الشهر ده.",
-        "en": "Omar is negotiating a software contract priced at 40,000 pounds a year. He wants a discount for a two-year deal; the vendor wants a signature this month."
-      },
-      "dialogue": [
-        ["Vendor", "Our price is 40,000 pounds for the year.", "سعرنا 40 ألف جنيه في السنة."],
-        ["Omar", "That is higher than we expected. If we had known, we would have asked earlier.", "ده أعلى من المتوقع. لو كنا عارفين، كنا سألنا بدري."],
-        ["Vendor", "I understand. How many users do you need?", "فاهم. محتاجين كام مستخدم؟"],
-        ["Omar", "Twenty. Would you consider a discount for a two-year contract?", "عشرين. تمانع تفكر في خصم لعقد سنتين؟"],
-        ["Vendor", "We could offer ten percent if you sign this month.", "نقدر نقدم عشرة في المية لو مضيتوا الشهر ده."],
-        ["Omar", "Let me discuss it with my manager. I will get back to you by Thursday.", "خليني أشوفها مع مديري. هرد عليك قبل الخميس."],
-        ["Vendor", "That works for us.", "ده مناسب لنا."]
-      ],
-      "vocab": [
-        ["quote", "عرض سعر", "n", "Their quote is 40,000 pounds."],
-        ["discount", "خصم", "n", "We could offer a discount."],
-        ["contract", "عقد", "n", "A two-year contract."],
-        ["terms", "شروط", "n", "The terms are acceptable."],
-        ["negotiate", "يتفاوض", "v", "We are negotiating the price."],
-        ["budget", "ميزانية", "n", "It is over our budget."],
-        ["upfront", "مقدمًا", "adv", "They want payment upfront."],
-        ["get back to", "يرد على", "phrase", "I will get back to you by Thursday."]
-      ],
-      "grammar": {
-        "title": { "ar": "الشرط التالت ولغة التفاوض المؤدبة", "en": "Third conditional and hedging" },
-        "ar": "الشرط التالت لحاجة مستحيلة في الماضي:\nIf we had known, we would have asked earlier.\nلو كنا عارفين (ومكناش)، كنا سألنا بدري.\nالشكل: if + had + التصريف التالت , would have + التصريف التالت.\nفي التفاوض بنستخدم لغة مش حادة (hedging) عشان مسيبش للطرف التاني باب:\nThat is higher than we expected.\nWould you consider ...?\nWe might be able to ...\nThat could be difficult.\nبدل: That is too expensive. (حادة) → That is more than we budgeted for. (أهدى)",
-        "en": "Third conditional for unreal past: if + had + past participle, would have + past participle. Hedging softens a negotiation: higher than expected, would you consider, we might be able to, that could be difficult.",
-        "table": [
-          ["الشكل", "المثال", "المعنى"],
-          ["if + had + p.p.", "If we had known, ...", "ماضي مستحيل"],
-          ["would have + p.p.", "... we would have asked.", "نتيجة مستحيلة"],
-          ["hedging", "That is higher than we expected.", "اعتراض مؤدب"],
-          ["hedging", "We might be able to ...", "مرونة"]
-        ],
-        "examples": [
-          ["If they had offered ten percent, we would have signed.", "لو كانوا قدموا عشرة في المية، كنا مضينا."],
-          ["Would you consider a longer contract?", "تمانع تفكر في عقد أطول؟"],
-          ["That could be difficult for our budget.", "ده ممكن يكون صعب على ميزانيتنا."]
-        ],
-        "tips": [
-          { "ar": "الشرط التالت دايمًا عن الماضي. لو بتتكلم عن المستقبل استخدم الشرط الأول أو التاني.", "en": "Third conditional is always about the past." }
-        ]
-      },
-      "questions": [
-        ["If we had known, we ___ asked earlier.", ["would have", "would", "had", "will have"], 0, "النتيجة في الشرط التالت: would have + تصريف تالت.", "Third conditional result: would have + p.p."],
-        ["If they ___ the discount, we would have signed.", ["offer", "offered", "had offered", "have offered"], 2, "الشرط: had + تصريف تالت.", "Condition: had + p.p."],
-        ["Would you ___ a two-year contract?", ["consider", "considering", "considered", "considers"], 0, "بعد would you الفعل الأصلي.", "After would you: base verb."],
-        ["We ___ be able to pay in two parts.", ["might", "will can", "would can", "must to"], 0, "might be able to = ممكن نقدر.", "might be able to."],
-        ["That is ___ than we expected.", ["high", "higher", "highest", "more high"], 1, "مقارنة: higher than.", "Comparative: higher than."],
-        ["I will ___ back to you by Thursday.", ["get", "got", "getting", "gets"], 0, "بعد will الفعل الأصلي.", "After will: base verb."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب إيميل تفاوض قصير: السعر أعلى من المتوقع، واطلب خصم مقابل عقد أطول، بأسلوب مؤدب.", "en": "Write a short negotiation email: the price is higher than expected, ask for a discount for a longer contract, politely." },
-          "hint": { "ar": "That is higher than ... / Would you consider ...? / We might be able to ...", "en": "That is higher than ... / Would you consider ...? / We might be able to ..." },
-          "sample": "Thank you for the quote. The price is higher than we expected for twenty users. Would you consider a discount if we sign a two-year contract? We might be able to pay upfront, which could help. I look forward to your reply."
-        },
-        {
-          "prompt": { "ar": "اكتب جملتين بـ if had ... would have عن قرار قديم تتمنى تغيره.", "en": "Write two third-conditional sentences about a past decision you would change." },
-          "hint": { "ar": "If I had ... , I would have ...", "en": "If I had ... , I would have ..." },
-          "sample": "If I had studied English earlier, I would have applied for a better job. If we had booked the tickets in January, we would have paid less."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب إيميل تفاوض قصير: السعر أعلى من المتوقع، واطلب خصم مقابل عقد أطول، بأسلوب مؤدب.",
+      "en": "Write a short negotiation email: the price is higher than expected, ask for a discount for a longer contract, politely."
+     },
+     "hint": {
+      "ar": "That is higher than ... / Would you consider ...? / We might be able to ...",
+      "en": "That is higher than ... / Would you consider ...? / We might be able to ..."
+     },
+     "sample": "Thank you for the quote. The price is higher than we expected for twenty users. Would you consider a discount if we sign a two-year contract? We might be able to pay upfront, which could help. I look forward to your reply."
     },
     {
-      "id": "b2-u2",
-      "title": { "ar": "مقابلة عمل متقدمة", "en": "A senior job interview" },
-      "sub": { "ar": "تتكلم عن خبرتك المستمرة وتحدي حقيقي", "en": "Talking about ongoing experience and a real challenge" },
-      "situation": {
-        "ar": "مقابلة لوظيفة محلل بيانات أول. الأسئلة عن مدة الخبرة، وأكبر تحدي، وإيه اللي غيره بعد كده.",
-        "en": "An interview for a senior data analyst role: how long he has worked with SQL, his biggest challenge, and what he changed afterwards."
-      },
-      "dialogue": [
-        ["Interviewer", "How long have you been working with SQL?", "بقالك قد إيه بتشتغل بـ SQL؟"],
-        ["Omar", "I have been using SQL for four years, and I have been leading small projects since 2023.", "بستخدم SQL من أربع سنين، وبقود مشاريع صغيرة من 2023."],
-        ["Interviewer", "What has been your biggest challenge?", "إيه أكبر تحدي واجهته؟"],
-        ["Omar", "Last year a report was delivered late because our data was not cleaned.", "السنة اللي فاتت تقرير اتسلم متأخر لأن الداتا مكانتش منظفة."],
-        ["Interviewer", "What did you change?", "غيرت إيه؟"],
-        ["Omar", "I set up a weekly check, so the data is reviewed before every report.", "عملت مراجعة أسبوعية، فالداتا بتراجع قبل كل تقرير."],
-        ["Interviewer", "That is exactly what we need here.", "ده بالظبط اللي محتاجينه هنا."]
-      ],
-      "vocab": [
-        ["lead", "يقود", "v", "I lead two small projects."],
-        ["challenge", "تحدي", "n", "My biggest challenge was data quality."],
-        ["set up", "يعمل / يؤسس", "v", "I set up a weekly check."],
-        ["review", "يراجع", "v", "The data is reviewed every week."],
-        ["stakeholder", "صاحب مصلحة", "n", "I update the stakeholders weekly."],
-        ["deliverable", "مخرج / تسليم", "n", "The main deliverable is the report."],
-        ["track record", "سجل إنجازات", "n", "She has a strong track record."],
-        ["deadline", "آخر ميعاد", "n", "We met the deadline."]
-      ],
-      "grammar": {
-        "title": { "ar": "المضارع التام المستمر والمجهول في الشغل", "en": "Present perfect continuous and work passives" },
-        "ar": "المضارع التام المستمر: have / has been + الفعل + ing.\nلحاجة بدأت في الماضي ولسه مستمرة أو أثرها ظاهر:\nI have been using SQL for four years.\nI have been leading small projects since 2023.\nالفرق عن التام البسيط:\nI have written three reports. → النتيجة (كام حاجة)\nI have been writing reports all morning. → المدة والاستمرارية\nالمجهول في سياق الشغل:\na report was delivered late / the data is reviewed every week.",
-        "en": "Present perfect continuous stresses duration and continuity; the simple perfect stresses the result. Passives are common in professional descriptions of process.",
-        "table": [
-          ["التام البسيط", "التام المستمر", "الفرق"],
-          ["I have written three reports.", "I have been writing all morning.", "نتيجة / مدة"],
-          ["She has led two projects.", "She has been leading the team since 2023.", "عدد / استمرار"],
-          ["The report was delivered.", "It is reviewed every week.", "مجهول ماضي / مجهول عادة"]
-        ],
-        "examples": [
-          ["I have been working with SQL for four years.", "بشتغل بـ SQL من أربع سنين."],
-          ["The data is reviewed before every report.", "الداتا بتراجع قبل كل تقرير."],
-          ["A report was delivered late last year.", "تقرير اتسلم متأخر السنة اللي فاتت."]
-        ],
-        "tips": [
-          { "ar": "لو بتتكلم عن مدة (for / since) وحاجة لسه مستمرة، التام المستمر أطبيع: I have been working here since 2022.", "en": "for/since + still ongoing → perfect continuous." }
-        ]
-      },
-      "questions": [
-        ["I ___ been using SQL for four years.", ["have", "has", "am", "was"], 0, "مع I بنستخدم have been.", "I have been."],
-        ["She ___ been leading the team since 2023.", ["have", "has", "is", "was"], 1, "she معاها has been.", "she has been."],
-        ["The data ___ reviewed every week.", ["is", "are", "has", "do"], 0, "data في الشغل هنا بيعاملوا كمفرد، والمجهول: is reviewed.", "Passive: is reviewed."],
-        ["A report ___ delivered late last year.", ["was", "were", "is", "has"], 0, "ماضي مجهول: was delivered.", "Past passive: was delivered."],
-        ["How long ___ you been working here?", ["do", "have", "has", "are"], 1, "السؤال عن المدة بـ have you been.", "Duration question: have you been."],
-        ["Which sentence focuses on how long an activity has continued?", ["I have written three reports.", "I have been writing reports all morning.", "I wrote three reports.", "I write reports."], 1, "التام المستمر بيركز على المدة.", "Perfect continuous stresses duration."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "جاوب في 3 أو 4 جمل: إيه أكبر تحدي واجهته في شغلك وإيه اللي غيرته.", "en": "Answer in 3-4 sentences: your biggest work challenge and what you changed." },
-          "hint": { "ar": "Last year ... / The problem was ... / I set up ... / As a result ...", "en": "Last year ... / The problem was ... / I set up ... / As a result ..." },
-          "sample": "Last year a monthly report was delivered late because the data was not cleaned. I set up a weekly check, so the data is now reviewed before every report. As a result, we have met the deadline every month since then."
-        },
-        {
-          "prompt": { "ar": "اكتب 3 جمل عن شغل مستمر بتعمله بقاله فترة، مستخدمًا التام المستمر.", "en": "Write 3 sentences about ongoing work, using the present perfect continuous." },
-          "hint": { "ar": "I have been ... for / since ...", "en": "I have been ... for / since ..." },
-          "sample": "I have been working as a data analyst for three years. I have been learning Power BI since January. I have been building a dashboard for our sales team for two months."
-        }
-      ]
-    },
-    {
-      "id": "b2-u3",
-      "title": { "ar": "نقاش وإبداء رأي", "en": "Debate and opinions" },
-      "sub": { "ar": "تناقش الشغل من البيت وتقترح حل وسط", "en": "Debating remote work and proposing a compromise" },
-      "situation": {
-        "ar": "اجتماع في الشركة عن الشغل من البيت. منى شايفة إنه بيوفر وقت، وعمر متفق جزئيًا بس شايف إن الفريق الجديد محتاج المكتب.",
-        "en": "A company meeting about remote work. Mona thinks it saves time; Omar partly agrees but believes new employees need the office."
-      },
-      "dialogue": [
-        ["Mona", "In my opinion, remote work saves time.", "في رأيي، الشغل من البيت بيوفر وقت."],
-        ["Omar", "I agree to some extent, although it can make teamwork harder.", "أوافق لحد ما، رغم إنه ممكن يصعب العمل الجماعي."],
-        ["Mona", "That is true. However, most people who work from home say they are more productive.", "صح. لكن معظم الناس اللي بيشتغلوا من البيت بيقولوا إنهم أكثر إنتاجية."],
-        ["Omar", "Even so, new employees need the office at the start.", "حتى مع ده، الموظفين الجدد محتاجين المكتب في البداية."],
-        ["Mona", "So what would you suggest?", "فبتقترح إيه؟"],
-        ["Omar", "I would suggest two days in the office and three at home.", "أقترح يومين في المكتب وتلاتة في البيت."],
-        ["Mona", "That sounds like a fair compromise.", "ده يبان حل وسط عادل."]
-      ],
-      "vocab": [
-        ["in my opinion", "في رأيي", "phrase", "In my opinion, it works."],
-        ["to some extent", "لحد ما", "phrase", "I agree to some extent."],
-        ["however", "لكن / مع ذلك", "adv", "However, it has problems."],
-        ["although", "رغم إن", "conj", "Although it is faster, it costs more."],
-        ["even so", "حتى مع ده", "phrase", "Even so, I would try it."],
-        ["compromise", "حل وسط", "n", "That is a fair compromise."],
-        ["productivity", "إنتاجية", "n", "Remote work raises productivity."],
-        ["fair", "عادل", "adj", "That seems fair."]
-      ],
-      "grammar": {
-        "title": { "ar": "التنازل والجمل الوصفية", "en": "Concession and relative clauses" },
-        "ar": "عشان تناقش بذكاء، استخدم كلمات التنازل:\nalthough / even though = رغم إن\nhowever = لكن (في بداية جملة جديدة)\neven so = حتى مع ده\nto some extent = لحد ما\nالجمل الوصفية المحددة بتحدد أي ناس بالظبط، من غير فاصلتين:\nMost people who work from home say ... (بعض الناس، اللي بيشتغلوا من البيت)\nالجمل غير المحددة بتدي معلومة إضافية بين فاصلتين:\nMy manager, who works from home, agrees. (مديري واحد، والمعلومة إضافية)",
-        "en": "Concession words soften disagreement. Defining relative clauses identify; non-defining clauses (with commas) add extra information.",
-        "table": [
-          ["الكلمة", "الوظيفة", "مثال"],
-          ["although", "تنازل داخل جملة", "Although it is faster, it costs more."],
-          ["however", "تنازل بين جملتين", "It is fast. However, it costs more."],
-          ["even so", "تنازل قوي", "Even so, I would try it."],
-          ["who / which", "جملة وصفية", "People who work from home ..."]
-        ],
-        "examples": [
-          ["I agree to some extent, although it can be hard.", "أوافق لحد ما، رغم إنه ممكن يكون صعب."],
-          ["Most people who work from home save two hours a day.", "معظم الناس اللي بيشتغلوا من البيت بيوفروا ساعتين في اليوم."],
-          ["My colleague, who lives in Alex, works remotely.", "زميلي، اللي عايش في إسكندرية، بيشتغل ريموتلي."]
-        ],
-        "tips": [
-          { "ar": "however بتاخد فاصلة بعدها وبتبدأ جملة جديدة. although بتربط جملتين في جملة واحدة.", "en": "however starts a new sentence; although joins two clauses." }
-        ]
-      },
-      "questions": [
-        ["___ it can make teamwork harder, I support remote work.", ["Although", "However", "Even so", "Therefore"], 0, "although بتربط جملتين.", "although joins clauses."],
-        ["It can be difficult. ___ , most people prefer it.", ["However", "Although", "Because", "So that"], 0, "however بتبدأ جملة جديدة.", "however starts a new sentence."],
-        ["I agree ___ some extent.", ["in", "to", "at", "on"], 1, "to some extent.", "to some extent."],
-        ["Most people ___ work from home say they are more productive.", ["which", "who", "where", "whose"], 1, "who للناس.", "who for people."],
-        ["That sounds ___ a fair compromise.", ["like", "as", "to", "for"], 0, "sounds like = يبان زي.", "sounds like."],
-        ["New employees, ___ need training, should come to the office.", ["which", "who", "where", "what"], 1, "who للناس في جملة وصفية.", "who for people."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب فقرة قصيرة (4 جمل) عن رأيك في الشغل من البيت، استخدم however و although.", "en": "Write a short paragraph (4 sentences) on remote work using however and although." },
-          "hint": { "ar": "In my opinion ... / Although ... / However ... / Even so ...", "en": "In my opinion ... / Although ... / However ... / Even so ..." },
-          "sample": "In my opinion, remote work saves time and money. Although it can make teamwork harder, most people are more productive at home. However, new employees need the office at the start. Even so, a mix of home and office is the best solution."
-        },
-        {
-          "prompt": { "ar": "اقترح حل وسط بين رأيين مختلفين في 3 جمل.", "en": "Propose a compromise between two different views in 3 sentences." },
-          "hint": { "ar": "I understand ... / However ... / I would suggest ...", "en": "I understand ... / However ... / I would suggest ..." },
-          "sample": "I understand that the team wants more flexibility. However, the manager needs people in the office for meetings. I would suggest two fixed office days and three flexible days."
-        }
-      ]
-    },
-    {
-      "id": "b2-u4",
-      "title": { "ar": "كتابة أكاديمية", "en": "Academic writing" },
-      "sub": { "ar": "تكتب مقدمة تقرير بأسلوب أكاديمي", "en": "Writing the introduction of a report" },
-      "situation": {
-        "ar": "عمر بيكتب مقدمة تقرير عن أثر الشغل من البيت على الإنتاجية. منى بتساعده في الأسلوب: من غير I و we، وبأسماء بدل أفعال.",
-        "en": "Omar is writing the introduction of a report on remote work and productivity. Mona helps him with style: avoid I and we, and use nouns instead of verbs."
-      },
-      "dialogue": [
-        ["Mona", "Start with the aim of the study.", "ابدأ بهدف الدراسة."],
-        ["Omar", "Something like: This report examines the impact of remote work on productivity.", "حاجة زي: التقرير ده بيفحص تأثير الشغل من البيت على الإنتاجية."],
-        ["Mona", "Good. Then mention the data. The data were collected from 200 employees.", "تمام. بعدين اذكر الداتا. الداتا اتجمعت من 200 موظف."],
-        ["Omar", "Should I avoid I and we?", "أتجنب I و we؟"],
-        ["Mona", "Yes. Use the passive and noun phrases instead of verbs.", "أيوه. استخدم المجهول والأسماء بدل الأفعال."],
-        ["Omar", "So instead of we analysed the data, I write the analysis of the data showed ...", "يعني بدل we analysed the data أكتب the analysis of the data showed ..."],
-        ["Mona", "Exactly. That is more academic.", "بالظبط. ده أكاديمي أكتر."]
-      ],
-      "vocab": [
-        ["aim", "هدف", "n", "The aim of this report is ..."],
-        ["examine", "يفحص / يدرس", "v", "This report examines the impact."],
-        ["collect data", "يجمع بيانات", "phrase", "The data were collected in May."],
-        ["significant", "معنوي / مهم", "adj", "The difference was significant."],
-        ["analysis", "تحليل", "n", "The analysis showed a clear trend."],
-        ["findings", "النتائج", "n", "The findings support the theory."],
-        ["methodology", "منهجية", "n", "The methodology is explained below."],
-        ["conclude", "يستنتج", "v", "We conclude that remote work helps."]
-      ],
-      "grammar": {
-        "title": { "ar": "التحويل لأسماء والمجهول", "en": "Nominalisation and the passive" },
-        "ar": "الأكاديمي بيفضل الأسماء على الأفعال (nominalisation):\nwe analysed the data → the analysis of the data\nprices increased → the increase in prices\nthey collected the data → the data were collected\nوبيستخدم المجهول عشان ميذكرش الفاعل:\nThe data were collected from 200 employees.\nوالربط الأكاديمي:\nfurthermore / in addition (إضافة)، however (تنازل)، therefore / as a result (نتيجة).\nملاحظة: data جمع في الأكاديمي، فبنقول the data were collected.",
-        "en": "Nominalisation turns verbs into nouns for a formal, impersonal tone. Passive removes the agent. Academic linkers: furthermore, however, therefore, as a result.",
-        "table": [
-          ["جملة عادية", "أكاديمي"],
-          ["We analysed the data.", "The analysis of the data showed ..."],
-          ["Prices increased.", "The increase in prices ..."],
-          ["They collected the data.", "The data were collected ..."],
-          ["So we recommend ...", "Therefore, it is recommended ..."]
-        ],
-        "examples": [
-          ["This report examines the impact of remote work on productivity.", "التقرير ده بيفحص تأثير الشغل من البيت على الإنتاجية."],
-          ["The data were collected from 200 employees.", "الداتا اتجمعت من 200 موظف."],
-          ["The findings suggest that remote work increases output.", "النتائج بتقول إن الشغل من البيت بيزود الإنتاج."]
-        ],
-        "tips": [
-          { "ar": "لو الجملة فيها I think أو we believe، استبدلها بـ The findings suggest أو It is argued that.", "en": "Replace I think with The findings suggest." }
-        ]
-      },
-      "questions": [
-        ["The data ___ collected from 200 employees.", ["was", "were", "is", "has"], 1, "data جمع في الأكاديمي: were.", "Academic data takes were."],
-        ["This report ___ the impact of remote work.", ["examines", "examine", "examining", "examined by"], 0, "الفاعل This report مفرد: examines.", "Singular subject: examines."],
-        ["Which is the most academic version of We analysed the data?", ["We looked at the data.", "The analysis of the data showed ...", "We checked the data quickly.", "I saw the data."], 1, "الاسم analysis بدل الفعل = أكاديمي.", "Nominalisation: the analysis."],
-        ["Prices increased. → the ___ in prices.", ["increase", "increased", "increasing", "increases"], 0, "بنحول الفعل لاسم: the increase.", "Noun form: the increase."],
-        ["The results were significant. ___ , we recommend more research.", ["Therefore", "Although", "Because of", "Whereas"], 0, "النتيجة: therefore.", "therefore."],
-        ["___ addition, the sample was small.", ["In", "On", "At", "For"], 0, "in addition = بالإضافة.", "in addition."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب جملة مقدمة أكاديمية لتقرير عن أثر الشغل من البيت.", "en": "Write an academic introduction sentence for a report on remote work." },
-          "hint": { "ar": "This report examines ... / The aim of this report is to ...", "en": "This report examines ... / The aim of this report is to ..." },
-          "sample": "This report examines the impact of remote work on productivity, using data collected from 200 employees in 2026."
-        },
-        {
-          "prompt": { "ar": "حول الجملتين لأسلوب أكاديمي: We collected the data. / Prices increased.", "en": "Rewrite academically: We collected the data. / Prices increased." },
-          "hint": { "ar": "استخدم المجهول والاسم بدل الفعل", "en": "Use the passive and noun forms" },
-          "sample": "The data were collected from 200 employees. The increase in prices was significant."
-        }
-      ]
-    },
-    {
-      "id": "b2-u5",
-      "title": { "ar": "خدمة عملاء صعبة", "en": "A difficult customer" },
-      "sub": { "ar": "تهدي عميل غضبان وتشرح حل", "en": "Calming an angry customer and explaining a fix" },
-      "situation": {
-        "ar": "عميل بيتصل غضبان لأن الشركة حسبت عليه مرتين. عمر لازم يطمنه، يشرح إن ده ممكن يكون خطأ نظام، ويقول له ميعاد الاسترداد.",
-        "en": "A customer calls, angry that he was charged twice. Omar has to reassure him, explain it may be a system error, and give a refund timeline."
-      },
-      "dialogue": [
-        ["Customer", "You charged me twice! This must be a mistake.", "حسبتوا عليّ مرتين! لازم يكون ده غلط."],
-        ["Omar", "I am sorry about that. It may be a system error, but I will check it now.", "آسف على ده. ممكن يكون خطأ في النظام، بس هراجعه دلوقتي."],
-        ["Customer", "It is not the first time.", "مش أول مرة."],
-        ["Omar", "I understand. If we had checked earlier, this would not have happened.", "فاهم. لو كنا راجعنا بدري، ده مكانش حصل."],
-        ["Customer", "When will I get my money back?", "هرجع فلوسي امتى؟"],
-        ["Omar", "The refund should be processed within three working days.", "الاسترداد المفروض يتم خلال تلات أيام عمل."],
-        ["Customer", "Fine. Thank you for checking.", "تمام. شكراً إنك راجعت."]
-      ],
-      "vocab": [
-        ["charge", "يحسب على العميل", "v", "You charged me twice."],
-        ["refund", "استرداد", "n", "The refund takes three days."],
-        ["error", "خطأ", "n", "It may be a system error."],
-        ["process", "يعالج / ينفذ", "v", "The refund is processed today."],
-        ["within", "خلال", "prep", "Within three working days."],
-        ["escalate", "يصعد الشكوى", "v", "I will escalate this to my manager."],
-        ["policy", "سياسة", "n", "Our policy allows a full refund."],
-        ["compensation", "تعويض", "n", "We offered compensation."]
-      ],
-      "grammar": {
-        "title": { "ar": "الاستنتاج والشرط المختلط", "en": "Modals of deduction and mixed conditionals" },
-        "ar": "الاستنتاج (deduction):\nmust be = أكيد: This must be a mistake.\nmight / may / could be = ممكن: It may be a system error.\ncan't be = مستحيل: It can't be the first time, we fixed it.\nالشرط المختلط: ماضي في الشرط، والنتيجة في الحاضر:\nIf we had checked earlier, this would not have happened.\n(لو كنا راجعنا بدري — ماضي، والنتيجة النهارده).\nوفي خدمة العملاء بنستخدم صيغ مؤدبة:\nI am sorry about that. / The refund should be processed within ...",
-        "en": "must / might / may / could / can't for deduction. Mixed conditional: past condition, present result. Polite service language softens the message.",
-        "table": [
-          ["الصيغة", "المعنى", "مثال"],
-          ["must be", "أكيد", "This must be a mistake."],
-          ["may / might be", "ممكن", "It may be a system error."],
-          ["can't be", "مستحيل", "It can't be a new problem."],
-          ["should be + p.p.", "المفروض يتم", "The refund should be processed today."]
-        ],
-        "examples": [
-          ["It may be a system error, but I will check it now.", "ممكن يكون خطأ في النظام، بس هراجعه دلوقتي."],
-          ["If we had checked earlier, this would not have happened.", "لو كنا راجعنا بدري، ده مكانش حصل."],
-          ["The refund should be processed within three working days.", "الاسترداد المفروض يتم خلال تلات أيام عمل."]
-        ],
-        "tips": [
-          { "ar": "can't be معناها مستحيل، مش ممكن. متخلطهاش بـ may not be (ممكن ميكونش).", "en": "can't be = impossible; may not be = possibly not." }
-        ]
-      },
-      "questions": [
-        ["It ___ be a system error. I am not sure.", ["must", "may", "can't", "should"], 1, "مش متأكد: may.", "Not sure: may."],
-        ["This ___ be a mistake. It happens every month.", ["may", "must", "can't", "might not"], 1, "الدليل قوي: must.", "Strong evidence: must."],
-        ["If we had checked earlier, this ___ have happened.", ["would not", "will not", "did not", "has not"], 0, "الشرط المختلط: would not have.", "Mixed conditional: would not have."],
-        ["The refund ___ processed within three days.", ["should be", "should", "should to be", "is should"], 0, "المجهول: should be + تصريف تالت.", "Passive: should be processed."],
-        ["He ___ be the manager — he is standing in the staff room with a name badge.", ["can't", "must", "might", "could"], 1, "الدليل واضح: must.", "Evidence: must."],
-        ["I am sorry ___ the delay.", ["about", "for about", "of", "to"], 0, "sorry about + اسم.", "sorry about."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب رد على عميل غضبان: اعتذار، احتمال السبب، والحل بميعاد.", "en": "Write a reply to an angry customer: apology, likely cause, and a fix with a timeline." },
-          "hint": { "ar": "I am sorry about ... / It may be ... / The refund should be ...", "en": "I am sorry about ... / It may be ... / The refund should be ..." },
-          "sample": "I am very sorry about the double charge. It may be a system error, and I am checking it now. The refund should be processed within three working days, and I will send you a confirmation today."
-        },
-        {
-          "prompt": { "ar": "اكتب جملتين بشرط مختلط: حاجة كانت المفروض تحصل في الماضي، وأثرها دلوقتي.", "en": "Write two mixed conditional sentences: a past condition with a present result." },
-          "hint": { "ar": "If we had ... , this would not ...", "en": "If we had ... , this would not ..." },
-          "sample": "If we had checked the data earlier, this error would not be in the report now. If I had saved the file, we would not be rewriting it today."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب جملتين بـ if had ... would have عن قرار قديم تتمنى تغيره.",
+      "en": "Write two third-conditional sentences about a past decision you would change."
+     },
+     "hint": {
+      "ar": "If I had ... , I would have ...",
+      "en": "If I had ... , I would have ..."
+     },
+     "sample": "If I had studied English earlier, I would have applied for a better job. If we had booked the tickets in January, we would have paid less."
     }
-  ]
+   ]
+  },
+  {
+   "id": "b2-u2",
+   "title": {
+    "ar": "مقابلة عمل متقدمة",
+    "en": "A senior job interview"
+   },
+   "sub": {
+    "ar": "تتكلم عن خبرتك المستمرة وتحدي حقيقي",
+    "en": "Talking about ongoing experience and a real challenge"
+   },
+   "situation": {
+    "ar": "مقابلة لوظيفة محلل بيانات أول. الأسئلة عن مدة الخبرة، وأكبر تحدي، وإيه اللي غيره بعد كده.",
+    "en": "An interview for a senior data analyst role: how long he has worked with SQL, his biggest challenge, and what he changed afterwards."
+   },
+   "dialogue": [
+    [
+     "Interviewer",
+     "How long have you been working with SQL?",
+     "بقالك قد إيه بتشتغل بـ SQL؟"
+    ],
+    [
+     "Omar",
+     "I have been using SQL for four years, and I have been leading small projects since 2023.",
+     "بستخدم SQL من أربع سنين، وبقود مشاريع صغيرة من 2023."
+    ],
+    [
+     "Interviewer",
+     "What has been your biggest challenge?",
+     "إيه أكبر تحدي واجهته؟"
+    ],
+    [
+     "Omar",
+     "Last year a report was delivered late because our data was not cleaned.",
+     "السنة اللي فاتت تقرير اتسلم متأخر لأن الداتا مكانتش منظفة."
+    ],
+    [
+     "Interviewer",
+     "What did you change?",
+     "غيرت إيه؟"
+    ],
+    [
+     "Omar",
+     "I set up a weekly check, so the data is reviewed before every report.",
+     "عملت مراجعة أسبوعية، فالداتا بتراجع قبل كل تقرير."
+    ],
+    [
+     "Interviewer",
+     "That is exactly what we need here.",
+     "ده بالظبط اللي محتاجينه هنا."
+    ]
+   ],
+   "vocab": [
+    [
+     "lead",
+     "يقود",
+     "v",
+     "I lead two small projects."
+    ],
+    [
+     "challenge",
+     "تحدي",
+     "n",
+     "My biggest challenge was data quality."
+    ],
+    [
+     "set up",
+     "يعمل / يؤسس",
+     "v",
+     "I set up a weekly check."
+    ],
+    [
+     "review",
+     "يراجع",
+     "v",
+     "The data is reviewed every week."
+    ],
+    [
+     "stakeholder",
+     "صاحب مصلحة",
+     "n",
+     "I update the stakeholders weekly."
+    ],
+    [
+     "deliverable",
+     "مخرج / تسليم",
+     "n",
+     "The main deliverable is the report."
+    ],
+    [
+     "track record",
+     "سجل إنجازات",
+     "n",
+     "She has a strong track record."
+    ],
+    [
+     "deadline",
+     "آخر ميعاد",
+     "n",
+     "We met the deadline."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع التام المستمر والمجهول في الشغل",
+     "en": "Present perfect continuous and work passives"
+    },
+    "ar": "المضارع التام المستمر: have / has been + الفعل + ing.\nلحاجة بدأت في الماضي ولسه مستمرة أو أثرها ظاهر:\nI have been using SQL for four years.\nI have been leading small projects since 2023.\nالفرق عن التام البسيط:\nI have written three reports. → النتيجة (كام حاجة)\nI have been writing reports all morning. → المدة والاستمرارية\nالمجهول في سياق الشغل:\na report was delivered late / the data is reviewed every week.",
+    "en": "Present perfect continuous stresses duration and continuity; the simple perfect stresses the result. Passives are common in professional descriptions of process.",
+    "table": [
+     [
+      "التام البسيط",
+      "التام المستمر",
+      "الفرق"
+     ],
+     [
+      "I have written three reports.",
+      "I have been writing all morning.",
+      "نتيجة / مدة"
+     ],
+     [
+      "She has led two projects.",
+      "She has been leading the team since 2023.",
+      "عدد / استمرار"
+     ],
+     [
+      "The report was delivered.",
+      "It is reviewed every week.",
+      "مجهول ماضي / مجهول عادة"
+     ]
+    ],
+    "examples": [
+     [
+      "I have been working with SQL for four years.",
+      "بشتغل بـ SQL من أربع سنين."
+     ],
+     [
+      "The data is reviewed before every report.",
+      "الداتا بتراجع قبل كل تقرير."
+     ],
+     [
+      "A report was delivered late last year.",
+      "تقرير اتسلم متأخر السنة اللي فاتت."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو بتتكلم عن مدة (for / since) وحاجة لسه مستمرة، التام المستمر أطبيع: I have been working here since 2022.",
+      "en": "for/since + still ongoing → perfect continuous."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ been using SQL for four years.",
+     [
+      "have",
+      "has",
+      "am",
+      "was"
+     ],
+     0,
+     "مع I بنستخدم have been.",
+     "I have been."
+    ],
+    [
+     "She ___ been leading the team since 2023.",
+     [
+      "have",
+      "has",
+      "is",
+      "was"
+     ],
+     1,
+     "she معاها has been.",
+     "she has been."
+    ],
+    [
+     "The data ___ reviewed every week.",
+     [
+      "is",
+      "are",
+      "has",
+      "do"
+     ],
+     0,
+     "data في الشغل هنا بيعاملوا كمفرد، والمجهول: is reviewed.",
+     "Passive: is reviewed."
+    ],
+    [
+     "A report ___ delivered late last year.",
+     [
+      "was",
+      "were",
+      "is",
+      "has"
+     ],
+     0,
+     "ماضي مجهول: was delivered.",
+     "Past passive: was delivered."
+    ],
+    [
+     "How long ___ you been working here?",
+     [
+      "do",
+      "have",
+      "has",
+      "are"
+     ],
+     1,
+     "السؤال عن المدة بـ have you been.",
+     "Duration question: have you been."
+    ],
+    [
+     "Which sentence focuses on how long an activity has continued?",
+     [
+      "I have written three reports.",
+      "I have been writing reports all morning.",
+      "I wrote three reports.",
+      "I write reports."
+     ],
+     1,
+     "التام المستمر بيركز على المدة.",
+     "Perfect continuous stresses duration."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "جاوب في 3 أو 4 جمل: إيه أكبر تحدي واجهته في شغلك وإيه اللي غيرته.",
+      "en": "Answer in 3-4 sentences: your biggest work challenge and what you changed."
+     },
+     "hint": {
+      "ar": "Last year ... / The problem was ... / I set up ... / As a result ...",
+      "en": "Last year ... / The problem was ... / I set up ... / As a result ..."
+     },
+     "sample": "Last year a monthly report was delivered late because the data was not cleaned. I set up a weekly check, so the data is now reviewed before every report. As a result, we have met the deadline every month since then."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن شغل مستمر بتعمله بقاله فترة، مستخدمًا التام المستمر.",
+      "en": "Write 3 sentences about ongoing work, using the present perfect continuous."
+     },
+     "hint": {
+      "ar": "I have been ... for / since ...",
+      "en": "I have been ... for / since ..."
+     },
+     "sample": "I have been working as a data analyst for three years. I have been learning Power BI since January. I have been building a dashboard for our sales team for two months."
+    }
+   ]
+  },
+  {
+   "id": "b2-u3",
+   "title": {
+    "ar": "نقاش وإبداء رأي",
+    "en": "Debate and opinions"
+   },
+   "sub": {
+    "ar": "تناقش الشغل من البيت وتقترح حل وسط",
+    "en": "Debating remote work and proposing a compromise"
+   },
+   "situation": {
+    "ar": "اجتماع في الشركة عن الشغل من البيت. منى شايفة إنه بيوفر وقت، وعمر متفق جزئيًا بس شايف إن الفريق الجديد محتاج المكتب.",
+    "en": "A company meeting about remote work. Mona thinks it saves time; Omar partly agrees but believes new employees need the office."
+   },
+   "dialogue": [
+    [
+     "Mona",
+     "In my opinion, remote work saves time.",
+     "في رأيي، الشغل من البيت بيوفر وقت."
+    ],
+    [
+     "Omar",
+     "I agree to some extent, although it can make teamwork harder.",
+     "أوافق لحد ما، رغم إنه ممكن يصعب العمل الجماعي."
+    ],
+    [
+     "Mona",
+     "That is true. However, most people who work from home say they are more productive.",
+     "صح. لكن معظم الناس اللي بيشتغلوا من البيت بيقولوا إنهم أكثر إنتاجية."
+    ],
+    [
+     "Omar",
+     "Even so, new employees need the office at the start.",
+     "حتى مع ده، الموظفين الجدد محتاجين المكتب في البداية."
+    ],
+    [
+     "Mona",
+     "So what would you suggest?",
+     "فبتقترح إيه؟"
+    ],
+    [
+     "Omar",
+     "I would suggest two days in the office and three at home.",
+     "أقترح يومين في المكتب وتلاتة في البيت."
+    ],
+    [
+     "Mona",
+     "That sounds like a fair compromise.",
+     "ده يبان حل وسط عادل."
+    ]
+   ],
+   "vocab": [
+    [
+     "in my opinion",
+     "في رأيي",
+     "phrase",
+     "In my opinion, it works."
+    ],
+    [
+     "to some extent",
+     "لحد ما",
+     "phrase",
+     "I agree to some extent."
+    ],
+    [
+     "however",
+     "لكن / مع ذلك",
+     "adv",
+     "However, it has problems."
+    ],
+    [
+     "although",
+     "رغم إن",
+     "conj",
+     "Although it is faster, it costs more."
+    ],
+    [
+     "even so",
+     "حتى مع ده",
+     "phrase",
+     "Even so, I would try it."
+    ],
+    [
+     "compromise",
+     "حل وسط",
+     "n",
+     "That is a fair compromise."
+    ],
+    [
+     "productivity",
+     "إنتاجية",
+     "n",
+     "Remote work raises productivity."
+    ],
+    [
+     "fair",
+     "عادل",
+     "adj",
+     "That seems fair."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "التنازل والجمل الوصفية",
+     "en": "Concession and relative clauses"
+    },
+    "ar": "عشان تناقش بذكاء، استخدم كلمات التنازل:\nalthough / even though = رغم إن\nhowever = لكن (في بداية جملة جديدة)\neven so = حتى مع ده\nto some extent = لحد ما\nالجمل الوصفية المحددة بتحدد أي ناس بالظبط، من غير فاصلتين:\nMost people who work from home say ... (بعض الناس، اللي بيشتغلوا من البيت)\nالجمل غير المحددة بتدي معلومة إضافية بين فاصلتين:\nMy manager, who works from home, agrees. (مديري واحد، والمعلومة إضافية)",
+    "en": "Concession words soften disagreement. Defining relative clauses identify; non-defining clauses (with commas) add extra information.",
+    "table": [
+     [
+      "الكلمة",
+      "الوظيفة",
+      "مثال"
+     ],
+     [
+      "although",
+      "تنازل داخل جملة",
+      "Although it is faster, it costs more."
+     ],
+     [
+      "however",
+      "تنازل بين جملتين",
+      "It is fast. However, it costs more."
+     ],
+     [
+      "even so",
+      "تنازل قوي",
+      "Even so, I would try it."
+     ],
+     [
+      "who / which",
+      "جملة وصفية",
+      "People who work from home ..."
+     ]
+    ],
+    "examples": [
+     [
+      "I agree to some extent, although it can be hard.",
+      "أوافق لحد ما، رغم إنه ممكن يكون صعب."
+     ],
+     [
+      "Most people who work from home save two hours a day.",
+      "معظم الناس اللي بيشتغلوا من البيت بيوفروا ساعتين في اليوم."
+     ],
+     [
+      "My colleague, who lives in Alex, works remotely.",
+      "زميلي، اللي عايش في إسكندرية، بيشتغل ريموتلي."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "however بتاخد فاصلة بعدها وبتبدأ جملة جديدة. although بتربط جملتين في جملة واحدة.",
+      "en": "however starts a new sentence; although joins two clauses."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "___ it can make teamwork harder, I support remote work.",
+     [
+      "Although",
+      "However",
+      "Even so",
+      "Therefore"
+     ],
+     0,
+     "although بتربط جملتين.",
+     "although joins clauses."
+    ],
+    [
+     "It can be difficult. ___ , most people prefer it.",
+     [
+      "However",
+      "Although",
+      "Because",
+      "So that"
+     ],
+     0,
+     "however بتبدأ جملة جديدة.",
+     "however starts a new sentence."
+    ],
+    [
+     "I agree ___ some extent.",
+     [
+      "in",
+      "to",
+      "at",
+      "on"
+     ],
+     1,
+     "to some extent = إلى حد ما، وبتخفف الحكم.",
+     "to some extent."
+    ],
+    [
+     "Most people ___ work from home say they are more productive.",
+     [
+      "which",
+      "who",
+      "where",
+      "whose"
+     ],
+     1,
+     "who للناس.",
+     "who for people."
+    ],
+    [
+     "That sounds ___ a fair compromise.",
+     [
+      "like",
+      "as",
+      "to",
+      "for"
+     ],
+     0,
+     "sounds like = يبان زي.",
+     "sounds like."
+    ],
+    [
+     "New employees, ___ need training, should come to the office.",
+     [
+      "which",
+      "who",
+      "where",
+      "what"
+     ],
+     1,
+     "who للناس في جملة وصفية.",
+     "who for people."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب فقرة قصيرة (4 جمل) عن رأيك في الشغل من البيت، استخدم however و although.",
+      "en": "Write a short paragraph (4 sentences) on remote work using however and although."
+     },
+     "hint": {
+      "ar": "In my opinion ... / Although ... / However ... / Even so ...",
+      "en": "In my opinion ... / Although ... / However ... / Even so ..."
+     },
+     "sample": "In my opinion, remote work saves time and money. Although it can make teamwork harder, most people are more productive at home. However, new employees need the office at the start. Even so, a mix of home and office is the best solution."
+    },
+    {
+     "prompt": {
+      "ar": "اقترح حل وسط بين رأيين مختلفين في 3 جمل.",
+      "en": "Propose a compromise between two different views in 3 sentences."
+     },
+     "hint": {
+      "ar": "I understand ... / However ... / I would suggest ...",
+      "en": "I understand ... / However ... / I would suggest ..."
+     },
+     "sample": "I understand that the team wants more flexibility. However, the manager needs people in the office for meetings. I would suggest two fixed office days and three flexible days."
+    }
+   ]
+  },
+  {
+   "id": "b2-u4",
+   "title": {
+    "ar": "كتابة أكاديمية",
+    "en": "Academic writing"
+   },
+   "sub": {
+    "ar": "تكتب مقدمة تقرير بأسلوب أكاديمي",
+    "en": "Writing the introduction of a report"
+   },
+   "situation": {
+    "ar": "عمر بيكتب مقدمة تقرير عن أثر الشغل من البيت على الإنتاجية. منى بتساعده في الأسلوب: من غير I و we، وبأسماء بدل أفعال.",
+    "en": "Omar is writing the introduction of a report on remote work and productivity. Mona helps him with style: avoid I and we, and use nouns instead of verbs."
+   },
+   "dialogue": [
+    [
+     "Mona",
+     "Start with the aim of the study.",
+     "ابدأ بهدف الدراسة."
+    ],
+    [
+     "Omar",
+     "Something like: This report examines the impact of remote work on productivity.",
+     "حاجة زي: التقرير ده بيفحص تأثير الشغل من البيت على الإنتاجية."
+    ],
+    [
+     "Mona",
+     "Good. Then mention the data. The data were collected from 200 employees.",
+     "تمام. بعدين اذكر الداتا. الداتا اتجمعت من 200 موظف."
+    ],
+    [
+     "Omar",
+     "Should I avoid I and we?",
+     "أتجنب I و we؟"
+    ],
+    [
+     "Mona",
+     "Yes. Use the passive and noun phrases instead of verbs.",
+     "أيوه. استخدم المجهول والأسماء بدل الأفعال."
+    ],
+    [
+     "Omar",
+     "So instead of we analysed the data, I write the analysis of the data showed ...",
+     "يعني بدل we analysed the data أكتب the analysis of the data showed ..."
+    ],
+    [
+     "Mona",
+     "Exactly. That is more academic.",
+     "بالظبط. ده أكاديمي أكتر."
+    ]
+   ],
+   "vocab": [
+    [
+     "aim",
+     "هدف",
+     "n",
+     "The aim of this report is ..."
+    ],
+    [
+     "examine",
+     "يفحص / يدرس",
+     "v",
+     "This report examines the impact."
+    ],
+    [
+     "collect data",
+     "يجمع بيانات",
+     "phrase",
+     "The data were collected in May."
+    ],
+    [
+     "significant",
+     "معنوي / مهم",
+     "adj",
+     "The difference was significant."
+    ],
+    [
+     "analysis",
+     "تحليل",
+     "n",
+     "The analysis showed a clear trend."
+    ],
+    [
+     "findings",
+     "النتائج",
+     "n",
+     "The findings support the theory."
+    ],
+    [
+     "methodology",
+     "منهجية",
+     "n",
+     "The methodology is explained below."
+    ],
+    [
+     "conclude",
+     "يستنتج",
+     "v",
+     "We conclude that remote work helps."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "التحويل لأسماء والمجهول",
+     "en": "Nominalisation and the passive"
+    },
+    "ar": "الأكاديمي بيفضل الأسماء على الأفعال (nominalisation):\nwe analysed the data → the analysis of the data\nprices increased → the increase in prices\nthey collected the data → the data were collected\nوبيستخدم المجهول عشان ميذكرش الفاعل:\nThe data were collected from 200 employees.\nوالربط الأكاديمي:\nfurthermore / in addition (إضافة)، however (تنازل)، therefore / as a result (نتيجة).\nملاحظة: data جمع في الأكاديمي، فبنقول the data were collected.",
+    "en": "Nominalisation turns verbs into nouns for a formal, impersonal tone. Passive removes the agent. Academic linkers: furthermore, however, therefore, as a result.",
+    "table": [
+     [
+      "جملة عادية",
+      "أكاديمي"
+     ],
+     [
+      "We analysed the data.",
+      "The analysis of the data showed ..."
+     ],
+     [
+      "Prices increased.",
+      "The increase in prices ..."
+     ],
+     [
+      "They collected the data.",
+      "The data were collected ..."
+     ],
+     [
+      "So we recommend ...",
+      "Therefore, it is recommended ..."
+     ]
+    ],
+    "examples": [
+     [
+      "This report examines the impact of remote work on productivity.",
+      "التقرير ده بيفحص تأثير الشغل من البيت على الإنتاجية."
+     ],
+     [
+      "The data were collected from 200 employees.",
+      "الداتا اتجمعت من 200 موظف."
+     ],
+     [
+      "The findings suggest that remote work increases output.",
+      "النتائج بتقول إن الشغل من البيت بيزود الإنتاج."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو الجملة فيها I think أو we believe، استبدلها بـ The findings suggest أو It is argued that.",
+      "en": "Replace I think with The findings suggest."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "The data ___ collected from 200 employees.",
+     [
+      "was",
+      "were",
+      "is",
+      "has"
+     ],
+     1,
+     "data جمع في الأكاديمي: were.",
+     "Academic data takes were."
+    ],
+    [
+     "This report ___ the impact of remote work.",
+     [
+      "examines",
+      "examine",
+      "examining",
+      "examined by"
+     ],
+     0,
+     "الفاعل This report مفرد: examines.",
+     "Singular subject: examines."
+    ],
+    [
+     "Which is the most academic version of We analysed the data?",
+     [
+      "We looked at the data.",
+      "The analysis of the data showed ...",
+      "We checked the data quickly.",
+      "I saw the data."
+     ],
+     1,
+     "الاسم analysis بدل الفعل = أكاديمي.",
+     "Nominalisation: the analysis."
+    ],
+    [
+     "Prices increased. → the ___ in prices.",
+     [
+      "increase",
+      "increased",
+      "increasing",
+      "increases"
+     ],
+     0,
+     "بنحول الفعل لاسم: the increase.",
+     "Noun form: the increase."
+    ],
+    [
+     "The results were significant. ___ , we recommend more research.",
+     [
+      "Therefore",
+      "Although",
+      "Because of",
+      "Whereas"
+     ],
+     0,
+     "النتيجة: therefore.",
+     "therefore."
+    ],
+    [
+     "___ addition, the sample was small.",
+     [
+      "In",
+      "On",
+      "At",
+      "For"
+     ],
+     0,
+     "in addition = بالإضافة.",
+     "in addition."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب جملة مقدمة أكاديمية لتقرير عن أثر الشغل من البيت.",
+      "en": "Write an academic introduction sentence for a report on remote work."
+     },
+     "hint": {
+      "ar": "This report examines ... / The aim of this report is to ...",
+      "en": "This report examines ... / The aim of this report is to ..."
+     },
+     "sample": "This report examines the impact of remote work on productivity, using data collected from 200 employees in 2026."
+    },
+    {
+     "prompt": {
+      "ar": "حول الجملتين لأسلوب أكاديمي: We collected the data. / Prices increased.",
+      "en": "Rewrite academically: We collected the data. / Prices increased."
+     },
+     "hint": {
+      "ar": "استخدم المجهول والاسم بدل الفعل",
+      "en": "Use the passive and noun forms"
+     },
+     "sample": "The data were collected from 200 employees. The increase in prices was significant."
+    }
+   ]
+  },
+  {
+   "id": "b2-u5",
+   "title": {
+    "ar": "خدمة عملاء صعبة",
+    "en": "A difficult customer"
+   },
+   "sub": {
+    "ar": "تهدي عميل غضبان وتشرح حل",
+    "en": "Calming an angry customer and explaining a fix"
+   },
+   "situation": {
+    "ar": "عميل بيتصل غضبان لأن الشركة حسبت عليه مرتين. عمر لازم يطمنه، يشرح إن ده ممكن يكون خطأ نظام، ويقول له ميعاد الاسترداد.",
+    "en": "A customer calls, angry that he was charged twice. Omar has to reassure him, explain it may be a system error, and give a refund timeline."
+   },
+   "dialogue": [
+    [
+     "Customer",
+     "You charged me twice! This must be a mistake.",
+     "حسبتوا عليّ مرتين! لازم يكون ده غلط."
+    ],
+    [
+     "Omar",
+     "I am sorry about that. It may be a system error, but I will check it now.",
+     "آسف على ده. ممكن يكون خطأ في النظام، بس هراجعه دلوقتي."
+    ],
+    [
+     "Customer",
+     "It is not the first time.",
+     "مش أول مرة."
+    ],
+    [
+     "Omar",
+     "I understand. If we had checked earlier, this would not have happened.",
+     "فاهم. لو كنا راجعنا بدري، ده مكانش حصل."
+    ],
+    [
+     "Customer",
+     "When will I get my money back?",
+     "هرجع فلوسي امتى؟"
+    ],
+    [
+     "Omar",
+     "The refund should be processed within three working days.",
+     "الاسترداد المفروض يتم خلال تلات أيام عمل."
+    ],
+    [
+     "Customer",
+     "Fine. Thank you for checking.",
+     "تمام. شكراً إنك راجعت."
+    ]
+   ],
+   "vocab": [
+    [
+     "charge",
+     "يحسب على العميل",
+     "v",
+     "You charged me twice."
+    ],
+    [
+     "refund",
+     "استرداد",
+     "n",
+     "The refund takes three days."
+    ],
+    [
+     "error",
+     "خطأ",
+     "n",
+     "It may be a system error."
+    ],
+    [
+     "process",
+     "يعالج / ينفذ",
+     "v",
+     "The refund is processed today."
+    ],
+    [
+     "within",
+     "خلال",
+     "prep",
+     "Within three working days."
+    ],
+    [
+     "escalate",
+     "يصعد الشكوى",
+     "v",
+     "I will escalate this to my manager."
+    ],
+    [
+     "policy",
+     "سياسة",
+     "n",
+     "Our policy allows a full refund."
+    ],
+    [
+     "compensation",
+     "تعويض",
+     "n",
+     "We offered compensation."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الاستنتاج والشرط المختلط",
+     "en": "Modals of deduction and mixed conditionals"
+    },
+    "ar": "الاستنتاج (deduction):\nmust be = أكيد: This must be a mistake.\nmight / may / could be = ممكن: It may be a system error.\ncan't be = مستحيل: It can't be the first time, we fixed it.\nالشرط المختلط: ماضي في الشرط، والنتيجة في الحاضر:\nIf we had checked earlier, this would not have happened.\n(لو كنا راجعنا بدري — ماضي، والنتيجة النهارده).\nوفي خدمة العملاء بنستخدم صيغ مؤدبة:\nI am sorry about that. / The refund should be processed within ...",
+    "en": "must / might / may / could / can't for deduction. Mixed conditional: past condition, present result. Polite service language softens the message.",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى",
+      "مثال"
+     ],
+     [
+      "must be",
+      "أكيد",
+      "This must be a mistake."
+     ],
+     [
+      "may / might be",
+      "ممكن",
+      "It may be a system error."
+     ],
+     [
+      "can't be",
+      "مستحيل",
+      "It can't be a new problem."
+     ],
+     [
+      "should be + p.p.",
+      "المفروض يتم",
+      "The refund should be processed today."
+     ]
+    ],
+    "examples": [
+     [
+      "It may be a system error, but I will check it now.",
+      "ممكن يكون خطأ في النظام، بس هراجعه دلوقتي."
+     ],
+     [
+      "If we had checked earlier, this would not have happened.",
+      "لو كنا راجعنا بدري، ده مكانش حصل."
+     ],
+     [
+      "The refund should be processed within three working days.",
+      "الاسترداد المفروض يتم خلال تلات أيام عمل."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "can't be معناها مستحيل، مش ممكن. متخلطهاش بـ may not be (ممكن ميكونش).",
+      "en": "can't be = impossible; may not be = possibly not."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "It ___ be a system error. I am not sure.",
+     [
+      "must",
+      "may",
+      "can't",
+      "should"
+     ],
+     1,
+     "مش متأكد: may.",
+     "Not sure: may."
+    ],
+    [
+     "This ___ be a mistake. It happens every month.",
+     [
+      "may",
+      "must",
+      "can't",
+      "might not"
+     ],
+     1,
+     "الدليل قوي: must.",
+     "Strong evidence: must."
+    ],
+    [
+     "If we had checked earlier, this ___ have happened.",
+     [
+      "would not",
+      "will not",
+      "did not",
+      "has not"
+     ],
+     0,
+     "الشرط المختلط: would not have.",
+     "Mixed conditional: would not have."
+    ],
+    [
+     "The refund ___ processed within three days.",
+     [
+      "should be",
+      "should",
+      "should to be",
+      "is should"
+     ],
+     0,
+     "المجهول: should be + تصريف تالت.",
+     "Passive: should be processed."
+    ],
+    [
+     "He ___ be the manager — he is standing in the staff room with a name badge.",
+     [
+      "can't",
+      "must",
+      "might",
+      "could"
+     ],
+     1,
+     "الدليل واضح: must.",
+     "Evidence: must."
+    ],
+    [
+     "I am sorry ___ the delay.",
+     [
+      "about",
+      "for about",
+      "of",
+      "to"
+     ],
+     0,
+     "sorry about + اسم.",
+     "sorry about."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب رد على عميل غضبان: اعتذار، احتمال السبب، والحل بميعاد.",
+      "en": "Write a reply to an angry customer: apology, likely cause, and a fix with a timeline."
+     },
+     "hint": {
+      "ar": "I am sorry about ... / It may be ... / The refund should be ...",
+      "en": "I am sorry about ... / It may be ... / The refund should be ..."
+     },
+     "sample": "I am very sorry about the double charge. It may be a system error, and I am checking it now. The refund should be processed within three working days, and I will send you a confirmation today."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب جملتين بشرط مختلط: حاجة كانت المفروض تحصل في الماضي، وأثرها دلوقتي.",
+      "en": "Write two mixed conditional sentences: a past condition with a present result."
+     },
+     "hint": {
+      "ar": "If we had ... , this would not ...",
+      "en": "If we had ... , this would not ..."
+     },
+     "sample": "If we had checked the data earlier, this error would not be in the report now. If I had saved the file, we would not be rewriting it today."
+    }
+   ]
+  },
+  {
+   "id": "b2-u6",
+   "title": {
+    "ar": "تقييم الأداء السنوي",
+    "en": "An annual performance review"
+   },
+   "sub": {
+    "ar": "اتكلم عن نقاط قوتك وخطة تحسينك",
+    "en": "Discuss strengths and a plan for improvement"
+   },
+   "situation": {
+    "ar": "مروان قاعد مع مديره في تقييم الأداء السنوي. المدير بيقول له إيه اللي اتحسن وإيه اللي محتاج شغل، ومروان بيرد بأمثلة.",
+    "en": "Marwan is sitting with his manager for the annual review. The manager says what has improved and what needs work, and Marwan answers with examples."
+   },
+   "dialogue": [
+    [
+     "Manager",
+     "You have been leading the support team since March. How is it going?",
+     "انت بتقود فريق الدعم من مارس. الوضع ماشي إزاي؟"
+    ],
+    [
+     "Marwan",
+     "It has been challenging, but the response time has improved by thirty percent.",
+     "كان فيه تحدي، بس وقت الرد اتحسن بتلاتين في المية."
+    ],
+    [
+     "Manager",
+     "That is strong. What has been holding you back?",
+     "ده كويس جدًا. إيه اللي كان بيعطلك؟"
+    ],
+    [
+     "Marwan",
+     "I have been spending too much time in meetings, which leaves less time for coaching.",
+     "كنت بصرف وقت كتير في الاجتماعات، وده بيقلل وقت التدريب."
+    ],
+    [
+     "Manager",
+     "If you had delegated those meetings, you would have had more time.",
+     "لو كنت فوّضت الاجتماعات دي، كان عندك وقت أكتر."
+    ],
+    [
+     "Marwan",
+     "I agree. I have started handing over the weekly report to my deputy.",
+     "موافق. بدأت أسلم التقرير الأسبوعي لنائبي."
+    ],
+    [
+     "Manager",
+     "Good. By next quarter, you will have been managing the team for a full year.",
+     "تمام. الربع الجاي هتكون كملت سنة كاملة بتدير الفريق."
+    ],
+    [
+     "Marwan",
+     "I would like to set a clear goal for coaching hours.",
+     "عايز أحدد هدف واضح لساعات التدريب."
+    ]
+   ],
+   "vocab": [
+    [
+     "review",
+     "تقييم",
+     "n",
+     "My annual review is on Sunday."
+    ],
+    [
+     "improve",
+     "يتحسن",
+     "v",
+     "The response time has improved."
+    ],
+    [
+     "delegate",
+     "يفوّض",
+     "v",
+     "You should delegate more."
+    ],
+    [
+     "coaching",
+     "تدريب",
+     "n",
+     "Coaching takes time."
+    ],
+    [
+     "goal",
+     "هدف",
+     "n",
+     "Set a clear goal."
+    ],
+    [
+     "strength",
+     "نقطة قوة",
+     "n",
+     "Name one strength and one weakness."
+    ],
+    [
+     "weakness",
+     "نقطة ضعف",
+     "n",
+     "Every manager has a weakness."
+    ],
+    [
+     "hand over",
+     "يسلّم",
+     "phr",
+     "I handed over the report."
+    ],
+    [
+     "challenging",
+     "صعب / فيه تحدي",
+     "adj",
+     "It has been a challenging year."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع التام المستمر والمضارع التام",
+     "en": "Present perfect continuous vs present perfect"
+    },
+    "ar": "المضارع التام المستمر: have/has been + الفعل + ing. بيركز على المدة أو الاستمرار:\nI have been leading the team since March.\nالمضارع التام: have/has + التصريف التالت. بيركز على النتيجة:\nThe response time has improved by thirty percent.\nالفرق: المستمر بيقول \"كنت بعمل\"، والتام بيقول \"حصل / اتعمل\".\nولو النتيجة هي المهمة، استخدم التام. ولو المدة أو التعب، استخدم المستمر.",
+    "en": "Present perfect continuous (have been + ing) stresses duration or ongoing activity; present perfect (have + past participle) stresses the finished result. Use the continuous for how long, the simple for what has been achieved.",
+    "table": [
+     [
+      "الجملة",
+      "التركيز"
+     ],
+     [
+      "I have been writing reports all week.",
+      "المدة"
+     ],
+     [
+      "I have written six reports.",
+      "النتيجة"
+     ],
+     [
+      "She has been managing the team since March.",
+      "الاستمرار"
+     ],
+     [
+      "She has managed the team well.",
+      "التقييم"
+     ]
+    ],
+    "examples": [
+     [
+      "I have been leading the team since March.",
+      "أنا بقود الفريق من مارس."
+     ],
+     [
+      "The response time has improved by thirty percent.",
+      "وقت الرد اتحسن بتلاتين في المية."
+     ],
+     [
+      "I have been spending too much time in meetings.",
+      "بصرف وقت كتير في الاجتماعات."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "since + نقطة بداية، for + مدة: since March / for six months.",
+      "en": "since + starting point, for + period."
+     },
+     {
+      "ar": "الأفعال اللي مش بتستخدم ing زي know و have معناها الملكية بتفضل في التام البسيط.",
+      "en": "State verbs stay in the simple perfect."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ the team since March.",
+     [
+      "have been leading",
+      "have led",
+      "am leading",
+      "lead"
+     ],
+     0,
+     "المدة المستمرة من مارس = have been leading.",
+     "Ongoing duration: have been leading."
+    ],
+    [
+     "The response time ___ by thirty percent.",
+     [
+      "has improved",
+      "has been improving",
+      "improved",
+      "is improving"
+     ],
+     0,
+     "النتيجة المكتملة = has improved.",
+     "A finished result: has improved."
+    ],
+    [
+     "She ___ reports all morning, so she is tired.",
+     [
+      "has been writing",
+      "has written",
+      "writes",
+      "wrote"
+     ],
+     0,
+     "نشاط مستمر ولسه مأثر = has been writing.",
+     "Ongoing activity: has been writing."
+    ],
+    [
+     "If you had delegated the meetings, you ___ more time.",
+     [
+      "would have had",
+      "would have",
+      "had had",
+      "will have"
+     ],
+     0,
+     "الشرط التالت: would have + التصريف التالت.",
+     "Third conditional: would have + past participle."
+    ],
+    [
+     "I have ___ three reports today.",
+     [
+      "written",
+      "been writing",
+      "write",
+      "wrote"
+     ],
+     0,
+     "العدد المكتمل = have written.",
+     "A completed count: written."
+    ],
+    [
+     "They ___ in the same office for ten years.",
+     [
+      "have been working",
+      "have worked",
+      "work",
+      "are working"
+     ],
+     0,
+     "المدة المستمرة = have been working.",
+     "Ongoing period: have been working."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن شغلك: إيه اللي بتعمله من فترة، وإيه اللي خلصته فعلًا.",
+      "en": "Write 3 sentences about your work: what you have been doing, and what you have finished."
+     },
+     "hint": {
+      "ar": "استخدم: I have been ... / I have finished ... / I have improved ...",
+      "en": "Use: I have been ... / I have finished ... / I have improved ..."
+     },
+     "sample": "I have been working on a new report since Monday. I have finished the first two sections. I have also been training a new colleague, and her writing has improved a lot."
+    }
+   ]
+  },
+  {
+   "id": "b2-u7",
+   "title": {
+    "ar": "اجتماع إطلاق منتج",
+    "en": "A product launch meeting"
+   },
+   "sub": {
+    "ar": "ناقش خطة إطلاق وحدد المسؤوليات",
+    "en": "Agree who does what before a launch"
+   },
+   "situation": {
+    "ar": "فريق صغير قاعد بيتكلم عن إطلاق تطبيق جديد. لازم يحددوا مين هيعمل إيه، والموعد النهائي.",
+    "en": "A small team is discussing the launch of a new app. They need to decide who does what, and the deadline."
+   },
+   "dialogue": [
+    [
+     "Lead",
+     "The launch date, which we agreed last month, is the fifteenth.",
+     "ميعاد الإطلاق، اللي اتفقنا عليه الشهر اللي فات، هو يوم خمستاشر."
+    ],
+    [
+     "Designer",
+     "The screens that are still missing will be ready by Tuesday.",
+     "الشاشات اللي لسه ناقصة هتكون جاهزة قبل الثلاثاء."
+    ],
+    [
+     "Developer",
+     "Who is testing the payment flow, which failed twice last week?",
+     "مين اللي بيختبر مسار الدفع، اللي فشل مرتين الأسبوع اللي فات؟"
+    ],
+    [
+     "Lead",
+     "Omar, whose team built it, will test it tomorrow.",
+     "عمر، اللي فريقه بناه، هيختبره بكرة."
+    ],
+    [
+     "Marketer",
+     "The users who joined the beta need an email before launch.",
+     "المستخدمين اللي انضموا للبيتا محتاجين إيميل قبل الإطلاق."
+    ],
+    [
+     "Lead",
+     "That email, which I drafted yesterday, still needs a review.",
+     "الإيميل ده، اللي كتبت مسودته إمبارح، لسه محتاج مراجعة."
+    ],
+    [
+     "Marketer",
+     "I can review it tonight, provided that the copy is final.",
+     "أقدر أراجعه الليلة، بشرط إن النص النهائي ثابت."
+    ],
+    [
+     "Lead",
+     "Good. The person whose name is on the email will be you.",
+     "تمام. الشخص اللي اسمه على الإيميل هيكون انت."
+    ]
+   ],
+   "vocab": [
+    [
+     "launch",
+     "إطلاق",
+     "n",
+     "The launch is on the fifteenth."
+    ],
+    [
+     "deadline",
+     "موعد نهائي",
+     "n",
+     "The deadline is Tuesday."
+    ],
+    [
+     "draft",
+     "مسودة",
+     "n",
+     "I drafted the email yesterday."
+    ],
+    [
+     "beta",
+     "نسخة تجريبية",
+     "n",
+     "Users joined the beta."
+    ],
+    [
+     "review",
+     "يراجع",
+     "v",
+     "Review the copy tonight."
+    ],
+    [
+     "provided that",
+     "بشرط إن",
+     "phr",
+     "I will do it, provided that the copy is final."
+    ],
+    [
+     "screen",
+     "شاشة",
+     "n",
+     "The screens are almost ready."
+    ],
+    [
+     "owner",
+     "مسؤول",
+     "n",
+     "Every task needs an owner."
+    ],
+    [
+     "sign off",
+     "يوافق نهائيًا",
+     "phr",
+     "The lead must sign off the design."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "جمل الوصل غير المحددة",
+     "en": "Non-defining relative clauses"
+    },
+    "ar": "جملة الوصل المحددة بتحدد أي حاجة بالظبط ومفيش فاصلة:\nThe users who joined the beta need an email.\nجملة الوصل غير المحددة بتدي معلومة إضافية وبينها فاصلة:\nThe email, which I drafted yesterday, still needs a review.\nوفي غير المحددة ممنوع نستخدم that.\nو whose للملكية: Omar, whose team built it, will test it.\nولو الجملة غير محددة، الضمير اللي بعدها لازم يكون واضح.",
+    "en": "Defining relative clauses identify (no commas, that is possible). Non-defining clauses add extra information between commas and never use that. Use whose for possession.",
+    "table": [
+     [
+      "النوع",
+      "مثال"
+     ],
+     [
+      "محددة",
+      "The users who joined the beta need an email."
+     ],
+     [
+      "غير محددة",
+      "The email, which I drafted, needs a review."
+     ],
+     [
+      "ملكية",
+      "Omar, whose team built it, will test it."
+     ]
+    ],
+    "examples": [
+     [
+      "The screens that are still missing will be ready by Tuesday.",
+      "الشاشات اللي لسه ناقصة هتكون جاهزة قبل الثلاثاء."
+     ],
+     [
+      "That email, which I drafted yesterday, needs a review.",
+      "الإيميل ده، اللي كتبت مسودته إمبارح، محتاج مراجعة."
+     ],
+     [
+      "Omar, whose team built it, will test it tomorrow.",
+      "عمر، اللي فريقه بناه، هيختبره بكرة."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "في الجملة غير المحددة ممنوع that، بنستخدم which أو who.",
+      "en": "Non-defining clauses never use that."
+     },
+     {
+      "ar": "الفاصلة بتغيّر المعنى: بدونها الجملة بتحدد، ومعاها بتضيف معلومة.",
+      "en": "Commas change the meaning from identifying to adding information."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "The email, ___ I drafted yesterday, needs a review.",
+     [
+      "which",
+      "that",
+      "who",
+      "whose"
+     ],
+     0,
+     "بعد الفاصلة بنستخدم which وممنوع that.",
+     "After a comma use which, not that."
+    ],
+    [
+     "Omar, ___ team built it, will test it.",
+     [
+      "whose",
+      "who",
+      "which",
+      "that"
+     ],
+     0,
+     "whose للملكية.",
+     "whose shows possession."
+    ],
+    [
+     "The users ___ joined the beta need an email.",
+     [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     0,
+     "who للأشخاص في الجملة المحددة.",
+     "who for people in a defining clause."
+    ],
+    [
+     "The deadline, ___ we agreed last month, is the fifteenth.",
+     [
+      "which",
+      "that",
+      "who",
+      "when"
+     ],
+     0,
+     "جملة غير محددة عن حاجة = which.",
+     "Non-defining clause about a thing: which."
+    ],
+    [
+     "I will review it tonight, ___ the copy is final.",
+     [
+      "provided that",
+      "provided",
+      "in case that",
+      "so that"
+     ],
+     0,
+     "provided that = بشرط إن.",
+     "provided that means on condition that."
+    ],
+    [
+     "The screens ___ are still missing will be ready by Tuesday.",
+     [
+      "that",
+      "which",
+      "who",
+      "whose"
+     ],
+     0,
+     "الجملة محددة، فـ that مقبولة.",
+     "Defining clause: that is fine."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن خطة إطلاق مشروع أو منتج، وفيها جمل وصل.",
+      "en": "Write 3 sentences about a launch plan, using relative clauses."
+     },
+     "hint": {
+      "ar": "استخدم: The person who ... / The design, which ..., needs ... / provided that ...",
+      "en": "Use: The person who ... / The design, which ..., needs ... / provided that ..."
+     },
+     "sample": "The colleague who is testing the app will finish on Tuesday. The email, which I wrote yesterday, needs one more review. We will launch on the fifteenth, provided that the payment flow works."
+    }
+   ]
+  },
+  {
+   "id": "b2-u8",
+   "title": {
+    "ar": "خطاب شكوى رسمي",
+    "en": "A formal letter of complaint"
+   },
+   "sub": {
+    "ar": "اكتب شكوى رسمية بلغة مؤدبة وحازمة",
+    "en": "Write a firm but polite complaint"
+   },
+   "situation": {
+    "ar": "سلمى اشترت غسالة وصلت متأخرة وبها عيب. بتكتب خطاب شكوى رسمي للشركة وبتطلب حل واضح.",
+    "en": "Salma bought a washing machine that arrived late and faulty. She writes a formal letter of complaint to the company asking for a clear solution."
+   },
+   "dialogue": [
+    [
+     "Salma",
+     "Dear Sir or Madam, I am writing to complain about an order placed on 3 May.",
+     "السادة المحترمين، أكتب إليكم للشكوى بخصوص طلب تم في 3 مايو."
+    ],
+    [
+     "Salma",
+     "The machine was delivered eleven days late, although I had been promised next-day delivery.",
+     "الجهاز وصل متأخر حداشر يوم، رغم إنهم وعدوني بالتوصيل في اليوم التالي."
+    ],
+    [
+     "Salma",
+     "Furthermore, it has been leaking since the first use.",
+     "كمان، فيه تسريب من أول استخدام."
+    ],
+    [
+     "Salma",
+     "An engineer was sent last week, but the fault was not repaired.",
+     "تم إرسال فني الأسبوع اللي فات، بس العيب مااتصلحش."
+    ],
+    [
+     "Salma",
+     "Had the machine been checked before delivery, this would not have happened.",
+     "لو كان الجهاز اتفحص قبل التسليم، ده مكانش حصل."
+    ],
+    [
+     "Salma",
+     "I would therefore ask you either to replace the machine or to refund the full amount.",
+     "لذلك أطلب منكم إما استبدال الجهاز أو استرداد المبلغ كامل."
+    ],
+    [
+     "Salma",
+     "I would be grateful for a written reply within fourteen days.",
+     "سأكون ممتنة لرد مكتوب في خلال أربعتاشر يوم."
+    ],
+    [
+     "Salma",
+     "Yours faithfully, Salma Nabil.",
+     "وتفضلوا بقبول فائق الاحترام، سلمى نبيل."
+    ]
+   ],
+   "vocab": [
+    [
+     "complain",
+     "يتشكى",
+     "v",
+     "I am writing to complain."
+    ],
+    [
+     "faulty",
+     "به عيب",
+     "adj",
+     "The machine is faulty."
+    ],
+    [
+     "refund",
+     "استرداد",
+     "n",
+     "I would like a full refund."
+    ],
+    [
+     "replace",
+     "يستبدل",
+     "v",
+     "Please replace the machine."
+    ],
+    [
+     "leak",
+     "يسرّب",
+     "v",
+     "It has been leaking since day one."
+    ],
+    [
+     "furthermore",
+     "كمان",
+     "adv",
+     "Furthermore, the fault was not repaired."
+    ],
+    [
+     "grateful",
+     "ممتن",
+     "adj",
+     "I would be grateful for a reply."
+    ],
+    [
+     "within",
+     "في خلال",
+     "prep",
+     "Reply within fourteen days."
+    ],
+    [
+     "dear sir or madam",
+     "السادة المحترمين",
+     "phr",
+     "Start with Dear Sir or Madam when the name is unknown."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المبني للمجهول المتقدم",
+     "en": "Advanced passive forms"
+    },
+    "ar": "المبني للمجهول مع الأفعال الناقصة والشرط:\nThe fault has not been repaired. (has been + التصريف التالت)\nAn engineer was sent last week. (was + التصريف التالت)\nHad the machine been checked, this would not have happened. (شرط تالت مبني للمجهول)\nوكمان: It should have been replaced. / The order must be cancelled.\nوفي الخطاب الرسمي المبني للمجهول بيخلي النبرة أهدى وأكثر موضوعية.",
+    "en": "Advanced passives: has been + past participle, was + past participle, modal + be/been + past participle, and inverted third conditionals (Had the machine been checked...). Passives make formal writing calmer and more objective.",
+    "table": [
+     [
+      "الصيغة",
+      "مثال"
+     ],
+     [
+      "تام",
+      "The fault has not been repaired."
+     ],
+     [
+      "ناقص",
+      "It should have been replaced."
+     ],
+     [
+      "شرط مقلوب",
+      "Had it been checked, this would not have happened."
+     ]
+    ],
+    "examples": [
+     [
+      "The machine was delivered eleven days late.",
+      "الجهاز وصل متأخر حداشر يوم."
+     ],
+     [
+      "The fault has not been repaired.",
+      "العيب مااتصلحش."
+     ],
+     [
+      "Had the machine been checked, this would not have happened.",
+      "لو كان اتفحص، ده مكانش حصل."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "في الشرط المقلوب بنحذف if ونقدّم had: Had I known...",
+      "en": "Inverted conditional: drop if and front had."
+     },
+     {
+      "ar": "الأفعال الناقصة + be/been + التصريف التالت: must be sent, should have been sent.",
+      "en": "Modal + be/been + past participle."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "The fault ___ yet.",
+     [
+      "has not been repaired",
+      "has not repaired",
+      "was not repairing",
+      "is not repair"
+     ],
+     0,
+     "تام مبني للمجهول: has not been + التصريف التالت.",
+     "Present perfect passive: has not been + past participle."
+    ],
+    [
+     "An engineer ___ last week.",
+     [
+      "was sent",
+      "sent",
+      "was sending",
+      "is send"
+     ],
+     0,
+     "ماضي مبني للمجهول: was + التصريف التالت.",
+     "Past passive: was + past participle."
+    ],
+    [
+     "Had the machine ___ before delivery, this would not have happened.",
+     [
+      "been checked",
+      "checked",
+      "be checked",
+      "checking"
+     ],
+     0,
+     "الشرط المقلوب المبني للمجهول: had + been + التصريف التالت.",
+     "Inverted passive conditional: had been + past participle."
+    ],
+    [
+     "The order ___ immediately.",
+     [
+      "should be cancelled",
+      "should cancelled",
+      "should cancel",
+      "should been cancelled"
+     ],
+     0,
+     "ناقص + be + التصريف التالت.",
+     "Modal + be + past participle."
+    ],
+    [
+     "I would be grateful ___ a written reply.",
+     [
+      "for",
+      "to",
+      "of",
+      "with"
+     ],
+     0,
+     "التعبير الثابت: grateful for.",
+     "The fixed phrase is grateful for."
+    ],
+    [
+     "Please reply ___ fourteen days.",
+     [
+      "within",
+      "during",
+      "inside",
+      "until"
+     ],
+     0,
+     "within = في خلال مدة.",
+     "within means inside a period."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل من خطاب شكوى رسمي عن منتج وصلك متأخر أو فيه عيب.",
+      "en": "Write 3 sentences from a formal complaint letter about a late or faulty product."
+     },
+     "hint": {
+      "ar": "استخدم: I am writing to complain ... / The item has not been ... / I would ask you to ...",
+      "en": "Use: I am writing to complain ... / The item has not been ... / I would ask you to ..."
+     },
+     "sample": "I am writing to complain about an order that was delivered two weeks late. The item has not been repaired, although an engineer was sent twice. I would ask you to replace it or to refund the full amount."
+    }
+   ]
+  },
+  {
+   "id": "b2-u9",
+   "title": {
+    "ar": "بودكاست عن تغيير المهنة",
+    "en": "A podcast about changing careers"
+   },
+   "sub": {
+    "ar": "احكِ تجربة تغيير مسارك المهني",
+    "en": "Tell the story of a career change"
+   },
+   "situation": {
+    "ar": "داليا اتكلمت في بودكاست عن إنها سابت وظيفتها في البنك وبقت مصممة. بتحكي إيه اللي كان صعب وإيه اللي اتعلمته.",
+    "en": "Dalia spoke on a podcast about leaving her bank job to become a designer. She describes what was hard and what she learned."
+   },
+   "dialogue": [
+    [
+     "Host",
+     "You had been working in banking for eight years. Why did you leave?",
+     "كنت بتشتغلي في البنك تمان سنين. ليه سيبتي؟"
+    ],
+    [
+     "Dalia",
+     "I had been feeling stuck for a long time before I decided.",
+     "كنت حاسة إني واقفة في مكاني فترة طويلة قبل ما أقرر."
+    ],
+    [
+     "Host",
+     "What did people say when you told them?",
+     "الناس قالوا إيه لما قلتيلهم؟"
+    ],
+    [
+     "Dalia",
+     "Most of them asked whether I had thought it through.",
+     "معظمهم سألوني إذا كنت فكرت في الموضوع كويس."
+    ],
+    [
+     "Host",
+     "Was the first year as hard as people warned you?",
+     "أول سنة كانت صعبة زي ما حذروك؟"
+    ],
+    [
+     "Dalia",
+     "It was harder. I had been studying at night, and I was exhausted.",
+     "كانت أصعب. كنت بذاكر بالليل، وكنت مرهقة."
+    ],
+    [
+     "Host",
+     "Would you do it again?",
+     "هتعمليها تاني؟"
+    ],
+    [
+     "Dalia",
+     "Absolutely. If I had stayed, I would have been miserable.",
+     "أكيد. لو كنت فضلت، كنت هبقى تعيسة."
+    ]
+   ],
+   "vocab": [
+    [
+     "career",
+     "مسار مهني",
+     "n",
+     "I changed my career at thirty."
+    ],
+    [
+     "quit",
+     "يسيب / يستقيل",
+     "v",
+     "She quit her job in banking."
+    ],
+    [
+     "stuck",
+     "واقف في مكانه",
+     "adj",
+     "I felt stuck for years."
+    ],
+    [
+     "exhausted",
+     "مرهق",
+     "adj",
+     "I was exhausted from studying."
+    ],
+    [
+     "warning",
+     "تحذير",
+     "n",
+     "People warned me about the risk."
+    ],
+    [
+     "risk",
+     "مخاطرة",
+     "n",
+     "Changing careers is a risk."
+    ],
+    [
+     "miserable",
+     "تعيس",
+     "adj",
+     "I would have been miserable."
+    ],
+    [
+     "think it through",
+     "يفكر بعمق",
+     "phr",
+     "Have you thought it through?"
+    ],
+    [
+     "savings",
+     "مدخرات",
+     "n",
+     "I used my savings for the course."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع التام المستمر في الماضي والشرط التالت",
+     "en": "Past perfect continuous and third conditional"
+    },
+    "ar": "had been + الفعل + ing = حاجة كانت مستمرة قبل حدث في الماضي:\nI had been feeling stuck for years before I decided.\nالشرط التالت: If + had + التصريف التالت, would have + التصريف التالت:\nIf I had stayed, I would have been miserable.\nوبيعبّر عن ندم أو نتيجة مستحيلة التغيير دلوقتي.\nوالكلام المنقول بعد ماضي: \"Have you thought about it?\" → They asked whether I had thought about it.",
+    "en": "Past perfect continuous (had been + ing) shows an activity ongoing before a past event. The third conditional (If + had + past participle, would have + past participle) describes an impossible past result. In reported speech, present perfect becomes past perfect.",
+    "table": [
+     [
+      "الصيغة",
+      "مثال"
+     ],
+     [
+      "تام مستمر في الماضي",
+      "I had been studying at night."
+     ],
+     [
+      "شرط تالت",
+      "If I had stayed, I would have been miserable."
+     ],
+     [
+      "منقول",
+      "They asked whether I had thought it through."
+     ]
+    ],
+    "examples": [
+     [
+      "I had been feeling stuck for a long time.",
+      "كنت حاسة إني واقفة في مكاني فترة طويلة."
+     ],
+     [
+      "If I had stayed, I would have been miserable.",
+      "لو كنت فضلت، كنت هبقى تعيسة."
+     ],
+     [
+      "They asked whether I had thought it through.",
+      "سألوني إذا كنت فكرت في الموضوع كويس."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الشرط التالت مالوش علاقة بالمستقبل، هو عن ماضي انتهى.",
+      "en": "The third conditional is only about the past."
+     },
+     {
+      "ar": "في الكلام المنقول بنستخدم whether بدل السؤال المباشر.",
+      "en": "Reported yes/no questions use whether or if."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ stuck for years before I decided.",
+     [
+      "had been feeling",
+      "have been feeling",
+      "felt",
+      "was feeling"
+     ],
+     0,
+     "حاجة مستمرة قبل قرار في الماضي = had been feeling.",
+     "Ongoing before a past decision: had been feeling."
+    ],
+    [
+     "If I had stayed, I ___ miserable.",
+     [
+      "would have been",
+      "would be",
+      "was",
+      "had been"
+     ],
+     0,
+     "الشرط التالت: would have + التصريف التالت.",
+     "Third conditional: would have + past participle."
+    ],
+    [
+     "They asked whether I ___ it through.",
+     [
+      "had thought",
+      "have thought",
+      "thought",
+      "was thinking"
+     ],
+     0,
+     "الكلام المنقول: التام بيتحول لـ had + التصريف التالت.",
+     "Reported speech: perfect becomes past perfect."
+    ],
+    [
+     "She said she ___ her job the month before.",
+     [
+      "had quit",
+      "has quit",
+      "quits",
+      "was quit"
+     ],
+     0,
+     "قبل ماضي تاني = had quit.",
+     "An earlier past action: had quit."
+    ],
+    [
+     "If they ___ me earlier, I would have applied.",
+     [
+      "had told",
+      "told",
+      "have told",
+      "tell"
+     ],
+     0,
+     "الشرط التالت بيبدأ بـ had + التصريف التالت.",
+     "Third conditional starts with had + past participle."
+    ],
+    [
+     "We ___ for hours before the bus arrived.",
+     [
+      "had been waiting",
+      "have been waiting",
+      "waited",
+      "were waiting"
+     ],
+     0,
+     "المدة المستمرة قبل حدث ماضي = had been waiting.",
+     "Past perfect continuous for the earlier duration."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن قرار غيّر حياتك، وإيه اللي كان هيحصل لو ماخدتوش.",
+      "en": "Write 3 sentences about a decision that changed your life, and what would have happened without it."
+     },
+     "hint": {
+      "ar": "استخدم: I had been ... before I ... / If I had not ..., I would have ...",
+      "en": "Use: I had been ... before I ... / If I had not ..., I would have ..."
+     },
+     "sample": "I had been thinking about studying abroad for two years before I applied. If I had not applied, I would have stayed in the same job. It was the best decision I have made."
+    }
+   ]
+  },
+  {
+   "id": "b2-u10",
+   "title": {
+    "ar": "بند في العقد",
+    "en": "A clause in a contract"
+   },
+   "sub": {
+    "ar": "اقرأ بند في عقد واطلب تعديله",
+    "en": "Read a clause and ask for a change"
+   },
+   "situation": {
+    "ar": "رامي راجع عقد شغل مع محامي الشركة. في بند عن الإخطار قبل الاستقالة، وهو عايز يعدّله.",
+    "en": "Rami is reviewing a contract with the company lawyer. One clause about notice before leaving needs to change."
+   },
+   "dialogue": [
+    [
+     "Rami",
+     "This clause says the employee must give ninety days' notice.",
+     "البند ده بيقول إن الموظف لازم يدي تسعين يوم إخطار."
+    ],
+    [
+     "Lawyer",
+     "That is standard for senior roles.",
+     "ده عادي في الوظائف العليا."
+    ],
+    [
+     "Rami",
+     "Ninety days would leave me in a difficult position if I found another job.",
+     "تسعين يوم هيحطوني في موقف صعب لو لقيت شغل تاني."
+    ],
+    [
+     "Lawyer",
+     "What would you suggest?",
+     "تقترح إيه؟"
+    ],
+    [
+     "Rami",
+     "I would rather it were sixty days, with the possibility of paying instead.",
+     "أفضل إنه يكون ستين يوم، مع إمكانية الدفع بدلًا منه."
+    ],
+    [
+     "Lawyer",
+     "The company would have to agree in writing.",
+     "الشركة لازم توافق كتابة."
+    ],
+    [
+     "Rami",
+     "Provided that the rest of the contract stays the same, I am happy to sign.",
+     "بشرط إن باقي العقد يفضل زي ما هو، أنا مستعد أوقع."
+    ],
+    [
+     "Lawyer",
+     "I will send a revised version, in which the notice period is reduced.",
+     "هبعت نسخة معدّلة، بيتقلل فيها مدة الإخطار."
+    ]
+   ],
+   "vocab": [
+    [
+     "clause",
+     "بند",
+     "n",
+     "Read clause four carefully."
+    ],
+    [
+     "notice",
+     "إخطار",
+     "n",
+     "Give thirty days notice."
+    ],
+    [
+     "employee",
+     "موظف",
+     "n",
+     "The employee must sign."
+    ],
+    [
+     "employer",
+     "صاحب العمل",
+     "n",
+     "The employer pays the salary."
+    ],
+    [
+     "revise",
+     "يعدّل",
+     "v",
+     "We will send a revised version."
+    ],
+    [
+     "terms",
+     "شروط",
+     "n",
+     "The terms are fair."
+    ],
+    [
+     "binding",
+     "ملزم",
+     "adj",
+     "The contract is legally binding."
+    ],
+    [
+     "negotiate",
+     "يتفاوض",
+     "v",
+     "We negotiated for two weeks."
+    ],
+    [
+     "sign",
+     "يوقّع",
+     "v",
+     "I am ready to sign."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الشرط التالت و would rather",
+     "en": "Third conditional and would rather"
+    },
+    "ar": "الشرط التالت بيعبّر عن ماضي مستحيل التغيير:\nIf I had found another job, ninety days would have been a problem.\nو would rather + ماضي بسيط = أفضل إن (عن الحاضر أو المستقبل):\nI would rather it were sixty days.\nو would rather + had + التصريف التالت = ندم على الماضي:\nI would rather I had asked earlier.\nوفي العقود بنستخدم must / shall / may عشان الدقة: The employee shall give notice.",
+    "en": "Third conditional for impossible past results. would rather + past simple for present or future preferences; would rather + past perfect for regrets. Contracts use shall, must and may for precision.",
+    "table": [
+     [
+      "الصيغة",
+      "مثال"
+     ],
+     [
+      "شرط تالت",
+      "If I had known, I would have refused."
+     ],
+     [
+      "would rather + ماضي",
+      "I would rather it were sixty days."
+     ],
+     [
+      "would rather + تام",
+      "I would rather I had asked."
+     ]
+    ],
+    "examples": [
+     [
+      "Ninety days would leave me in a difficult position.",
+      "تسعين يوم هيحطوني في موقف صعب."
+     ],
+     [
+      "I would rather it were sixty days.",
+      "أفضل إنه يكون ستين يوم."
+     ],
+     [
+      "Provided that the rest stays the same, I am happy to sign.",
+      "بشرط إن الباقي يفضل زي ما هو، أنا مستعد أوقع."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "would rather بياخد ماضي بسيط حتى لو الكلام عن المستقبل.",
+      "en": "would rather takes a past simple even for the future."
+     },
+     {
+      "ar": "في العقد shall أقوى من will وبتعني التزام.",
+      "en": "In contracts shall expresses an obligation."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I would rather the notice period ___ sixty days.",
+     [
+      "were",
+      "is",
+      "will be",
+      "be"
+     ],
+     0,
+     "would rather + ماضي بسيط.",
+     "would rather + past simple."
+    ],
+    [
+     "If I had known, I ___ the contract.",
+     [
+      "would not have signed",
+      "would not sign",
+      "did not sign",
+      "had not signed"
+     ],
+     0,
+     "الشرط التالت: would not have + التصريف التالت.",
+     "Third conditional: would not have + past participle."
+    ],
+    [
+     "The employee ___ give thirty days notice.",
+     [
+      "shall",
+      "will be",
+      "is",
+      "would"
+     ],
+     0,
+     "في العقود shall = التزام.",
+     "In contracts shall means obligation."
+    ],
+    [
+     "I am happy to sign, ___ the rest stays the same.",
+     [
+      "provided that",
+      "unless",
+      "although",
+      "in case"
+     ],
+     0,
+     "provided that = بشرط إن.",
+     "provided that means on condition that."
+    ],
+    [
+     "I would rather I ___ the lawyer earlier.",
+     [
+      "had asked",
+      "asked",
+      "have asked",
+      "ask"
+     ],
+     0,
+     "ندم على الماضي: would rather + had + التصريف التالت.",
+     "Regret: would rather + had + past participle."
+    ],
+    [
+     "This version is ___ once both sides sign it.",
+     [
+      "binding",
+      "bound",
+      "bind",
+      "binded"
+     ],
+     0,
+     "binding = ملزم قانونيًا.",
+     "binding means legally enforceable."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن بند في عقد عايز تعدّله، وإيه اللي كنت هتعمله لو كنت قرأته بدري.",
+      "en": "Write 3 sentences about a contract clause you want changed, and what you would have done differently."
+     },
+     "hint": {
+      "ar": "استخدم: The clause says ... / I would rather ... / If I had read it earlier, I would have ...",
+      "en": "Use: The clause says ... / I would rather ... / If I had read it earlier, I would have ..."
+     },
+     "sample": "The clause says the notice period is ninety days. I would rather it were sixty days. If I had read the contract earlier, I would have asked for a change before signing."
+    }
+   ]
+  }
+ ]
 }
