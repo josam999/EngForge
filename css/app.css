@@ -447,6 +447,9 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
 .empty .big svg{display:block;margin:0 auto}
 [dir="auto"]{unicode-bidi:plaintext}
 
+.gb-line{display:block}
+.mix-line{display:block}
+.unit-title .mix-line,.unit-sub .mix-line{display:block}
 .gram-body .gb-line{font-size:15px;color:var(--txt-2);margin:0 0 8px;line-height:1.7}
 .gram-body .gb-line:last-child{margin-bottom:0}
 .gram-more .gram-body .gb-line{font-size:13.5px}
