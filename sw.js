@@ -1,5 +1,5 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v1';
+const CACHE = 'engforge-v2';
 const ASSETS = [
   './',
   './index.html',
@@ -21,7 +21,8 @@ const ASSETS = [
   './content/b1.json',
   './content/b2.json',
   './content/c1.json',
-  './content/c2.json'
+  './content/c2.json',
+  './audio/index.json'
 ];
 
 self.addEventListener('install', (e) => {
