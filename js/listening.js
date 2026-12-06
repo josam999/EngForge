@@ -23,10 +23,13 @@ function shuffle(arr, seed) {
   return a;
 }
 
-/* correct answer + three distinct distractors, then a stable shuffle */
-function pickOptions(correct, pool, seed) {
+/* correct answer + three distinct distractors, then a stable shuffle.
+   ban holds other valid answers for the same prompt (another sense of the same
+   word), so a distractor is never also correct. */
+function pickOptions(correct, pool, seed, ban) {
   const out = [];
   const seen = new Set([correct]);
+  for (const b of ban || []) seen.add(String(b).trim());
   for (const c of shuffle(pool, seed)) {
     const v = String(c == null ? '' : c).trim();
     if (!v || seen.has(v)) continue;
@@ -61,10 +64,18 @@ export function buildLevelItems(data, audioItems, maxItems, sharedUsed) {
     items.push(it);
   };
 
+  /* every gloss a word carries in this level: a word can appear in two units
+     with a different sense, and both readings are correct on their own */
+  const senses = new Map();
+  for (const w of words) {
+    if (!senses.has(w.en)) senses.set(w.en, new Set());
+    senses.get(w.en).add(w.ar);
+  }
+
   /* 1. a word: choose its meaning */
   for (const w of shuffle(words, 11)) {
     if (items.length >= 3) break;
-    const o = pickOptions(w.ar, words.map(x => x.ar), hash(w.en));
+    const o = pickOptions(w.ar, words.map(x => x.ar), hash(w.en), senses.get(w.en));
     if (!o) continue;
     push({
       id: 'w:' + w.en, kind: 'word', audio: w.en, path: audioItems[w.en],
