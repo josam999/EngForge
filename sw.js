@@ -1,5 +1,5 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v2';
+const CACHE = 'engforge-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -59,6 +59,21 @@ self.addEventListener('fetch', (e) => {
       } catch (err) {
         const cache = await caches.open(CACHE);
         return (await cache.match('./index.html')) || (await cache.match('./')) || Response.error();
+      }
+    })());
+    return;
+  }
+
+  // the audio index changes as recordings are added: network first, cache as fallback
+  if (url.pathname.endsWith('/audio/index.json')) {
+    e.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      try {
+        const fresh = await fetch(req);
+        if (fresh && fresh.ok) cache.put(req, fresh.clone());
+        return fresh;
+      } catch (err) {
+        return (await cache.match(req, { ignoreSearch: true })) || new Response('', { status: 504 });
       }
     })());
     return;
