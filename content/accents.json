@@ -1,0 +1,3608 @@
+{
+ "version": 1,
+ "levels": {
+  "starter": {
+   "title": {
+    "ar": "اللكنة: بريطاني وأمريكي",
+    "en": "Accents: British and American"
+   },
+   "intro": {
+    "ar": "أول حاجة تفرق بين البريطاني والأمريكي هي حرف الـ r في آخر الكلمة، وصوت الـ a في كلمات زي can't. في المستوى ده هتتعرف على الفرقين دول وعلى شوية كلمات مختلفة، وتسمع أمثلة من التسجيلات البريطانية اللي عندنا.",
+    "en": "The first two differences a learner notices are the r at the end of words and the vowel in words like can't. Here you meet those two, plus a few words that differ, and you hear British examples from our recordings."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "حرف الـ r في آخر الكلمة",
+      "en": "The r at the end of a word"
+     },
+     "br": {
+      "ipa": "car /kɑː/ — bird /bɜːd/ — teacher /ˈtiːtʃə/"
+     },
+     "am": {
+      "ipa": "car /kɑːr/ — bird /bɝːd/ — teacher /ˈtiːtʃɚ/"
+     },
+     "examples": [
+      {
+       "w": "car",
+       "br": "/kɑː/",
+       "am": "/kɑːr/"
+      },
+      {
+       "w": "bird",
+       "br": "/bɜːd/",
+       "am": "/bɝːd/"
+      },
+      {
+       "w": "teacher",
+       "br": "/ˈtiːtʃə/",
+       "am": "/ˈtiːtʃɚ/"
+      },
+      {
+       "w": "four",
+       "br": "/fɔː/",
+       "am": "/fɔːr/"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني مابينطقش الـ r لو جاية في آخر الكلمة أو قبل ساكن. الأمريكي بينطقها دايمًا.",
+      "en": "British English does not pronounce r at the end of a word or before a consonant. American English always does."
+     },
+     "tip": {
+      "ar": "جرّب: قول car وأنت بتضم شفايفك شوية من غير ما تلف لسانك — دي البريطاني. ولف لسانك لفوق — دي الأمريكي.",
+      "en": "Try it: say car with the tongue flat — that is British. Curl the tongue tip up — that is American."
+     }
+    },
+    {
+     "title": {
+      "ar": "صوت الـ a في can't و dance",
+      "en": "The vowel in can't and dance"
+     },
+     "br": {
+      "ipa": "can't /kɑːnt/ — dance /dɑːns/ — ask /ɑːsk/"
+     },
+     "am": {
+      "ipa": "can't /kænt/ — dance /dæns/ — ask /æsk/"
+     },
+     "examples": [
+      {
+       "w": "can't",
+       "br": "/kɑːnt/",
+       "am": "/kænt/"
+      },
+      {
+       "w": "dance",
+       "br": "/dɑːns/",
+       "am": "/dæns/"
+      },
+      {
+       "w": "ask",
+       "br": "/ɑːsk/",
+       "am": "/æsk/"
+      },
+      {
+       "w": "half",
+       "br": "/hɑːf/",
+       "am": "/hæf/"
+      }
+     ],
+     "note": {
+      "ar": "في البريطاني الصوت طويل ومفتوح من ورّا (زي a في كلمة باب). في الأمريكي قصير ومفتوح من قدام (زي a في كلمة cat).",
+      "en": "British has a long back vowel here. American has the short front vowel of cat."
+     },
+     "tip": {
+      "ar": "الكلمات دي بنفس الحرف المكتوب، والفرق كله في النطق: can't, dance, ask, half, laugh, after.",
+      "en": "Same spelling, different vowel: can't, dance, ask, half, laugh, after."
+     }
+    },
+    {
+     "title": {
+      "ar": "الـ t في water و better",
+      "en": "The t in water and better"
+     },
+     "br": {
+      "ipa": "water /ˈwɔːtə/ — better /ˈbetə/ — city /ˈsɪti/"
+     },
+     "am": {
+      "ipa": "water /ˈwɔːtɚ/ — better /ˈbetɚ/ — city /ˈsɪɾi/"
+     },
+     "examples": [
+      {
+       "w": "water",
+       "br": "/ˈwɔːtə/",
+       "am": "/ˈwɔːtɚ/"
+      },
+      {
+       "w": "better",
+       "br": "/ˈbetə/",
+       "am": "/ˈbetɚ/"
+      },
+      {
+       "w": "city",
+       "br": "/ˈsɪti/",
+       "am": "/ˈsɪɾi/"
+      },
+      {
+       "w": "meeting",
+       "br": "/ˈmiːtɪŋ/",
+       "am": "/ˈmiːɾɪŋ/"
+      }
+     ],
+     "note": {
+      "ar": "الأمريكي بينطق الـ t اللي بين متحركين كأنها دال خفيفة سريعة، فـ water بتطلع قريبة من \"وَدَر\". البريطاني بينطقها t واضحة.",
+      "en": "American speakers turn a t between two vowels into a quick d-like flap, so water sounds close to \"wader\". British keeps a clear t."
+     },
+     "tip": {
+      "ar": "لو سمعت كلمة فيها tt أو t بين متحركين، جرّب تسمع إذا كانت t واضحة ولا فيها رفة.",
+      "en": "Listen for a clear t versus a flap in words like water, better, city, meeting."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "flat",
+     "am": "apartment",
+     "ar": "شقة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "colour",
+     "am": "color",
+     "ar": "لون",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "centre",
+     "am": "center",
+     "ar": "مركز",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "football",
+     "am": "soccer",
+     "ar": "كرة القدم",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "biscuit",
+     "am": "cookie",
+     "ar": "بسكوتة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "holiday",
+     "am": "vacation",
+     "ar": "إجازة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "rubbish",
+     "am": "trash",
+     "ar": "زبالة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "queue",
+     "am": "line",
+     "ar": "صف / طابور",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "mobile",
+     "am": "cell phone",
+     "ar": "موبايل",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "autumn",
+     "am": "fall",
+     "ar": "الخريف",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "torch",
+     "am": "flashlight",
+     "ar": "كشاف",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "rubber",
+     "am": "eraser",
+     "ar": "أستيكة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "colour, favour, honour",
+     "am": "color, favor, honor",
+     "rule": {
+      "ar": "البريطاني بيكتب our، والأمريكي or.",
+      "en": "British keeps -our; American writes -or."
+     },
+     "ex": [
+      "colour",
+      "favour",
+      "honour",
+      "neighbour"
+     ]
+    },
+    {
+     "br": "centre, theatre, metre",
+     "am": "center, theater, meter",
+     "rule": {
+      "ar": "البريطاني بيكتب re، والأمريكي er.",
+      "en": "British -re; American -er."
+     },
+     "ex": [
+      "centre",
+      "theatre",
+      "metre",
+      "litre"
+     ]
+    },
+    {
+     "br": "organise, realise",
+     "am": "organize, realize",
+     "rule": {
+      "ar": "البريطاني بيفضّل ise، والأمريكي ize. الاتنين مقبولين في بريطانيا.",
+      "en": "British prefers -ise; American uses -ize. Both are accepted in Britain."
+     },
+     "ex": [
+      "organise",
+      "realise",
+      "apologise"
+     ]
+    },
+    {
+     "br": "travelled, cancelled",
+     "am": "traveled, canceled",
+     "rule": {
+      "ar": "البريطاني بيضاعف الـ l، والأمريكي لأ.",
+      "en": "British doubles the l; American does not."
+     },
+     "ex": [
+      "travelled",
+      "cancelled",
+      "modelling"
+     ]
+    }
+   ],
+   "listen": [
+    {
+     "en": "I can't dance after the lesson.",
+     "brIpa": "/aɪ kɑːnt dɑːns ˈɑːftə ðə ˈlesn/",
+     "amIpa": "/aɪ kænt dæns ˈæftɚ ðə ˈlesn/",
+     "note": {
+      "ar": "اسمع النسخة البريطانية، ولاحظ can't و dance و after. النسخة الأمريكية لسه مش متسجلة.",
+      "en": "Hear the British version and notice can't, dance and after. The American recording is not available yet."
+     }
+    },
+    {
+     "en": "The water is better here.",
+     "brIpa": "/ðə ˈwɔːtə ɪz ˈbetə hɪə/",
+     "amIpa": "/ðə ˈwɔːtɚ ɪz ˈbetɚ hɪr/",
+     "note": {
+      "ar": "نفس الجملة: الأمريكي فيها r في water و better، والـ t بتطلع خفيفة.",
+      "en": "Same sentence: American has r in water and better, and the t is a flap."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "أنهي نطق أمريكي لكلمة can't؟",
+      "en": "Which is the American pronunciation of can't?"
+     },
+     "opts": [
+      "/kænt/",
+      "/kɑːnt/",
+      "/kɔːnt/",
+      "/kʌnt/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بيستخدم صوت a القصير: /kænt/.",
+      "en": "American uses the short front vowel: /kænt/."
+     }
+    },
+    {
+     "q": {
+      "ar": "كلمة car: النطق البريطاني إيه؟",
+      "en": "car: which is the British pronunciation?"
+     },
+     "opts": [
+      "/kɑː/",
+      "/kɑːr/",
+      "/kær/",
+      "/kɔɪr/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "البريطاني مابينطقش الـ r في آخر الكلمة.",
+      "en": "British does not pronounce the final r."
+     }
+    },
+    {
+     "q": {
+      "ar": "في أنهي لكنة الـ t في water بتطلع كأنها دال خفيفة؟",
+      "en": "In which accent does the t in water sound like a quick d?"
+     },
+     "opts": [
+      "الأمريكية",
+      "البريطانية",
+      "الاتنين زي بعض",
+      "ولا واحدة"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "دي ظاهرة الـ t-flapping وهي أمريكية أساسًا.",
+      "en": "That is t-flapping, typical of American English."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي كلمة أمريكية بمعنى شقة؟",
+      "en": "Which American word means an apartment?"
+     },
+     "opts": [
+      "apartment",
+      "flat",
+      "cellar",
+      "hall"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "flat بريطاني و apartment أمريكي.",
+      "en": "flat is British, apartment is American."
+     }
+    },
+    {
+     "q": {
+      "ar": "الإملاء الأمريكي لكلمة colour إيه؟",
+      "en": "What is the American spelling of colour?"
+     },
+     "opts": [
+      "color",
+      "colour",
+      "colur",
+      "collor"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "البريطاني our والأمريكي or.",
+      "en": "British -our, American -or."
+     }
+    },
+    {
+     "q": {
+      "ar": "teacher في الأمريكي بتتنطق إزاي في آخرها؟",
+      "en": "How does teacher end in American English?"
+     },
+     "opts": [
+      "/ˈtiːtʃɚ/",
+      "/ˈtiːtʃə/",
+      "/ˈtiːtʃɑː/",
+      "/ˈtiːtʃi/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الـ r بتتنطق في الأمريكي، والصوت بيبقى ɚ.",
+      "en": "American pronounces the r, and the ending is ɚ."
+     }
+    }
+   ]
+  },
+  "a1": {
+   "title": {
+    "ar": "اللكنة: الأساسيات",
+    "en": "Accents: the basics"
+   },
+   "intro": {
+    "ar": "هنا بنثبّت أربع نقط: الـ r في آخر الكلمة، صوت a في can't، الـ t اللي بينطق زي دال خفيفة في water، وصوت الـ u في tune و new. وكل ده مع كلمات وجُمل من المستوى بتاعك.",
+    "en": "Four points to fix here: the final r, the vowel of can't, the flap in water, and the u of tune and new, all with words and sentences at your level."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "الـ r: بريطاني بيخفيها، أمريكي بيظهرها",
+      "en": "The r: hidden in British, heard in American"
+     },
+     "br": {
+      "ipa": "car /kɑː/ — park /pɑːk/ — here /hɪə/"
+     },
+     "am": {
+      "ipa": "car /kɑːr/ — park /pɑːrk/ — here /hɪr/"
+     },
+     "examples": [
+      {
+       "w": "car",
+       "br": "/kɑː/",
+       "am": "/kɑːr/"
+      },
+      {
+       "w": "park",
+       "br": "/pɑːk/",
+       "am": "/pɑːrk/"
+      },
+      {
+       "w": "here",
+       "br": "/hɪə/",
+       "am": "/hɪr/"
+      },
+      {
+       "w": "work",
+       "br": "/wɜːk/",
+       "am": "/wɝːk/"
+      }
+     ],
+     "note": {
+      "ar": "القاعدة: البريطاني بينطق الـ r بس لو بعدها متحرك في نفس الكلمة أو في الكلمة اللي بعدها (زي far away). غير كده بيسيبها.",
+      "en": "British pronounces r only before a vowel, inside the word or across a word boundary (far away). Otherwise it stays silent."
+     },
+     "tip": {
+      "ar": "جرّب تقول: a car and a park. في البريطاني الـ r بتظهر في car and بس، وفي الأمريكي بتظهر في كل مرة.",
+      "en": "Say: a car and a park. British sounds the r only in car and; American sounds every one."
+     }
+    },
+    {
+     "title": {
+      "ar": "can't و last: صوت a",
+      "en": "can't and last: the a vowel"
+     },
+     "br": {
+      "ipa": "can't /kɑːnt/ — last /lɑːst/ — plant /plɑːnt/"
+     },
+     "am": {
+      "ipa": "can't /kænt/ — last /læst/ — plant /plænt/"
+     },
+     "examples": [
+      {
+       "w": "can't",
+       "br": "/kɑːnt/",
+       "am": "/kænt/"
+      },
+      {
+       "w": "last",
+       "br": "/lɑːst/",
+       "am": "/læst/"
+      },
+      {
+       "w": "plant",
+       "br": "/plɑːnt/",
+       "am": "/plænt/"
+      },
+      {
+       "w": "laugh",
+       "br": "/lɑːf/",
+       "am": "/læf/"
+      }
+     ],
+     "note": {
+      "ar": "نفس الحكاية من المستوى اللي فات: بريطاني طويل من ورّا، أمريكي قصير من قدام. الكلمات اللي فيها a قبل s أو n أو f أو th هي اللي بتتأثر أكتر.",
+      "en": "Same difference: a long back vowel in British, a short front one in American. Words with a before s, n, f or th show it most."
+     },
+     "tip": {
+      "ar": "الكلمات دي بتبان كتير في الكلام اليومي: can't, last, plant, laugh, bath, answer.",
+      "en": "Very common words show it: can't, last, plant, laugh, bath, answer."
+     }
+    },
+    {
+     "title": {
+      "ar": "water و better: الـ t بين متحركين",
+      "en": "water and better: t between vowels"
+     },
+     "br": {
+      "ipa": "water /ˈwɔːtə/ — better /ˈbetə/ — later /ˈleɪtə/"
+     },
+     "am": {
+      "ipa": "water /ˈwɔːtɚ/ — better /ˈbetɚ/ — later /ˈleɪɾɚ/"
+     },
+     "examples": [
+      {
+       "w": "water",
+       "br": "/ˈwɔːtə/",
+       "am": "/ˈwɔːtɚ/"
+      },
+      {
+       "w": "better",
+       "br": "/ˈbetə/",
+       "am": "/ˈbetɚ/"
+      },
+      {
+       "w": "later",
+       "br": "/ˈleɪtə/",
+       "am": "/ˈleɪɾɚ/"
+      },
+      {
+       "w": "thirty",
+       "br": "/ˈθɜːti/",
+       "am": "/ˈθɝːɾi/"
+      }
+     ],
+     "note": {
+      "ar": "في الأمريكي، الـ t اللي بين متحركين وبعدها مقطع مش مشدد بتتحول لرفة سريعة زي الدال الخفيفة، وده اسمه t-flapping. وفي winter الـ n مع الـ t بيدوبوا سوا فبتطلع قريبة من winner.",
+      "en": "In American English a t between vowels before an unstressed syllable becomes a quick flap, called t-flapping. In winter the n and t merge and it sounds close to winner."
+     },
+     "tip": {
+      "ar": "الرفة بتحصل جوه الكلمة (water) وبين كلمتين (get it → ge-dit).",
+      "en": "Flapping happens inside a word (water) and across words (get it → ge-dit)."
+     }
+    },
+    {
+     "title": {
+      "ar": "tune و new: صوت الـ u",
+      "en": "tune and new: the u vowel"
+     },
+     "br": {
+      "ipa": "tune /tjuːn/ — new /njuː/ — student /ˈstjuːdnt/"
+     },
+     "am": {
+      "ipa": "tune /tuːn/ — new /nuː/ — student /ˈstuːdnt/"
+     },
+     "examples": [
+      {
+       "w": "tune",
+       "br": "/tjuːn/",
+       "am": "/tuːn/"
+      },
+      {
+       "w": "new",
+       "br": "/njuː/",
+       "am": "/nuː/"
+      },
+      {
+       "w": "student",
+       "br": "/ˈstjuːdnt/",
+       "am": "/ˈstuːdnt/"
+      },
+      {
+       "w": "duty",
+       "br": "/ˈdjuːti/",
+       "am": "/ˈduːti/"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني بينطق y خفيفة قبل الـ u بعد t و d و n. الأمريكي بيشيلها. لكن بعد b و m و p و k الاتنين بينطقوا الـ y: music /ˈmjuːzɪk/، beautiful /ˈbjuːtɪfl/.",
+      "en": "British keeps a y sound before u after t, d and n. American drops it. After b, m, p and k both keep it: music /ˈmjuːzɪk/, beautiful /ˈbjuːtɪfl/."
+     },
+     "tip": {
+      "ar": "مش كل كلمة فيها u بتتأثر: cute و music و view زي بعض في اللكنتين.",
+      "en": "Not every u is affected: cute, music and view sound the same in both accents."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "lift",
+     "am": "elevator",
+     "ar": "أسانسير",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "petrol",
+     "am": "gas / gasoline",
+     "ar": "بنزين",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "trousers",
+     "am": "pants",
+     "ar": "بنطلون",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "jumper",
+     "am": "sweater",
+     "ar": "بلوفر",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "chips",
+     "am": "fries",
+     "ar": "بطاطس مقلية (شرائح)",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "crisps",
+     "am": "chips",
+     "ar": "شيبسي",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "chemist",
+     "am": "drugstore",
+     "ar": "صيدلية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "pavement",
+     "am": "sidewalk",
+     "ar": "رصيف",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "tap",
+     "am": "faucet",
+     "ar": "حنفية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "cooker",
+     "am": "stove",
+     "ar": "بوتاجاز",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "film",
+     "am": "movie",
+     "ar": "فيلم",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "post code",
+     "am": "zip code",
+     "ar": "رمز بريدي",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "travelling, cancelled",
+     "am": "traveling, canceled",
+     "rule": {
+      "ar": "مضاعفة الـ l في البريطاني بتحصل مع الأفعال اللي آخرها متحرك + l.",
+      "en": "British doubles a final l after one vowel; American does not."
+     },
+     "ex": [
+      "travelling",
+      "cancelling",
+      "modelling"
+     ]
+    },
+    {
+     "br": "programme",
+     "am": "program",
+     "rule": {
+      "ar": "البريطاني programme، والأمريكي program.",
+      "en": "British programme, American program."
+     },
+     "ex": [
+      "programme",
+      "program"
+     ]
+    },
+    {
+     "br": "grey",
+     "am": "gray",
+     "rule": {
+      "ar": "البريطاني grey، والأمريكي gray.",
+      "en": "British grey, American gray."
+     },
+     "ex": [
+      "grey",
+      "gray"
+     ]
+    },
+    {
+     "br": "cheque",
+     "am": "check",
+     "rule": {
+      "ar": "شيك البنك: البريطاني cheque، والأمريكي check.",
+      "en": "A bank cheque in British is check in American."
+     },
+     "ex": [
+      "cheque",
+      "check"
+     ]
+    },
+    {
+     "br": "tyre",
+     "am": "tire",
+     "rule": {
+      "ar": "كاوتش العربية: البريطاني tyre، والأمريكي tire.",
+      "en": "A car tyre in British is tire in American."
+     },
+     "ex": [
+      "tyre",
+      "tire"
+     ]
+    }
+   ],
+   "listen": [
+    {
+     "en": "I can't park the car here.",
+     "brIpa": "/aɪ kɑːnt pɑːk ðə kɑː hɪə/",
+     "amIpa": "/aɪ kænt pɑːrk ðə kɑːr hɪr/",
+     "note": {
+      "ar": "اسمع البريطاني: can't و park و car و here كلهم بيفرقوا. الأمريكي مش متسجل لسه.",
+      "en": "Hear the British version: can't, park, car and here all differ. American is not recorded yet."
+     }
+    },
+    {
+     "en": "The new student wants water.",
+     "brIpa": "/ðə njuː ˈstjuːdnt wɒnts ˈwɔːtə/",
+     "amIpa": "/ðə nuː ˈstuːdnt wɑːnts ˈwɔːtɚ/",
+     "note": {
+      "ar": "أربع فروق في جملة واحدة: new، student، water، والـ r في الآخر.",
+      "en": "Four differences in one sentence: new, student, water and the final r."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "أنهي كلمة فيها yod-dropping في الأمريكي؟",
+      "en": "Which word drops the y sound in American English?"
+     },
+     "opts": [
+      "tune",
+      "music",
+      "beautiful",
+      "cute"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "tune /tuːn/ أمريكي، لكن music و beautiful و cute بيفضل فيهم الـ y.",
+      "en": "tune is /tuːn/ in American, but music, beautiful and cute keep the y."
+     }
+    },
+    {
+     "q": {
+      "ar": "far away في البريطاني: الـ r بتتنطق فين؟",
+      "en": "In British English, where is the r sounded in far away?"
+     },
+     "opts": [
+      "في far لأن بعدها متحرك",
+      "مابتنطقش خالص",
+      "في far و away الاتنين",
+      "في away بس"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "البريطاني بينطق الـ r لما بعدها متحرك، حتى بين كلمتين.",
+      "en": "British sounds r when a vowel follows, even across words."
+     }
+    },
+    {
+     "q": {
+      "ar": "thirty في الأمريكي بتتنطق إزاي؟",
+      "en": "How is thirty pronounced in American English?"
+     },
+     "opts": [
+      "/ˈθɝːɾi/",
+      "/ˈθɜːti/",
+      "/ˈθɜːrtaɪ/",
+      "/ˈtɜːti/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "فيها r أمريكية والـ t بتطلع رفة.",
+      "en": "It has the American r and a flapped t."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي إملاء بريطاني صح؟",
+      "en": "Which spelling is the British one?"
+     },
+     "opts": [
+      "travelling",
+      "traveling",
+      "traveleing",
+      "travveling"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "البريطاني بيضاعف الـ l: travelling.",
+      "en": "British doubles the l: travelling."
+     }
+    },
+    {
+     "q": {
+      "ar": "صيدلية في أمريكا بتتسمى إيه؟",
+      "en": "What do Americans call a chemist's shop?"
+     },
+     "opts": [
+      "drugstore",
+      "chemist",
+      "pharmacy only",
+      "dispensary"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "drugstore هي الأمريكية، و chemist بريطانية.",
+      "en": "drugstore is American; chemist is British."
+     }
+    },
+    {
+     "q": {
+      "ar": "أي جملة فيها النطق البريطاني؟",
+      "en": "Which line shows the British pronunciation?"
+     },
+     "opts": [
+      "/ˈwɔːtə/",
+      "/ˈwɔːtɚ/",
+      "/ˈwɑːɾɚ/",
+      "/ˈwɔːdə/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "/ˈwɔːtə/ فيها t واضحة بدون r في الآخر.",
+      "en": "/ˈwɔːtə/ has a clear t and no final r."
+     }
+    }
+   ]
+  },
+  "a2": {
+   "title": {
+    "ar": "اللكنة: خمس فروق أساسية",
+    "en": "Accents: five core differences"
+   },
+   "intro": {
+    "ar": "في المستوى ده بنجمع الخمس فروق اللي بتخلي اللكنتين واضحين: الـ r، صوت a في can't، الـ t اللي بتطلع رفة، صوت u في tune، وصوت o في hot مقابل law. ومعاهم كلمات وإملاء.",
+    "en": "Five differences that make the two accents clear: the r, the a of can't, the flapped t, the u of tune, and the o of hot versus law, plus vocabulary and spelling."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "الـ r: تفصيلة مهمة",
+      "en": "The r: the detail that matters"
+     },
+     "br": {
+      "ipa": "car /kɑː/ — board /bɔːd/ — beer /bɪə/"
+     },
+     "am": {
+      "ipa": "car /kɑːr/ — board /bɔːrd/ — beer /bɪr/"
+     },
+     "examples": [
+      {
+       "w": "car",
+       "br": "/kɑː/",
+       "am": "/kɑːr/"
+      },
+      {
+       "w": "board",
+       "br": "/bɔːd/",
+       "am": "/bɔːrd/"
+      },
+      {
+       "w": "beer",
+       "br": "/bɪə/",
+       "am": "/bɪr/"
+      },
+      {
+       "w": "worried",
+       "br": "/ˈwʌrid/",
+       "am": "/ˈwɝːid/"
+      }
+     ],
+     "note": {
+      "ar": "في البريطاني الـ r بتظهر قبل متحرك (red, arrive, far away) وبتختفي قبل ساكن أو في الآخر. في الأمريكي بتظهر في كل مكان، وكمان لون الـ r نفسه أغمق شوية.",
+      "en": "British sounds r before a vowel and drops it before a consonant or at the end. American sounds it everywhere, and the r itself is a little darker."
+     },
+     "tip": {
+      "ar": "الفرق بيبان أوضح في الكلمات اللي فيها r + ساكن: board, first, work, girl.",
+      "en": "It shows most in r + consonant: board, first, work, girl."
+     }
+    },
+    {
+     "title": {
+      "ar": "hot مقابل law: صوت o",
+      "en": "hot versus law: the o vowel"
+     },
+     "br": {
+      "ipa": "hot /hɒt/ — job /dʒɒb/ — clock /klɒk/"
+     },
+     "am": {
+      "ipa": "hot /hɑːt/ — job /dʒɑːb/ — clock /klɑːk/"
+     },
+     "examples": [
+      {
+       "w": "hot",
+       "br": "/hɒt/",
+       "am": "/hɑːt/"
+      },
+      {
+       "w": "job",
+       "br": "/dʒɒb/",
+       "am": "/dʒɑːb/"
+      },
+      {
+       "w": "clock",
+       "br": "/klɒk/",
+       "am": "/klɑːk/"
+      },
+      {
+       "w": "not",
+       "br": "/nɒt/",
+       "am": "/nɑːt/"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني بينطق o القصيرة مدورة ومتفتحة (ɒ). الأمريكي بيفتحها وبيشيل التدوير فتبقى قريبة من a الطويلة (ɑː)، فـ hot بتطلع قريبة من \"هات\".",
+      "en": "British has a short rounded open o (ɒ). American unrounds and lengthens it towards ɑː, so hot sounds close to \"haht\"."
+     },
+     "tip": {
+      "ar": "ملاحظة مهمة: law و caught فيهم صوت تاني (ɔː) مش نفس صوت hot. الاتنين منفصلين في بريطانيا، وفي معظم أمريكا كمان، لكن في الغرب الأمريكي ونيو إنجلاند في ناس بتدمجهم.",
+      "en": "Careful: law and caught have a different vowel (ɔː), not the hot vowel. The two are distinct in Britain and in most of America, though many Western and New England speakers merge them."
+     }
+    },
+    {
+     "title": {
+      "ar": "الـ t اللي بتطلع رفة",
+      "en": "The flapped t"
+     },
+     "br": {
+      "ipa": "water /ˈwɔːtə/ — party /ˈpɑːti/ — winter /ˈwɪntə/"
+     },
+     "am": {
+      "ipa": "water /ˈwɔːtɚ/ — party /ˈpɑːɾi/ — winter /ˈwɪɾ̃ɚ/"
+     },
+     "examples": [
+      {
+       "w": "water",
+       "br": "/ˈwɔːtə/",
+       "am": "/ˈwɔːtɚ/"
+      },
+      {
+       "w": "party",
+       "br": "/ˈpɑːti/",
+       "am": "/ˈpɑːɾi/"
+      },
+      {
+       "w": "winter",
+       "br": "/ˈwɪntə/",
+       "am": "/ˈwɪɾ̃ɚ/"
+      },
+      {
+       "w": "getting",
+       "br": "/ˈɡetɪŋ/",
+       "am": "/ˈɡeɾɪŋ/"
+      }
+     ],
+     "note": {
+      "ar": "الرفة بتحصل في الأمريكي لما t أو tt تيجي بين صوتين متحركين واللي بعدها مش مشدد. وفي winter و twenty الـ n بيتأثر وبيطلع صوت أنفي خفيف.",
+      "en": "The flap appears in American when t or tt sits between vowels with no stress after it. In winter and twenty the n is affected too and comes out nasalised."
+     },
+     "tip": {
+      "ar": "الرفة مش بتظهر في أول الكلمة ولا في آخرها: table و cat فيهم t عادية في اللكنتين.",
+      "en": "No flap at the start or end of a word: table and cat keep a normal t in both accents."
+     }
+    },
+    {
+     "title": {
+      "ar": "tune و news: الـ u بعد t و d و n",
+      "en": "tune and news: u after t, d, n"
+     },
+     "br": {
+      "ipa": "tune /tjuːn/ — news /njuːz/ — duty /ˈdjuːti/"
+     },
+     "am": {
+      "ipa": "tune /tuːn/ — news /nuːz/ — duty /ˈduːti/"
+     },
+     "examples": [
+      {
+       "w": "tune",
+       "br": "/tjuːn/",
+       "am": "/tuːn/"
+      },
+      {
+       "w": "news",
+       "br": "/njuːz/",
+       "am": "/nuːz/"
+      },
+      {
+       "w": "duty",
+       "br": "/ˈdjuːti/",
+       "am": "/ˈduːti/"
+      },
+      {
+       "w": "assume",
+       "br": "/əˈsjuːm/",
+       "am": "/əˈsuːm/"
+      }
+     ],
+     "note": {
+      "ar": "بعد t و d و n و s و l الأمريكي بيشيل الـ y. بعد b و m و p و k و f الـ y بتفضل في اللكنتين: music، pure، few.",
+      "en": "After t, d, n, s and l American drops the y. After b, m, p, k and f the y stays in both: music, pure, few."
+     },
+     "tip": {
+      "ar": "الكلمات اللي بتحتوي ue أو ew أو ui هي اللي بيتحصل فيها الفرق غالبًا: tune, news, due, suit.",
+      "en": "Words spelled ue, ew or ui show it most: tune, news, due, suit."
+     }
+    },
+    {
+     "title": {
+      "ar": "can't و bath: صوت a الطويل",
+      "en": "can't and bath: the long a"
+     },
+     "br": {
+      "ipa": "can't /kɑːnt/ — bath /bɑːθ/ — answer /ˈɑːnsə/"
+     },
+     "am": {
+      "ipa": "can't /kænt/ — bath /bæθ/ — answer /ˈænsɚ/"
+     },
+     "examples": [
+      {
+       "w": "can't",
+       "br": "/kɑːnt/",
+       "am": "/kænt/"
+      },
+      {
+       "w": "bath",
+       "br": "/bɑːθ/",
+       "am": "/bæθ/"
+      },
+      {
+       "w": "answer",
+       "br": "/ˈɑːnsə/",
+       "am": "/ˈænsɚ/"
+      },
+      {
+       "w": "after",
+       "br": "/ˈɑːftə/",
+       "am": "/ˈæftɚ/"
+      }
+     ],
+     "note": {
+      "ar": "بريطاني: صوت طويل من ورّا. أمريكي: صوت قصير من قدام زي cat. ودي بتظهر في كلمات كتير جدًا في الكلام اليومي.",
+      "en": "British: long back vowel. American: short front vowel as in cat. It appears in a lot of everyday words."
+     },
+     "tip": {
+      "ar": "مش كل a بتتأثر: cat و man و hand فيهم نفس الصوت في اللكنتين.",
+      "en": "Not every a is affected: cat, man and hand have the same vowel in both."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "lorry",
+     "am": "truck",
+     "ar": "عربية نقل",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "underground / tube",
+     "am": "subway",
+     "ar": "مترو الأنفاق",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "return ticket",
+     "am": "round trip ticket",
+     "ar": "تذكرة ذهاب وعودة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "single ticket",
+     "am": "one-way ticket",
+     "ar": "تذكرة اتجاه واحد",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "booking",
+     "am": "reservation",
+     "ar": "حجز",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "car park",
+     "am": "parking lot",
+     "ar": "جراج",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "motorway",
+     "am": "highway / freeway",
+     "ar": "طريق سريع",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "petrol station",
+     "am": "gas station",
+     "ar": "محطة بنزين",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "queue up",
+     "am": "line up",
+     "ar": "يقف في الطابور",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "hire a car",
+     "am": "rent a car",
+     "ar": "يأجر عربية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "trainers",
+     "am": "sneakers",
+     "ar": "جزمة رياضية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "rucksack",
+     "am": "backpack",
+     "ar": "شنطة ظهر",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "postman",
+     "am": "mailman",
+     "ar": "عامل البريد",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "wardrobe",
+     "am": "closet",
+     "ar": "دولاب",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "defence, licence",
+     "am": "defense, license",
+     "rule": {
+      "ar": "البريطاني بيكتب c في الأسماء، والأمريكي s. وفي أمريكا الكلمة اسم وفعل بنفس الشكل.",
+      "en": "British keeps c in these nouns; American uses s for both noun and verb."
+     },
+     "ex": [
+      "defence",
+      "licence",
+      "offence"
+     ]
+    },
+    {
+     "br": "practise (فعل) / practice (اسم)",
+     "am": "practice (الاتنين)",
+     "rule": {
+      "ar": "في البريطاني الفعل practise والاسم practice. الأمريكي practice في الحالتين.",
+      "en": "British: practise is the verb, practice the noun. American uses practice for both."
+     },
+     "ex": [
+      "practise",
+      "practice"
+     ]
+    },
+    {
+     "br": "analyse, paralyse",
+     "am": "analyze, paralyze",
+     "rule": {
+      "ar": "البريطاني yse، والأمريكي yze.",
+      "en": "British -yse; American -yze."
+     },
+     "ex": [
+      "analyse",
+      "paralyse",
+      "catalyse"
+     ]
+    },
+    {
+     "br": "catalogue, dialogue",
+     "am": "catalog, dialog",
+     "rule": {
+      "ar": "البريطاني بيكتب ogue كاملة، والأمريكي بيقصّرها في بعض الكلمات.",
+      "en": "British keeps -ogue; American often shortens it."
+     },
+     "ex": [
+      "catalogue",
+      "dialogue",
+      "monologue"
+     ]
+    },
+    {
+     "br": "jewellery",
+     "am": "jewelry",
+     "rule": {
+      "ar": "البريطاني فيها l زيادة و e زيادة.",
+      "en": "British has an extra l and e."
+     },
+     "ex": [
+      "jewellery",
+      "jewelry"
+     ]
+    },
+    {
+     "br": "kerb",
+     "am": "curb",
+     "rule": {
+      "ar": "حرف الرصيف: البريطاني kerb، والأمريكي curb.",
+      "en": "The edge of the pavement: kerb in British, curb in American."
+     },
+     "ex": [
+      "kerb",
+      "curb"
+     ]
+    }
+   ],
+   "listen": [
+    {
+     "en": "The lorry stopped at the petrol station.",
+     "brIpa": "/ðə ˈlɒri stɒpt ət ðə ˈpetrəl ˈsteɪʃn/",
+     "amIpa": "/ðə ˈlɔːri stɑːpt ət ðə ˈɡæs ˈsteɪʃn/",
+     "note": {
+      "ar": "كلمة lorry نفسها بريطانية، والأمريكي بيقول truck. واسمع الصوت في stopped و at.",
+      "en": "lorry is the British word; American says truck. Listen to the vowel in stopped and at."
+     }
+    },
+    {
+     "en": "She can't answer the phone in the car.",
+     "brIpa": "/ʃi kɑːnt ˈɑːnsə ðə fəʊn ɪn ðə kɑː/",
+     "amIpa": "/ʃi kænt ˈænsɚ ðə foʊn ɪn ðə kɑːr/",
+     "note": {
+      "ar": "أربع فروق: can't، answer، phone (o أمريكية أفتح)، والـ r في car.",
+      "en": "Four differences: can't, answer, the o of phone, and the r in car."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "أنهي نطق أمريكي لكلمة hot؟",
+      "en": "Which is the American pronunciation of hot?"
+     },
+     "opts": [
+      "/hɑːt/",
+      "/hɒt/",
+      "/hɔːt/",
+      "/hʌt/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بيفتح الصوت ويشيل التدوير: /hɑːt/.",
+      "en": "American unrounds and opens the vowel: /hɑːt/."
+     }
+    },
+    {
+     "q": {
+      "ar": "law في البريطاني فيها أنهي صوت؟",
+      "en": "Which vowel does law have in British English?"
+     },
+     "opts": [
+      "/ɔː/",
+      "/ɒ/",
+      "/ɑː/",
+      "/ʌ/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "law فيها ɔː، وhot فيها ɒ. الاتنين مش زي بعض.",
+      "en": "law has ɔː; hot has ɒ. They are different vowels."
+     }
+    },
+    {
+     "q": {
+      "ar": "في winter الأمريكية الـ t بتتحول لإيه؟",
+      "en": "In American winter, what does the t become?"
+     },
+     "opts": [
+      "رفة أنفية خفيفة",
+      "t واضحة",
+      "صوت s",
+      "صوت k"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الـ n والـ t بيدوبوا سوا فبتطلع رفة أنفية.",
+      "en": "The n and t merge into a nasal flap."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي كلمة بتحتفظ بالـ y في الأمريكي كمان؟",
+      "en": "Which word keeps the y sound in American too?"
+     },
+     "opts": [
+      "music",
+      "tune",
+      "new",
+      "duty"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "بعد m الـ y بتفضل: music /ˈmjuːzɪk/.",
+      "en": "After m the y stays: music /ˈmjuːzɪk/."
+     }
+    },
+    {
+     "q": {
+      "ar": "إملاء أمريكي صح لكلمة defence؟",
+      "en": "Which is the American spelling of defence?"
+     },
+     "opts": [
+      "defense",
+      "defence",
+      "defance",
+      "deffense"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بيستخدم s: defense.",
+      "en": "American uses s: defense."
+     }
+    },
+    {
+     "q": {
+      "ar": "في أمريكا، حجز مطعم بيتقال إيه؟",
+      "en": "In the US, what is a restaurant booking called?"
+     },
+     "opts": [
+      "reservation",
+      "booking",
+      "hire",
+      "order"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "reservation أمريكية و booking بريطانية.",
+      "en": "reservation is American, booking British."
+     }
+    }
+   ]
+  },
+  "b1": {
+   "title": {
+    "ar": "اللكنة: النبر والكلمات",
+    "en": "Accents: stress and words"
+   },
+   "intro": {
+    "ar": "اللكنة مش بس أصوات، كمان نبر الكلمة. في المستوى ده هتشوف كلمات بتتغير فيها النبرة بين اللكنتين، وشوية استخدامات مختلفة في الحياة اليومية، مع الكلمات اللي بتفرق.",
+    "en": "Accent is not only sounds, it is word stress too. Here you get words whose stress moves between the two accents, everyday usage differences, and the vocabulary that changes."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "نبر الكلمة بيتحرك",
+      "en": "Word stress moves"
+     },
+     "br": {
+      "ipa": "garage /ˈɡærɑːʒ/ — advertisement /ədˈvɜːtɪsmənt/ — address /əˈdres/"
+     },
+     "am": {
+      "ipa": "garage /ɡəˈrɑːʒ/ — advertisement /ˌædvərˈtaɪzmənt/ — address /ˈædres/"
+     },
+     "examples": [
+      {
+       "w": "garage",
+       "br": "/ˈɡærɑːʒ/",
+       "am": "/ɡəˈrɑːʒ/"
+      },
+      {
+       "w": "address",
+       "br": "/əˈdres/",
+       "am": "/ˈædres/"
+      },
+      {
+       "w": "research",
+       "br": "/rɪˈsɜːtʃ/",
+       "am": "/ˈriːsɜːrtʃ/"
+      },
+      {
+       "w": "adult",
+       "br": "/ˈædʌlt/",
+       "am": "/əˈdʌlt/"
+      }
+     ],
+     "note": {
+      "ar": "في كلمات كتير النبر بيتحرك من مقطع لمقطع. ده مش غلط في أي من اللكنتين، هو بس اختلاف.",
+      "en": "In many words the stress sits on a different syllable. Neither is wrong; it is simply a difference."
+     },
+     "tip": {
+      "ar": "advertisement في أمريكا أطول بكتير: /ˌædvərˈtaɪzmənt/، وفي بريطانيا بتتقال قصيرة: /ədˈvɜːtɪsmənt/.",
+      "en": "advertisement is much longer in American: /ˌædvərˈtaɪzmənt/ versus British /ədˈvɜːtɪsmənt/."
+     }
+    },
+    {
+     "title": {
+      "ar": "المقاطع الضعيفة",
+      "en": "Weak syllables"
+     },
+     "br": {
+      "ipa": "secretary /ˈsekrətri/ — necessary /ˈnesəsəri/ — factory /ˈfæktri/"
+     },
+     "am": {
+      "ipa": "secretary /ˈsekrəteri/ — necessary /ˈnesəseri/ — factory /ˈfæktəri/"
+     },
+     "examples": [
+      {
+       "w": "secretary",
+       "br": "/ˈsekrətri/",
+       "am": "/ˈsekrəteri/"
+      },
+      {
+       "w": "factory",
+       "br": "/ˈfæktri/",
+       "am": "/ˈfæktəri/"
+      },
+      {
+       "w": "library",
+       "br": "/ˈlaɪbrəri/",
+       "am": "/ˈlaɪbreri/"
+      },
+      {
+       "w": "medicine",
+       "br": "/ˈmedsn/",
+       "am": "/ˈmedɪsn/"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني بيبلع المقاطع الضعيفة أكتر، فالكلمة بتطلع أقصر. الأمريكي بينطقها أوضح بمقطع زيادة في كلمات زي secretary.",
+      "en": "British swallows weak syllables more, so words come out shorter. American keeps an extra clear syllable in words like secretary."
+     },
+     "tip": {
+      "ar": "الاسم ده مش قاعدة صارمة: السرعة والسياق بيفرقوا كتير في اللكنتين.",
+      "en": "This is a tendency, not a rule: speed and context change it in both accents."
+     }
+    },
+    {
+     "title": {
+      "ar": "الـ r والقواعد اللي حواليها",
+      "en": "r and what follows it"
+     },
+     "br": {
+      "ipa": "board /bɔːd/ — car park /ˈkɑː pɑːk/ — better /ˈbetə/"
+     },
+     "am": {
+      "ipa": "board /bɔːrd/ — car park /ˈkɑːr pɑːrk/ — better /ˈbetɚ/"
+     },
+     "examples": [
+      {
+       "w": "board",
+       "br": "/bɔːd/",
+       "am": "/bɔːrd/"
+      },
+      {
+       "w": "first",
+       "br": "/fɜːst/",
+       "am": "/fɝːst/"
+      },
+      {
+       "w": "girl",
+       "br": "/ɡɜːl/",
+       "am": "/ɡɝːl/"
+      },
+      {
+       "w": "worried",
+       "br": "/ˈwʌrid/",
+       "am": "/ˈwɝːid/"
+      }
+     ],
+     "note": {
+      "ar": "أول ما الـ r تختفي في البريطاني، المتحرك اللي قبلها بيطول. عشان كده board بتطلع \"بُود\" طويلة.",
+      "en": "When British drops the r, the vowel before it lengthens. That is why board has a long vowel."
+     },
+     "tip": {
+      "ar": "الكلمات اللي فيها ir أو ur أو er زي first و girl و work هي أوضح مثال.",
+      "en": "Words with ir, ur or er such as first, girl and work show it best."
+     }
+    },
+    {
+     "title": {
+      "ar": "صوت o: hot و job و office",
+      "en": "The o vowel: hot, job, office"
+     },
+     "br": {
+      "ipa": "hot /hɒt/ — job /dʒɒb/ — office /ˈɒfɪs/"
+     },
+     "am": {
+      "ipa": "hot /hɑːt/ — job /dʒɑːb/ — office /ˈɑːfɪs/"
+     },
+     "examples": [
+      {
+       "w": "hot",
+       "br": "/hɒt/",
+       "am": "/hɑːt/"
+      },
+      {
+       "w": "job",
+       "br": "/dʒɒb/",
+       "am": "/dʒɑːb/"
+      },
+      {
+       "w": "office",
+       "br": "/ˈɒfɪs/",
+       "am": "/ˈɑːfɪs/"
+      },
+      {
+       "w": "coffee",
+       "br": "/ˈkɒfi/",
+       "am": "/ˈkɔːfi/"
+      }
+     ],
+     "note": {
+      "ar": "نفس الفرق من A2، بس هنا في كلمات شغل أساسية. خد بالك: coffee في أمريكا بتطلع بـ ɔː عند ناس كتير.",
+      "en": "The same A2 difference, now in core work words. Note that many Americans say coffee with ɔː."
+     },
+     "tip": {
+      "ar": "الكلمات اللي بتتكرر في الشغل: office, job, doctor, problem, stop.",
+      "en": "Recurring at work: office, job, doctor, problem, stop."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "CV",
+     "am": "résumé",
+     "ar": "سيرة ذاتية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "mark",
+     "am": "grade",
+     "ar": "درجة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "secondary school",
+     "am": "high school",
+     "ar": "مدرسة ثانوية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "timetable",
+     "am": "schedule",
+     "ar": "جدول المواعيد",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "headteacher",
+     "am": "principal",
+     "ar": "مدير المدرسة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "sacked",
+     "am": "fired",
+     "ar": "اتفصل من الشغل",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "annual leave",
+     "am": "vacation days",
+     "ar": "إجازة سنوية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "current account",
+     "am": "checking account",
+     "ar": "حساب جاري",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "paracetamol",
+     "am": "acetaminophen",
+     "ar": "مسكن (بانادول)",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "nappy",
+     "am": "diaper",
+     "ar": "حفاضة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "zed",
+     "am": "zee",
+     "ar": "حرف Z",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "maths",
+     "am": "math",
+     "ar": "رياضيات",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "full stop",
+     "am": "period",
+     "ar": "نقطة في آخر الجملة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "mobile phone",
+     "am": "cell phone",
+     "ar": "موبايل",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "licence (اسم) / license (فعل)",
+     "am": "license (الاتنين)",
+     "rule": {
+      "ar": "البريطاني بيفرّق: licence اسم و license فعل. الأمريكي license في الحالتين.",
+      "en": "British: licence is the noun, license the verb. American uses license for both."
+     },
+     "ex": [
+      "licence",
+      "license"
+     ]
+    },
+    {
+     "br": "ageing",
+     "am": "aging",
+     "rule": {
+      "ar": "البريطاني بيسيب الـ e، والأمريكي بيشيلها.",
+      "en": "British keeps the e; American drops it."
+     },
+     "ex": [
+      "ageing",
+      "aging"
+     ]
+    },
+    {
+     "br": "enrolment",
+     "am": "enrollment",
+     "rule": {
+      "ar": "البريطاني l واحدة، والأمريكي ll.",
+      "en": "British has one l; American doubles it."
+     },
+     "ex": [
+      "enrolment",
+      "enrollment"
+     ]
+    },
+    {
+     "br": "storey (طابق)",
+     "am": "story",
+     "rule": {
+      "ar": "الطابق في بريطانيا storey، وفي أمريكا story.",
+      "en": "A floor of a building: storey in British, story in American."
+     },
+     "ex": [
+      "storey",
+      "story"
+     ]
+    },
+    {
+     "br": "moustache",
+     "am": "mustache",
+     "rule": {
+      "ar": "البريطاني بيسيب الـ o.",
+      "en": "British keeps the o."
+     },
+     "ex": [
+      "moustache",
+      "mustache"
+     ]
+    },
+    {
+     "br": "sceptical",
+     "am": "skeptical",
+     "rule": {
+      "ar": "البريطاني c والأمريكي k.",
+      "en": "British c, American k."
+     },
+     "ex": [
+      "sceptical",
+      "skeptical"
+     ]
+    }
+   ],
+   "usage": [
+    {
+     "br": "at the weekend",
+     "am": "on the weekend",
+     "ar": "في نهاية الأسبوع",
+     "note": {
+      "ar": "البريطاني at، والأمريكي on.",
+      "en": "British at, American on."
+     }
+    },
+    {
+     "br": "in hospital",
+     "am": "in the hospital",
+     "ar": "في المستشفى (كمرضى)",
+     "note": {
+      "ar": "البريطاني بيسيب the برّا، والأمريكي بيحطها.",
+      "en": "British drops the article; American keeps it."
+     }
+    },
+    {
+     "br": "I've just eaten.",
+     "am": "I just ate.",
+     "ar": "أنا لسه آكل",
+     "note": {
+      "ar": "البريطاني بيفضّل المضارع التام، والأمريكي بيستخدم الماضي البسيط كتير.",
+      "en": "British prefers the present perfect; American often uses the past simple."
+     }
+    },
+    {
+     "br": "Have you got a pen?",
+     "am": "Do you have a pen?",
+     "ar": "عندك قلم؟",
+     "note": {
+      "ar": "have got بريطانية أكتر، do you have أمريكية أكتر.",
+      "en": "have got is more British; do you have more American."
+     }
+    }
+   ],
+   "listen": [
+    {
+     "en": "I have just sent the report to the office.",
+     "brIpa": "/aɪv dʒʌst sent ðə rɪˈpɔːt tə ði ˈɒfɪs/",
+     "amIpa": "/aɪv dʒʌst sent ðə rɪˈpɔːrt tə ði ˈɑːfɪs/",
+     "note": {
+      "ar": "لاحظ office بالصوت الأمريكي المفتوح، والـ r في report. ولاحظ كمان: الأمريكي كتير بيقول I just sent بدون have.",
+      "en": "Notice the open American o in office and the r in report. Many Americans also say I just sent without have."
+     }
+    },
+    {
+     "en": "The advertisement for the flat is in the paper.",
+     "brIpa": "/ði ədˈvɜːtɪsmənt fə ðə flæt ɪz ɪn ðə ˈpeɪpə/",
+     "amIpa": "/ði ˌædvərˈtaɪzmənt fɚ ðə flæt ɪz ɪn ðə ˈpeɪpɚ/",
+     "note": {
+      "ar": "نفس الجملة، بس advertisement بتتقال بشكل مختلف تمامًا في النبر والطول.",
+      "en": "Same sentence, but advertisement is stressed and timed quite differently."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "garage في الأمريكي النبر على أنهي مقطع؟",
+      "en": "Where is the stress in American garage?"
+     },
+     "opts": [
+      "المقطع التاني: /ɡəˈrɑːʒ/",
+      "المقطع الأول: /ˈɡærɑːʒ/",
+      "الاتنين زي بعض",
+      "مفيش نبر"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بينقل النبر للمقطع التاني.",
+      "en": "American moves the stress to the second syllable."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي كلمة بريطانية بمعنى درجة في المدرسة؟",
+      "en": "Which British word means a school grade?"
+     },
+     "opts": [
+      "mark",
+      "grade",
+      "score",
+      "point"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "mark بريطانية و grade أمريكية.",
+      "en": "mark is British, grade American."
+     }
+    },
+    {
+     "q": {
+      "ar": "في أمريكا بيفرقوا بين licence و license إزاي؟",
+      "en": "How do Americans distinguish licence and license?"
+     },
+     "opts": [
+      "مابيفرقوش، الاتنين license",
+      "licence اسم و license فعل",
+      "license اسم و licence فعل",
+      "مابيكتبوهاش"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بيستخدم license للاسم والفعل.",
+      "en": "American uses license for both."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي إملاء أمريكي صح؟",
+      "en": "Which is the correct American spelling?"
+     },
+     "opts": [
+      "aging",
+      "ageing",
+      "agging",
+      "ageeing"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بيشيل الـ e: aging.",
+      "en": "American drops the e: aging."
+     }
+    },
+    {
+     "q": {
+      "ar": "الصيغة الأمريكية الشائعة لملك شيء (I have ___ a car) إيه؟",
+      "en": "Which form do Americans commonly use for obtaining (I have ___ a car)?"
+     },
+     "opts": [
+      "gotten",
+      "got",
+      "get",
+      "gatten"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "gotten أمريكية شائعة، و got هي البريطانية.",
+      "en": "gotten is common in American; British uses got."
+     }
+    },
+    {
+     "q": {
+      "ar": "عند نهاية الجملة، الأمريكي بيقول إيه بدل full stop؟",
+      "en": "At the end of a sentence, what does American English say instead of full stop?"
+     },
+     "opts": [
+      "period",
+      "point",
+      "stop",
+      "dot"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "period أمريكية، full stop بريطانية.",
+      "en": "period is American; full stop is British."
+     }
+    }
+   ]
+  },
+  "b2": {
+   "title": {
+    "ar": "اللكنة: الإيقاع والاندماج",
+    "en": "Accents: rhythm and connected speech"
+   },
+   "intro": {
+    "ar": "في المستوى ده بنطلع من الأصوات المفردة للإيقاع: فين النبر في الجملة، إزاي الكلمات بتدوب في بعضها، وإزاي نهايات زي -ary بتتغير. ومعاهم فروق استخدام بتفرق في الشغل.",
+    "en": "Here we move from single sounds to rhythm: where the sentence stress falls, how words merge, and how endings like -ary change, plus usage differences that matter at work."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "نبر الجملة والإيقاع",
+      "en": "Sentence stress and rhythm"
+     },
+     "br": {
+      "ipa": "I didn't say he stole the money. (النبر بيتحرك حسب المعنى)"
+     },
+     "am": {
+      "ipa": "I didn't say he stole the money. (نفس الجملة، نبر أوضح وأقل تنوعًا)"
+     },
+     "examples": [
+      {
+       "w": "I didn't SAY it.",
+       "br": "نبر على say",
+       "am": "نبر على say"
+      },
+      {
+       "w": "I DIDN'T say it.",
+       "br": "نبر على didn't",
+       "am": "نبر على didn't"
+      },
+      {
+       "w": "He STOLE it.",
+       "br": "نبر على stole",
+       "am": "نبر على stole"
+      }
+     ],
+     "note": {
+      "ar": "الاتنين بينبروا الكلمة المهمة، لكن البريطاني عنده مدى صوتي أوسع وبيطلع وينزل أكتر، والأمريكي أهدى وأقرب لمستوى واحد. الفرق ده في النغمة مش في القواعد.",
+      "en": "Both stress the important word, but British uses a wider pitch range with more ups and downs, while American stays flatter and more level. The difference is in the melody, not in the grammar."
+     },
+     "tip": {
+      "ar": "القاعدة العملية: نبر الكلمة اللي بتغيّر المعنى، وسيب الباقي أسرع وأضعف.",
+      "en": "The practical rule: stress the word that changes the meaning and keep the rest quicker and weaker."
+     }
+    },
+    {
+     "title": {
+      "ar": "نهايات -ary و -ory",
+      "en": "Endings in -ary and -ory"
+     },
+     "br": {
+      "ipa": "laboratory /ləˈbɒrətri/ — necessary /ˈnesəsəri/ — temporary /ˈtemprəri/"
+     },
+     "am": {
+      "ipa": "laboratory /ˈlæbrətɔːri/ — necessary /ˈnesəseri/ — temporary /ˈtempəreri/"
+     },
+     "examples": [
+      {
+       "w": "laboratory",
+       "br": "/ləˈbɒrətri/",
+       "am": "/ˈlæbrətɔːri/"
+      },
+      {
+       "w": "temporary",
+       "br": "/ˈtemprəri/",
+       "am": "/ˈtempəreri/"
+      },
+      {
+       "w": "necessary",
+       "br": "/ˈnesəsəri/",
+       "am": "/ˈnesəseri/"
+      },
+      {
+       "w": "military",
+       "br": "/ˈmɪlətri/",
+       "am": "/ˈmɪləteri/"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني بيبلع المتحرك اللي قبل الـ r في النهايات دي، فبتطلع مقطع أقل. الأمريكي بينطق المقطع كامل وبينقل النبر في laboratory.",
+      "en": "British swallows the vowel before r in these endings, giving one syllable fewer. American keeps the full syllable and moves the stress in laboratory."
+     },
+     "tip": {
+      "ar": "نفس الحكاية في secretary و factory من B1: البريطاني أقصر بمقطع.",
+      "en": "Same story as secretary and factory in B1: British is a syllable shorter."
+     }
+    },
+    {
+     "title": {
+      "ar": "اندماج الكلمات",
+      "en": "Words merging"
+     },
+     "br": {
+      "ipa": "next day /neks deɪ/ — handbag /ˈhæmbæɡ/ — did you /dɪdʒə/"
+     },
+     "am": {
+      "ipa": "next day /neks deɪ/ — handbag /ˈhæmbæɡ/ — did you /dɪdʒə/"
+     },
+     "examples": [
+      {
+       "w": "next day",
+       "br": "/neks deɪ/",
+       "am": "/neks deɪ/"
+      },
+      {
+       "w": "handbag",
+       "br": "/ˈhæmbæɡ/",
+       "am": "/ˈhæmbæɡ/"
+      },
+      {
+       "w": "did you",
+       "br": "/dɪdʒə/",
+       "am": "/dɪdʒə/"
+      },
+      {
+       "w": "got you",
+       "br": "/ˈɡɒtʃə/",
+       "am": "/ˈɡɑːtʃə/"
+      }
+     ],
+     "note": {
+      "ar": "ده مش فرق بين اللكنتين، ده حاجة بتحصل في الاتنين: أصوات بتختفي وأصوات بتندمج. اللي بيفرق إن الأمريكي بيدمج أكتر في الكلام السريع.",
+      "en": "This is not a British-American difference: sounds disappear and merge in both. What differs is that American merges more in fast speech."
+     },
+     "tip": {
+      "ar": "لو مش فاهم جملة سريعة، جرّب تفصلها لكلماتها الأصلية: did you → did + you.",
+      "en": "If a fast sentence is unclear, unpack it into its words: did you → did + you."
+     }
+    },
+    {
+     "title": {
+      "ar": "صوت o في كلمات الشغل",
+      "en": "The o vowel in work words"
+     },
+     "br": {
+      "ipa": "project /ˈprɒdʒekt/ — contract /ˈkɒntrækt/ — problem /ˈprɒbləm/"
+     },
+     "am": {
+      "ipa": "project /ˈprɑːdʒekt/ — contract /ˈkɑːntrækt/ — problem /ˈprɑːbləm/"
+     },
+     "examples": [
+      {
+       "w": "project",
+       "br": "/ˈprɒdʒekt/",
+       "am": "/ˈprɑːdʒekt/"
+      },
+      {
+       "w": "contract",
+       "br": "/ˈkɒntrækt/",
+       "am": "/ˈkɑːntrækt/"
+      },
+      {
+       "w": "problem",
+       "br": "/ˈprɒbləm/",
+       "am": "/ˈprɑːbləm/"
+      },
+      {
+       "w": "offer",
+       "br": "/ˈɒfə/",
+       "am": "/ˈɔːfɚ/"
+      }
+     ],
+     "note": {
+      "ar": "نفس صوت hot من A2، بس هنا في كلمات بتتقال كل يوم في الشغل. في أمريكا offer كتير بتطلع بـ ɔː.",
+      "en": "The hot vowel from A2 again, now in everyday work words. In American, offer often has ɔː."
+     },
+     "tip": {
+      "ar": "خد بالك من الفعل project /prəˈdʒekt/ في اللكنتين: النبر بيتحرك لما يبقى فعل.",
+      "en": "Watch the verb project /prəˈdʒekt/ in both accents: the stress moves when it is a verb."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "fortnight",
+     "am": "two weeks",
+     "ar": "أسبوعين",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "parcel",
+     "am": "package",
+     "ar": "طرد / بوكس",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "shop",
+     "am": "store",
+     "ar": "محل",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "saloon car",
+     "am": "sedan",
+     "ar": "عربية سيدان",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "bonnet",
+     "am": "hood",
+     "ar": "كبوت العربية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "boot (car)",
+     "am": "trunk",
+     "ar": "شنطة العربية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "windscreen",
+     "am": "windshield",
+     "ar": "زجاج أمامي",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "number plate",
+     "am": "license plate",
+     "ar": "لوحة أرقام",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "estate agent",
+     "am": "real estate agent",
+     "ar": "وسيط عقاري",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "ground floor",
+     "am": "first floor",
+     "ar": "الدور الأرضي",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "first floor",
+     "am": "second floor",
+     "ar": "الدور الأول فوق الأرضي",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "car hire",
+     "am": "car rental",
+     "ar": "تأجير عربيات",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "revision",
+     "am": "review / studying",
+     "ar": "مراجعة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "post code",
+     "am": "zip code",
+     "ar": "رمز بريدي",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "programme (تلفزيون) / program (كمبيوتر)",
+     "am": "program (الاتنين)",
+     "rule": {
+      "ar": "البريطاني بيفرّق: programme للتلفزيون و program للكمبيوتر. الأمريكي program في الحالتين.",
+      "en": "British: programme for television, program for software. American uses program for both."
+     },
+     "ex": [
+      "programme",
+      "program"
+     ]
+    },
+    {
+     "br": "organise / organize",
+     "am": "organize",
+     "rule": {
+      "ar": "الاتنين مقبولين في بريطانيا، لكن -ise هي الشائعة. الأكسفورد بتستخدم -ize.",
+      "en": "Both are accepted in Britain, but -ise is commoner. Oxford spelling uses -ize."
+     },
+     "ex": [
+      "organise",
+      "organize"
+     ]
+    },
+    {
+     "br": "judgement",
+     "am": "judgment",
+     "rule": {
+      "ar": "البريطاني بيسيب الـ e في الاستخدام العام، والأمريكي بيشيلها.",
+      "en": "British keeps the e in general use; American drops it."
+     },
+     "ex": [
+      "judgement",
+      "judgment"
+     ]
+    },
+    {
+     "br": "fulfil",
+     "am": "fulfill",
+     "rule": {
+      "ar": "البريطاني l واحدة، والأمريكي ll.",
+      "en": "British has one l; American doubles it."
+     },
+     "ex": [
+      "fulfil",
+      "fulfill"
+     ]
+    },
+    {
+     "br": "aluminium",
+     "am": "aluminum",
+     "rule": {
+      "ar": "مش إملاء بس: النطق كمان مختلف.",
+      "en": "Not only spelling: the pronunciation differs too."
+     },
+     "ex": [
+      "aluminium",
+      "aluminum"
+     ]
+    },
+    {
+     "br": "sulphur",
+     "am": "sulfur",
+     "rule": {
+      "ar": "البريطاني ph، والأمريكي f.",
+      "en": "British ph, American f."
+     },
+     "ex": [
+      "sulphur",
+      "sulfur"
+     ]
+    }
+   ],
+   "usage": [
+    {
+     "br": "The team are winning.",
+     "am": "The team is winning.",
+     "ar": "الفريق بيكسب",
+     "note": {
+      "ar": "البريطاني بيستخدم are مع الجماعة، والأمريكي is.",
+      "en": "British often uses are with collective nouns; American uses is."
+     }
+    },
+    {
+     "br": "I insist that he should come.",
+     "am": "I insist that he come.",
+     "ar": "أنا مصمم إنه يجي",
+     "note": {
+      "ar": "البريطاني بيفضّل should، والأمريكي بيستخدم صيغة الشرط المجردة.",
+      "en": "British prefers should; American uses the bare subjunctive."
+     }
+    },
+    {
+     "br": "It's different from / to mine.",
+     "am": "It's different from / than mine.",
+     "ar": "مختلف عن بتاعي",
+     "note": {
+      "ar": "البريطاني from أو to، والأمريكي than كتير.",
+      "en": "British uses from or to; American often uses than."
+     }
+    },
+    {
+     "br": "I needn't go.",
+     "am": "I don't need to go.",
+     "ar": "مش محتاج أروح",
+     "note": {
+      "ar": "needn't بريطانية أكتر، don't need to أمريكية أكتر.",
+      "en": "needn't is more British; don't need to more American."
+     }
+    }
+   ],
+   "listen": [
+    {
+     "en": "We need a fortnight to finish the project.",
+     "brIpa": "/wiː niːd ə ˈfɔːtnaɪt tə ˈfɪnɪʃ ðə ˈprɒdʒekt/",
+     "amIpa": "/wiː niːd ə ˈfɔːrtnaɪt tə ˈfɪnɪʃ ðə ˈprɑːdʒekt/",
+     "note": {
+      "ar": "fortnight كلمة بريطانية بحتة، والأمريكي بيقول two weeks. ولاحظ الـ r في fortnight و project.",
+      "en": "fortnight is purely British; Americans say two weeks. Note the r in fortnight and project."
+     }
+    },
+    {
+     "en": "The laboratory is on the ground floor.",
+     "brIpa": "/ðə ləˈbɒrətri ɪz ɒn ðə ɡraʊnd flɔː/",
+     "amIpa": "/ðə ˈlæbrətɔːri ɪz ɑːn ðə ɡraʊnd flɔːr/",
+     "note": {
+      "ar": "laboratory بنبر مختلف تمامًا، وكمان ground floor معناها مختلف في أمريكا.",
+      "en": "laboratory has quite different stress, and ground floor means something different in the US."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "laboratory في الأمريكي النبر فين؟",
+      "en": "Where does the stress fall in American laboratory?"
+     },
+     "opts": [
+      "المقطع الأول: /ˈlæbrətɔːri/",
+      "المقطع التاني: /ləˈbɒrətri/",
+      "المقطع الأخير",
+      "مفيش نبر"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الأمريكي بينقل النبر لأول مقطع.",
+      "en": "American moves the stress to the first syllable."
+     }
+    },
+    {
+     "q": {
+      "ar": "لو حد أمريكي قال first floor، هو يقصد أنهي دور؟",
+      "en": "If an American says first floor, which floor do they mean?"
+     },
+     "opts": [
+      "الدور الأرضي",
+      "الدور اللي فوق الأرضي",
+      "الدور التاني",
+      "البدروم"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "في أمريكا أول دور هو الأرضي، وفي بريطانيا الأرضي اسمه ground floor.",
+      "en": "In the US the first floor is street level; in Britain that is the ground floor."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي كلمة أمريكية بمعنى شنطة العربية الخلفية؟",
+      "en": "Which American word means the rear luggage space of a car?"
+     },
+     "opts": [
+      "trunk",
+      "boot",
+      "bonnet",
+      "hood"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "trunk أمريكية، و boot بريطانية.",
+      "en": "trunk is American; boot is British."
+     }
+    },
+    {
+     "q": {
+      "ar": "أسبوعين في أمريكا بيتقالوا إزاي؟",
+      "en": "How do Americans say fortnight?"
+     },
+     "opts": [
+      "two weeks",
+      "a fortnight",
+      "half a month",
+      "a fourteen"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "fortnight بريطانية، والأمريكي بيقول two weeks.",
+      "en": "fortnight is British; American says two weeks."
+     }
+    },
+    {
+     "q": {
+      "ar": "في بريطانيا، برنامج تلفزيون بيتكتب إزاي؟",
+      "en": "In Britain, how is a television programme spelled?"
+     },
+     "opts": [
+      "programme",
+      "program",
+      "programm",
+      "programe"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "programme للتلفزيون، و program للكمبيوتر.",
+      "en": "programme for television, program for software."
+     }
+    },
+    {
+     "q": {
+      "ar": "did you في الكلام السريع بتندمج إزاي؟",
+      "en": "How does did you merge in fast speech?"
+     },
+     "opts": [
+      "/dɪdʒə/",
+      "/dɪd juː/ بوضوح",
+      "/daɪd juː/",
+      "/dɪd jə/ بحرفين"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الـ d والـ y بيدوبوا في صوت dʒ.",
+      "en": "The d and y merge into dʒ."
+     }
+    }
+   ]
+  },
+  "c1": {
+   "title": {
+    "ar": "اللكنة: الكلام المتصل والتسجيل",
+    "en": "Accents: connected speech and register"
+   },
+   "intro": {
+    "ar": "على المستوى ده اللكنة بتبان في حاجات أدق: الصيغ الضعيفة، والـ r اللي بتوصل بين الكلمات، والـ t اللي بتتحول لوقف في بريطانيا مقابل رفة في أمريكا، وكمان فرق في التسجيل (register) والذوق اللغوي.",
+    "en": "At this level accent shows in finer detail: weak forms, the r that links words, the t that becomes a glottal stop in Britain against a flap in America, and differences in register and idiom."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "الصيغ الضعيفة",
+      "en": "Weak forms"
+     },
+     "br": {
+      "ipa": "and /ən/ — of /əv/ — can /kən/ — to /tə/"
+     },
+     "am": {
+      "ipa": "and /ən/ — of /əv/ — can /kən/ — to /tə/"
+     },
+     "examples": [
+      {
+       "w": "and",
+       "br": "/ənd/ → /ən/",
+       "am": "/ənd/ → /ən/"
+      },
+      {
+       "w": "of",
+       "br": "/əv/",
+       "am": "/əv/"
+      },
+      {
+       "w": "can",
+       "br": "/kən/",
+       "am": "/kən/"
+      },
+      {
+       "w": "for",
+       "br": "/fə/",
+       "am": "/fɚ/"
+      }
+     ],
+     "note": {
+      "ar": "الصيغ الضعيفة موجودة في اللكنتين، والفرق إن البريطاني بيبلع أكتر في الكلمات الوظيفية، والأمريكي بيسيب لون الـ r واضح فيها زي for و over.",
+      "en": "Weak forms exist in both accents. British reduces function words a little further, while American keeps the r colour clear in words like for and over."
+     },
+     "tip": {
+      "ar": "اسمع can في جملة: I can do it. الـ can هنا بتتقال /kən/ ضعيفة، و can't هي اللي بتاخد النبر.",
+      "en": "Listen to can in I can do it: it is the weak /kən/, while can't carries the stress."
+     }
+    },
+    {
+     "title": {
+      "ar": "الـ r اللي بتوصل والـ r الدخيلة",
+      "en": "Linking r and intrusive r"
+     },
+     "br": {
+      "ipa": "far away /fɑːr əˈweɪ/ — the idea of it /ði aɪˈdɪər əv ɪt/"
+     },
+     "am": {
+      "ipa": "far away /fɑːr əˈweɪ/ — the idea of it /ði aɪˈdiːə əv ɪt/"
+     },
+     "examples": [
+      {
+       "w": "far away",
+       "br": "/fɑːr əˈweɪ/",
+       "am": "/fɑːr əˈweɪ/"
+      },
+      {
+       "w": "here and there",
+       "br": "/hɪər ənd ðeə/",
+       "am": "/hɪr ənd ðer/"
+      },
+      {
+       "w": "idea of",
+       "br": "/aɪˈdɪər əv/ (دخيلة)",
+       "am": "/aɪˈdiːə əv/"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني لما الكلمة اللي بعدها تبدأ بمتحرك بينطق الـ r المكتوبة (linking r)، وكمان بيرمي r مش مكتوبة في كلمات زي idea (intrusive r). الأمريكي مش محتاج يوصل لأن الـ r بتتنطق أصلًا، ومابيرميش r زيادة.",
+      "en": "When the next word starts with a vowel, British sounds the written r (linking r) and also inserts an unwritten r in words like idea (intrusive r). American needs no linking because r is already sounded, and does not insert one."
+     },
+     "tip": {
+      "ar": "الـ r الدخيلة مش مطلوبة في الكلام الرسمي، وكتب النطق بتعلّمها على إنها اختيارية.",
+      "en": "The intrusive r is not required in careful speech and pronunciation dictionaries mark it as optional."
+     }
+    },
+    {
+     "title": {
+      "ar": "الـ t: وقف في بريطانيا، رفة في أمريكا",
+      "en": "t: glottal stop in Britain, flap in America"
+     },
+     "br": {
+      "ipa": "water [ˈwɔːʔə] — football [ˈfʊʔbɔːl] — better [ˈbeʔə]"
+     },
+     "am": {
+      "ipa": "water [ˈwɔːɾɚ] — football [ˈfʊtbɔːl] — better [ˈbeɾɚ]"
+     },
+     "examples": [
+      {
+       "w": "water",
+       "br": "[ˈwɔːʔə]",
+       "am": "[ˈwɔːɾɚ]"
+      },
+      {
+       "w": "football",
+       "br": "[ˈfʊʔbɔːl]",
+       "am": "[ˈfʊtbɔːl]"
+      },
+      {
+       "w": "better",
+       "br": "[ˈbeʔə]",
+       "am": "[ˈbeɾɚ]"
+      },
+      {
+       "w": "network",
+       "br": "[ˈneʔwɜːk]",
+       "am": "[ˈnetwɝːk]"
+      }
+     ],
+     "note": {
+      "ar": "في كتير من لهجات بريطانيا (وخصوصًا لندن وجنوب شرق إنجلترا) الـ t قبل ساكن أو في آخر الكلمة بتتحول لوقف حلقي، وده بقى شائع جدًا في الكلام اليومي. في أمريكا الـ t بتفضل، وبتتحول لرفة بين متحركين.",
+      "en": "In much of Britain, especially London and the south-east, t before a consonant or at the end of a word becomes a glottal stop, and this is now very common in everyday speech. American keeps the t and flaps it between vowels."
+     },
+     "tip": {
+      "ar": "الوقف الحلقي مش خطأ، لكن في الكلام الرسمي البريطاني بيفضلوا t واضحة. لو بتتعلم للنطق الواضح، ابدأ بالـ t العادية.",
+      "en": "The glottal stop is not an error, but careful British speech prefers a clear t. For clear pronunciation, start from the plain t."
+     }
+    },
+    {
+     "title": {
+      "ar": "التسجيل والذوق اللغوي",
+      "en": "Register and idiom"
+     },
+     "br": {
+      "ipa": "quite good = مقبول — brilliant — I'm afraid …"
+     },
+     "am": {
+      "ipa": "quite good = كويس جدًا — awesome — I'm sorry, but …"
+     },
+     "examples": [
+      {
+       "w": "quite good",
+       "br": "مقبول / لا بأس به",
+       "am": "كويس جدًا"
+      },
+      {
+       "w": "brilliant",
+       "br": "ممتاز (شائعة جدًا)",
+       "am": "ممتاز (أقل استخدامًا)"
+      },
+      {
+       "w": "I'm afraid",
+       "br": "للأسف (تهذيب)",
+       "am": "أقل استخدامًا"
+      }
+     ],
+     "note": {
+      "ar": "quite في البريطاني غالبًا بتقلل: quite good معناها \"مقبول\". في الأمريكي quite بترفع: quite good معناها \"كويس جدًا\". و brilliant بريطانية أكتر، awesome أمريكية أكتر.",
+      "en": "In British English quite usually tones down, so quite good means fairly good. In American English quite intensifies, so quite good means very good. brilliant is more British, awesome more American."
+     },
+     "tip": {
+      "ar": "السياق بيحكم: quite good في مراجعة مطعم بريطانية ممكن تكون مدح بارد.",
+      "en": "Context decides: in a British restaurant review, quite good can be faint praise."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "brilliant",
+     "am": "awesome",
+     "ar": "ممتاز",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "cheers",
+     "am": "thanks",
+     "ar": "شكرًا (ودّية)",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "I'm afraid",
+     "am": "I'm sorry, but",
+     "ar": "للأسف (تهذيب)",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "not bad",
+     "am": "pretty good",
+     "ar": "كويس",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "a bit",
+     "am": "a little",
+     "ar": "شوية",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "rather",
+     "am": "kind of / sort of",
+     "ar": "إلى حد ما",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "at university",
+     "am": "in college",
+     "ar": "في الجامعة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "in the team",
+     "am": "on the team",
+     "ar": "في الفريق",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "Monday to Friday",
+     "am": "Monday through Friday",
+     "ar": "من الاثنين للجمعة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "half seven",
+     "am": "seven thirty",
+     "ar": "سبعة ونص",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "queue",
+     "am": "line",
+     "ar": "طابور",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "takeaway",
+     "am": "takeout",
+     "ar": "أكل برّا",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "holiday",
+     "am": "vacation",
+     "ar": "إجازة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "car park",
+     "am": "parking lot",
+     "ar": "جراج",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "manoeuvre",
+     "am": "maneuver",
+     "rule": {
+      "ar": "البريطاني بيسيب الـ oe، والأمريكي بيقصّرها.",
+      "en": "British keeps oe; American simplifies it."
+     },
+     "ex": [
+      "manoeuvre",
+      "maneuver"
+     ]
+    },
+    {
+     "br": "draught (هوا)",
+     "am": "draft",
+     "rule": {
+      "ar": "الهوا الجاري: draught بريطاني، draft أمريكي. draft في بريطانيا معناها مسودة.",
+      "en": "A current of air: draught in British, draft in American. In Britain draft means a first version."
+     },
+     "ex": [
+      "draught",
+      "draft"
+     ]
+    },
+    {
+     "br": "plough",
+     "am": "plow",
+     "rule": {
+      "ar": "البريطاني gh، والأمريكي w.",
+      "en": "British gh, American w."
+     },
+     "ex": [
+      "plough",
+      "plow"
+     ]
+    },
+    {
+     "br": "cosy",
+     "am": "cozy",
+     "rule": {
+      "ar": "البريطاني s، والأمريكي z.",
+      "en": "British s, American z."
+     },
+     "ex": [
+      "cosy",
+      "cozy"
+     ]
+    },
+    {
+     "br": "pyjamas",
+     "am": "pajamas",
+     "rule": {
+      "ar": "البريطاني y، والأمريكي a.",
+      "en": "British y, American a."
+     },
+     "ex": [
+      "pyjamas",
+      "pajamas"
+     ]
+    },
+    {
+     "br": "mould",
+     "am": "mold",
+     "rule": {
+      "ar": "البريطاني بيسيب الـ u.",
+      "en": "British keeps the u."
+     },
+     "ex": [
+      "mould",
+      "mold"
+     ]
+    }
+   ],
+   "usage": [
+    {
+     "br": "at university",
+     "am": "in college",
+     "ar": "في الجامعة",
+     "note": {
+      "ar": "البريطاني at university بدون the، والأمريكي in college.",
+      "en": "British at university with no article; American in college."
+     }
+    },
+    {
+     "br": "in the team",
+     "am": "on the team",
+     "ar": "في الفريق",
+     "note": {
+      "ar": "البريطاني in، والأمريكي on.",
+      "en": "British in, American on."
+     }
+    },
+    {
+     "br": "Monday to Friday",
+     "am": "Monday through Friday",
+     "ar": "من الاثنين للجمعة",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "half seven",
+     "am": "seven thirty",
+     "ar": "سبعة ونص",
+     "note": {
+      "ar": "half seven بريطانية بحتة.",
+      "en": "half seven is purely British."
+     }
+    }
+   ],
+   "listen": [
+    {
+     "en": "I'm afraid the manager is in a meeting until half seven.",
+     "brIpa": "/aɪm əˈfreɪd ðə ˈmænɪdʒər ɪz ɪn ə ˈmiːtɪŋ ənˈtɪl hɑːf ˈsevn/",
+     "amIpa": "/aɪm əˈfreɪd ðə ˈmænɪdʒɚ ɪz ɪn ə ˈmiːɾɪŋ ənˈtɪl hæf ˈsevn/",
+     "note": {
+      "ar": "I'm afraid و half seven بريطانيتين، و meeting فيها رفة أمريكية.",
+      "en": "I'm afraid and half seven are British; meeting has an American flap."
+     }
+    },
+    {
+     "en": "The idea of it is far away from what we agreed.",
+     "brIpa": "/ði aɪˈdɪər əv ɪt ɪz fɑːr əˈweɪ frəm wɒt wi əˈɡriːd/",
+     "amIpa": "/ði aɪˈdiːə əv ɪt ɪz fɑːr əˈweɪ frəm wʌt wi əˈɡriːd/",
+     "note": {
+      "ar": "أصعب مثال في المستوى: linking r في far away، والـ r الدخيلة في idea of.",
+      "en": "The hardest example here: linking r in far away and the intrusive r in idea of."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "في British English، الـ r الدخيلة بتظهر في أنهي حالة؟",
+      "en": "In British English, when does the intrusive r appear?"
+     },
+     "opts": [
+      "بين كلمتين لما التانية تبدأ بمتحرك",
+      "في آخر كل كلمة",
+      "قبل السواكن",
+      "في أول الكلمة"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "بتظهر لتوصيل كلمة آخرها متحرك بكلمة بعدها متحرك، زي idea of.",
+      "en": "It links a vowel-final word to a following vowel, as in idea of."
+     }
+    },
+    {
+     "q": {
+      "ar": "water في جنوب إنجلترا في الكلام اليومي بتتنطق إزاي؟",
+      "en": "How is water often said in everyday southern British speech?"
+     },
+     "opts": [
+      "[ˈwɔːʔə] بوقف حلقي",
+      "[ˈwɔːɾɚ] برفة",
+      "[ˈwɑːtɚ]",
+      "[ˈwɔːtə] بدون أي تغيير"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الوقف الحلقي شائع جدًا في الكلام اليومي.",
+      "en": "The glottal stop is very common in everyday speech."
+     }
+    },
+    {
+     "q": {
+      "ar": "quite good في بريطانيا معناها إيه غالبًا؟",
+      "en": "What does quite good usually mean in British English?"
+     },
+     "opts": [
+      "مقبول / لا بأس به",
+      "كويس جدًا",
+      "أحسن حاجة",
+      "وحش"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "quite في البريطاني بتقلل، وفي الأمريكي بترفع.",
+      "en": "British quite tones down; American quite intensifies."
+     }
+    },
+    {
+     "q": {
+      "ar": "الصيغة الضعيفة لـ can في I can do it إيه؟",
+      "en": "What is the weak form of can in I can do it?"
+     },
+     "opts": [
+      "/kən/",
+      "/kæn/",
+      "/kɑːn/",
+      "/kənz/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الكلمات الوظيفية بتتقال ضعيفة إلا لو فيه نبر أو نفي.",
+      "en": "Function words reduce unless stressed or negated."
+     }
+    },
+    {
+     "q": {
+      "ar": "Monday through Friday أمريكية. المقابل البريطاني إيه؟",
+      "en": "Monday through Friday is American. What is the British equivalent?"
+     },
+     "opts": [
+      "Monday to Friday",
+      "Monday until Friday",
+      "Monday till to Friday",
+      "from Monday and Friday"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "البريطاني بيستخدم to.",
+      "en": "British uses to."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنهي جملة بتستخدم التسجيل البريطاني الأكثر تهذيبًا؟",
+      "en": "Which line uses the more typically British polite register?"
+     },
+     "opts": [
+      "I'm afraid he's not available.",
+      "He isn't available, sorry.",
+      "He's busy, no.",
+      "Can't, he's out."
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "I'm afraid تعبير تهذيب بريطاني شائع.",
+      "en": "I'm afraid is a common British softener."
+     }
+    }
+   ]
+  },
+  "c2": {
+   "title": {
+    "ar": "اللكنة: الأصوات المندمجة والنغمة",
+    "en": "Accents: merged sounds and melody"
+   },
+   "intro": {
+    "ar": "على أعلى مستوى، الفرق مش في صوت واحد لكن في طريقة دمج الأصوات وتوزيع النبر والنغمة على الجملة كلها. هنا كمان فرق في التسجيل الرسمي والأدبي، وفي كلمات بتفشي صاحبها.",
+    "en": "At the top level the difference is not one sound but how sounds merge and how stress and melody are spread over a whole sentence, plus register differences in formal and literary English and words that give a speaker away."
+   },
+   "sounds": [
+    {
+     "title": {
+      "ar": "الاندماج: صوت بيتحول لجاره",
+      "en": "Assimilation: a sound shifts towards its neighbour"
+     },
+     "br": {
+      "ipa": "ten bikes /tem baɪks/ — that man /ðæp mæn/ — this shop /ðɪʃ ʃɒp/"
+     },
+     "am": {
+      "ipa": "ten bikes /tem baɪks/ — that man /ðæp mæn/ — this shop /ðɪʃ ʃɒp/"
+     },
+     "examples": [
+      {
+       "w": "ten bikes",
+       "br": "/tem baɪks/",
+       "am": "/tem baɪks/"
+      },
+      {
+       "w": "good boy",
+       "br": "/ɡʊb bɔɪ/",
+       "am": "/ɡʊb bɔɪ/"
+      },
+      {
+       "w": "that man",
+       "br": "/ðæp mæn/",
+       "am": "/ðæp mæn/"
+      },
+      {
+       "w": "this shop",
+       "br": "/ðɪʃ ʃɒp/",
+       "am": "/ðɪʃ ʃɒp/"
+      }
+     ],
+     "note": {
+      "ar": "الاندماج بيحصل في اللكنتين: الـ n بتتحول m قبل b و p، والـ t بتتحول p قبل m، والـ s بتتحول ʃ قبل ʃ. اللي بيفرق إن الأمريكي بيدمج أكتر في الكلام السريع غير الرسمي.",
+      "en": "Assimilation happens in both accents: n becomes m before b and p, t becomes p before m, and s becomes ʃ before ʃ. The difference is that American merges more in fast informal speech."
+     },
+     "tip": {
+      "ar": "لو بتدرب النطق الواضح، متدمجش بنفسك. افهم الاندماج عشان تسمع، مش عشان تقلده في الكلام الرسمي.",
+      "en": "For clear speech, do not assimilate yourself. Understand it to hear it, not to copy it in formal speech."
+     }
+    },
+    {
+     "title": {
+      "ar": "الحذف: صوت بيختفي",
+      "en": "Elision: a sound disappears"
+     },
+     "br": {
+      "ipa": "next /neks/ — asked /ɑːst/ — friendship /ˈfrenʃɪp/"
+     },
+     "am": {
+      "ipa": "next /neks/ — asked /æst/ — friendship /ˈfrenʃɪp/"
+     },
+     "examples": [
+      {
+       "w": "next",
+       "br": "/nekst/ → /neks/",
+       "am": "/nekst/ → /neks/"
+      },
+      {
+       "w": "asked",
+       "br": "/ɑːskt/ → /ɑːst/",
+       "am": "/æskt/ → /æst/"
+      },
+      {
+       "w": "friendship",
+       "br": "/ˈfren(d)ʃɪp/",
+       "am": "/ˈfren(d)ʃɪp/"
+      },
+      {
+       "w": "months",
+       "br": "/mʌnθs/ → /mʌns/",
+       "am": "/mʌnθs/"
+      }
+     ],
+     "note": {
+      "ar": "في مجموعات السواكن الصعبة، صوت بيختفي عشان النطق يبقى أسهل. ده بيحصل في اللكنتين، لكن الأمريكي بيحذف أكتر في الكلام السريع.",
+      "en": "In hard consonant clusters one sound is dropped to make the word easier to say. This happens in both accents, but American drops more in fast speech."
+     },
+     "tip": {
+      "ar": "asked في الكلام العادي بتتقال /ɑːst/ كتير، لكن في القراءة الواضحة بترجع /ɑːskt/.",
+      "en": "In ordinary speech asked is often /ɑːst/, but careful reading restores /ɑːskt/."
+     }
+    },
+    {
+     "title": {
+      "ar": "الـ t والـ d بعد نون في أمريكا",
+      "en": "t and d after n in American"
+     },
+     "br": {
+      "ipa": "wanted [ˈwɒntɪd] — twenty [ˈtwenti] — winter [ˈwɪntə]"
+     },
+     "am": {
+      "ipa": "wanted [ˈwɑːɾ̃ɪd] — twenty [ˈtwʌ̃ni] — winter [ˈwɪɾ̃ɚ]"
+     },
+     "examples": [
+      {
+       "w": "wanted",
+       "br": "[ˈwɒntɪd]",
+       "am": "[ˈwɑːɾ̃ɪd]"
+      },
+      {
+       "w": "twenty",
+       "br": "[ˈtwenti]",
+       "am": "[ˈtwʌ̃ni]"
+      },
+      {
+       "w": "winter",
+       "br": "[ˈwɪntə]",
+       "am": "[ˈwɪɾ̃ɚ]"
+      },
+      {
+       "w": "center",
+       "br": "[ˈsentə]",
+       "am": "[ˈsɛɾ̃ɚ]"
+      }
+     ],
+     "note": {
+      "ar": "لما t أو d تيجي بعد نون في مقطع مش مشدد، الأمريكي بيدوبها في رفة أنفية، فبتختفي الحدود بين n و t. النتيجة إن winter و winner بيقربوا من بعض جدًا في الكلام السريع.",
+      "en": "When t or d follows n in an unstressed syllable, American merges them into a nasal flap, so the boundary between n and t blurs. As a result winter and winner come very close in fast speech."
+     },
+     "tip": {
+      "ar": "ده سبب حقيقي للالتباس في السماع. لو مش متأكد، اعتمد على السياق مش على الصوت.",
+      "en": "This is a real source of confusion in listening. When unsure, rely on context, not the sound."
+     }
+    },
+    {
+     "title": {
+      "ar": "النغمة والنبر البلاغي",
+      "en": "Melody and rhetorical stress"
+     },
+     "br": {
+      "ipa": "I don't know. (نغمة هابطة طالعة بمدى واسع)"
+     },
+     "am": {
+      "ipa": "I don't know. (نغمة أقرب للمستوى، تنوع أقل)"
+     },
+     "examples": [
+      {
+       "w": "I don't KNOW.",
+       "br": "نبر على know",
+       "am": "نبر على know"
+      },
+      {
+       "w": "I DON'T know.",
+       "br": "نبر على don't",
+       "am": "نبر على don't"
+      },
+      {
+       "w": "Not BAD, actually.",
+       "br": "مدح متحفظ",
+       "am": "مدح أوضح"
+      }
+     ],
+     "note": {
+      "ar": "البريطاني بيميل لمدى صوتي أوسع وحركات نغمة أكتر (طلع ونزول)، والأمريكي بيميل لمستوى أهدى مع نبر أقوى على الكلمة المهمة. دي ميول إحصائية مش قواعد، وفيها اختلاف كبير بين المناطق والجيل.",
+      "en": "British tends towards a wider pitch range and more melodic movement; American tends to stay flatter with stronger stress on the key word. These are statistical tendencies, not rules, and they vary a lot by region and age."
+     },
+     "tip": {
+      "ar": "النبر البلاغي (على الكلمة اللي بتقابل حاجة تانية) موجود في اللكنتين: I said MONDAY, not Tuesday.",
+      "en": "Contrastive stress exists in both: I said MONDAY, not Tuesday."
+     }
+    }
+   ],
+   "vocab": [
+    {
+     "br": "shall (قانوني)",
+     "am": "will",
+     "ar": "سوف (في العقود)",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "whilst",
+     "am": "while",
+     "ar": "بينما",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "amongst",
+     "am": "among",
+     "ar": "بين",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "one (ضمير عام)",
+     "am": "you / they",
+     "ar": "المرء",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "I couldn't care less",
+     "am": "I could care less (شائعة ومتنازع عليها)",
+     "ar": "مش فارق معايا خالص",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "cheers",
+     "am": "thanks",
+     "ar": "شكرًا",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "sorted",
+     "am": "all set / taken care of",
+     "ar": "اتظبط",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "the eleventh of September",
+     "am": "September eleventh",
+     "ar": "الحادي عشر من سبتمبر",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "in the street",
+     "am": "on the street",
+     "ar": "في الشارع",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "quite a few",
+     "am": "quite a few",
+     "ar": "عدد كبير",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "a fortnight",
+     "am": "two weeks",
+     "ar": "أسبوعين",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "nought / nil",
+     "am": "zero",
+     "ar": "صفر",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "br": "autumn",
+     "am": "fall",
+     "ar": "الخريف",
+     "note": {
+      "ar": "",
+      "en": ""
+     }
+    }
+   ],
+   "spelling": [
+    {
+     "br": "paediatric",
+     "am": "pediatric",
+     "rule": {
+      "ar": "البريطاني بيسيب ae، والأمريكي بيقصّرها لـ e.",
+      "en": "British keeps ae; American simplifies to e."
+     },
+     "ex": [
+      "paediatric",
+      "pediatric"
+     ]
+    },
+    {
+     "br": "anaemia",
+     "am": "anemia",
+     "rule": {
+      "ar": "نفس الحكاية: ae مقابل e.",
+      "en": "The same ae against e."
+     },
+     "ex": [
+      "anaemia",
+      "anemia"
+     ]
+    },
+    {
+     "br": "oestrogen",
+     "am": "estrogen",
+     "rule": {
+      "ar": "البريطاني oe، والأمريكي e.",
+      "en": "British oe, American e."
+     },
+     "ex": [
+      "oestrogen",
+      "estrogen"
+     ]
+    },
+    {
+     "br": "acknowledgement",
+     "am": "acknowledgment",
+     "rule": {
+      "ar": "البريطاني بيسيب الـ e بعد g.",
+      "en": "British keeps the e after g."
+     },
+     "ex": [
+      "acknowledgement",
+      "acknowledgment"
+     ]
+    },
+    {
+     "br": "instalment",
+     "am": "installment",
+     "rule": {
+      "ar": "البريطاني l واحدة، والأمريكي ll.",
+      "en": "British one l, American two."
+     },
+     "ex": [
+      "instalment",
+      "installment"
+     ]
+    },
+    {
+     "br": "gaol / jail",
+     "am": "jail",
+     "rule": {
+      "ar": "gaol إملاء بريطاني قديم ونادر، والاستخدام الحديث jail في الاتنين.",
+      "en": "gaol is an old, rare British spelling; modern use is jail in both."
+     },
+     "ex": [
+      "gaol",
+      "jail"
+     ]
+    }
+   ],
+   "usage": [
+    {
+     "br": "in the street",
+     "am": "on the street",
+     "ar": "في الشارع",
+     "note": {
+      "ar": "البريطاني in، والأمريكي on.",
+      "en": "British in, American on."
+     }
+    },
+    {
+     "br": "whilst / amongst",
+     "am": "while / among",
+     "ar": "بينما / بين",
+     "note": {
+      "ar": "whilst و amongst بريطانيتين رسميتين.",
+      "en": "whilst and amongst are formal British."
+     }
+    },
+    {
+     "br": "I couldn't care less.",
+     "am": "I could care less. (شائعة، ومتنازع عليها)",
+     "ar": "مش فارق معايا",
+     "note": {
+      "ar": "الصيغة الأمريكية الشائعة منطقيًا فيها مشكلة، لكنها مستخدمة جدًا.",
+      "en": "The common American variant is logically odd but very widely used."
+     }
+    },
+    {
+     "br": "One does not simply leave.",
+     "am": "You don't just leave.",
+     "ar": "المرء ما بيسيبش ببساطة",
+     "note": {
+      "ar": "ضمير one العام بريطاني أكتر.",
+      "en": "The impersonal one is more British."
+     }
+    }
+   ],
+   "listen": [
+    {
+     "en": "Twenty wanted interviews were cancelled at the centre.",
+     "brIpa": "/ˈtwenti ˈwɒntɪd ˈɪntəvjuːz wɜː ˈkænsld ət ðə ˈsentə/",
+     "amIpa": "/ˈtwʌ̃ni ˈwɑːɾ̃ɪd ˈɪɾ̃ɚvjuːz wɝː ˈkænsld ət ðə ˈsɛɾ̃ɚ/",
+     "note": {
+      "ar": "جملة واحدة فيها كل حاجة: twenty، wanted، interviews، centre. اسمع البريطاني وقارن بالرموز الأمريكية.",
+      "en": "One sentence with everything: twenty, wanted, interviews, centre. Hear the British and compare with the American symbols."
+     }
+    },
+    {
+     "en": "I asked for the next one, not this one.",
+     "brIpa": "/aɪ ˈɑːskt fə ðə nekst wʌn nɒt ðɪs wʌn/",
+     "amIpa": "/aɪ ˈæskt fɚ ðə neks wʌn nɑːt ðɪs wʌn/",
+     "note": {
+      "ar": "asked و next فيهم حذف، والفرق في صوت a.",
+      "en": "asked and next both lose a sound, and the a vowel differs."
+     }
+    }
+   ],
+   "drills": [
+    {
+     "q": {
+      "ar": "ten bikes في الكلام السريع بتتنطق إزاي؟",
+      "en": "How does ten bikes sound in fast speech?"
+     },
+     "opts": [
+      "/tem baɪks/",
+      "/ten baɪks/ بحرف n واضح",
+      "/teɪn baɪks/",
+      "/tən baɪks/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الـ n بتتحول m قبل b.",
+      "en": "The n becomes m before b."
+     }
+    },
+    {
+     "q": {
+      "ar": "في winter الأمريكية، الـ n و t بيدوبوا في إيه؟",
+      "en": "In American winter, what do the n and t merge into?"
+     },
+     "opts": [
+      "رفة أنفية",
+      "وقف حلقي",
+      "صوت k",
+      "صوت s"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الاندماج بيدي رفة أنفية، فبتقرب من winner.",
+      "en": "They merge into a nasal flap, close to winner."
+     }
+    },
+    {
+     "q": {
+      "ar": "asked في الكلام العادي بتتقال إزاي كتير؟",
+      "en": "How is asked often said in ordinary speech?"
+     },
+     "opts": [
+      "/ɑːst/ بحذف الـ k",
+      "/ɑːskt/ بالكامل دايمًا",
+      "/æskɪd/",
+      "/ɑːks/"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الحذف بيختصر المجموعة الصعبة.",
+      "en": "Elision simplifies the hard cluster."
+     }
+    },
+    {
+     "q": {
+      "ar": "الصيغة القانونية الأكثر شيوعًا في العقود البريطانية إيه؟",
+      "en": "Which form is the usual one in British legal drafting?"
+     },
+     "opts": [
+      "shall",
+      "will",
+      "going to",
+      "must to"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "shall لسه شائعة في الصياغة القانونية.",
+      "en": "shall is still common in legal drafting."
+     }
+    },
+    {
+     "q": {
+      "ar": "أيام الشهر في بريطانيا بتتقال إزاي غالبًا؟",
+      "en": "How do British speakers usually say dates?"
+     },
+     "opts": [
+      "the eleventh of September",
+      "September eleventh",
+      "eleven September",
+      "September the eleven"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "البريطاني the eleventh of September، والأمريكي September eleventh.",
+      "en": "British the eleventh of September; American September eleventh."
+     }
+    },
+    {
+     "q": {
+      "ar": "إيه اللي بيحصل في this shop في الكلام السريع؟",
+      "en": "What happens in this shop in fast speech?"
+     },
+     "opts": [
+      "الـ s بتتحول ʃ",
+      "الـ sh بتتحول s",
+      "مفيش أي تغيير",
+      "الـ p بتختفي"
+     ],
+     "a": 0,
+     "exp": {
+      "ar": "الاندماج بيقرب s من ʃ اللي بعدها.",
+      "en": "Assimilation pulls the s towards the following ʃ."
+     }
+    }
+   ]
+  }
+ }
+}
