@@ -894,6 +894,7 @@ async function renderSettings(my) {
       <h3 style="margin-bottom:6px">${esc(t('settings.about'))}</h3>
       <p class="small muted">${esc(t('settings.aboutBody'))}</p>
       <p class="tiny muted">${esc(t('settings.installed'))}</p>
+      <p class="tiny muted">${esc(isAr() ? 'الأصوات المسجلة: ElevenLabs' : 'Recorded voices: ElevenLabs')}</p>
     </div>`;
 
   $$('[data-lang]').forEach(b => b.addEventListener('click', () => {
@@ -916,7 +917,7 @@ async function renderSettings(my) {
     $('#rateVal').textContent = parseFloat(rr.value).toFixed(1);
   });
   const tv = $('[data-testvoice]');
-  if (tv) tv.addEventListener('click', () => tts.speak('Hello, this is your English reading voice.'));
+  if (tv) tv.addEventListener('click', () => tts.speak('Good morning. Where are you flying to today?'));
   const ex = $('[data-export]');
   if (ex) ex.addEventListener('click', () => {
     const blob = new Blob([store.exportJSON()], { type: 'application/json' });
