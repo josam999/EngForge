@@ -258,6 +258,7 @@ async function route() {
     else if (parts[0] === 'unit' && parts[1] && parts[2]) { await renderUnit(my, parts[1], parts[2], parts[3] || 'situation'); }
     else if (parts[0] === 'test') { await renderTest(my); }
     else if (parts[0] === 'listening') { await renderListening(my); }
+    else if (parts[0] === 'accent' && parts[1]) { await renderAccent(my, parts[1]); }
     else if (parts[0] === 'review') { await renderReview(my); }
     else if (parts[0] === 'settings') { await renderSettings(my); }
     else { v.innerHTML = `<div class="empty"><div class="big">404</div><p>404</p><a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`; }
@@ -365,6 +366,11 @@ async function renderLevel(my, levelId) {
       <p>${esc(L(lv.desc))}</p>
     </div>
     <div class="bar${p.pct === 100 ? ' ok' : ''}" style="margin-bottom:16px"><i style="width:${p.pct}%"></i></div>
+    <a class="card" href="#/accent/${esc(lv.id)}" style="display:block;text-decoration:none;margin-bottom:16px">
+      <div class="chip-row" style="margin-bottom:6px"><span class="chip accent">🎧 ${esc(isAr() ? 'اللكنات' : 'Accents')}</span><span class="chip">${esc(isAr() ? 'بريطاني × أمريكي' : 'British × American')}</span></div>
+      <h3 style="margin:0 0 4px">${esc(isAr() ? 'الفرق بين اللكنة البريطانية والأمريكية' : 'British versus American accent')}</h3>
+      <p class="muted small" style="margin:0">${esc(isAr() ? 'أصوات، كلمات، إملاء، وتمارين على مستوى الوحدة دي.' : 'Sounds, words, spelling and drills at this level.')}</p>
+    </a>
     <div class="unit-list">${rows}</div>`;
 }
 
@@ -1104,6 +1110,121 @@ async function renderListening(my) {
     else listen.i += 1;
     renderListening(routeToken);
   });
+}
+
+
+/* ============================== accents: British vs American ============================== */
+let accentsCache = null;
+const accState = { levelId: null, picks: {} };
+
+async function loadAccents() {
+  if (accentsCache) return accentsCache;
+  const r = await fetch('content/accents.json', { cache: 'no-cache' });
+  accentsCache = r.ok ? await r.json() : { levels: {} };
+  return accentsCache;
+}
+
+function ipaBox(label, ipa, cls) {
+  return `<div class="ipa ${cls}" dir="ltr"><span class="ipa-lbl">${esc(label)}</span><span class="ipa-txt">${esc(ipa)}</span></div>`;
+}
+
+function accSpeakBtn(text) {
+  if (!tts.hasRecording(text)) return '';
+  return `<button class="spk" data-say="${esc(text)}" title="${esc(isAr() ? 'اسمع التسجيل البريطاني' : 'Play the British recording')}" aria-label="play">🔊</button>`;
+}
+
+async function renderAccent(my, levelId) {
+  const v = view();
+  const data = await loadAccents();
+  if (my !== routeToken) return;
+  const lv = await loadLevel(levelId).catch(() => null);
+  if (my !== routeToken) return;
+  const m = (data.levels || {})[levelId];
+  if (!m) { v.innerHTML = `<div class="empty"><div class="big">🎧</div><p>${esc(isAr() ? 'مفيش محتوى لكنة للمستوى ده.' : 'No accent module for this level.')}</p><a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`; return; }
+  if (accState.levelId !== levelId) { accState.levelId = levelId; accState.picks = {}; }
+
+  const sounds = (m.sounds || []).map((s, i) => {
+    const ex = (s.examples || []).map(e => `<tr>
+        <td class="acc-w">${esc(e.w)}${accSpeakBtn(e.w)}</td>
+        <td class="ipa-txt" dir="ltr">${esc(e.br)}</td>
+        <td class="ipa-txt" dir="ltr">${esc(e.am)}</td></tr>`).join('');
+    const hasEx = (s.examples || []).length && String((s.examples[0] || {}).br || '').startsWith('/');
+    return `<div class="card" style="margin-bottom:12px">
+      <div class="gram-title" style="margin-bottom:8px"><span class="chip accent">${i + 1}</span><h3 style="margin:0">${esc(L(s.title))}</h3></div>
+      ${ipaBox('BrE', s.br.ipa, 'br')}${ipaBox('AmE', s.am.ipa, 'am')}
+      ${hasEx ? `<table class="acc-tbl"><thead><tr><th></th><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th></tr></thead><tbody>${ex}</tbody></table>` : ''}
+      <p class="small" style="margin:10px 0 0" dir="auto">${esc(L(s.note))}</p>
+      ${s.tip && L(s.tip) ? `<p class="tiny muted" style="margin:6px 0 0" dir="auto">${esc(L(s.tip))}</p>` : ''}
+    </div>`;
+  }).join('');
+
+  const vocab = (m.vocab || []).length ? `<div class="card" style="margin-bottom:12px">
+      <h3 style="margin:0 0 8px">${esc(isAr() ? 'كلمات مختلفة لنفس الحاجة' : 'Different words, same thing')}</h3>
+      <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'بالعربي' : 'Arabic')}</th></tr></thead>
+      <tbody>${(m.vocab || []).map(r => `<tr><td dir="ltr">${esc(r.br)}${accSpeakBtn(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table></div>` : '';
+
+  const spelling = (m.spelling || []).length ? `<div class="card" style="margin-bottom:12px">
+      <h3 style="margin:0 0 8px">${esc(isAr() ? 'الإملاء' : 'Spelling')}</h3>
+      ${(m.spelling || []).map(r => `<div class="sp-row"><div class="sp-pair" dir="ltr"><b>${esc(r.br)}</b><span class="muted"> → </span><b>${esc(r.am)}</b></div><div class="tiny muted" dir="auto">${esc(L(r.rule))}</div></div>`).join('')}</div>` : '';
+
+  const usage = (m.usage || []).length ? `<div class="card" style="margin-bottom:12px">
+      <h3 style="margin:0 0 8px">${esc(isAr() ? 'استخدام وذوق لغوي' : 'Usage and register')}</h3>
+      <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'المعنى' : 'Meaning')}</th></tr></thead>
+      <tbody>${(m.usage || []).map(r => `<tr><td dir="ltr">${esc(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table>
+      ${(m.usage || []).filter(r => L(r.note)).map(r => `<p class="tiny muted" dir="auto" style="margin:6px 0 0">${esc(L(r.note))}</p>`).join('')}</div>` : '';
+
+  const listen = (m.listen || []).length ? `<div class="card" style="margin-bottom:12px">
+      <h3 style="margin:0 0 8px">${esc(isAr() ? 'أمثلة للسمع' : 'Listening examples')}</h3>
+      ${(m.listen || []).map(r => `<div class="li-row">
+        <div class="li-en" dir="ltr">${esc(r.en)} ${accSpeakBtn(r.en)}</div>
+        <div class="ipa br" dir="ltr"><span class="ipa-lbl">BrE</span><span class="ipa-txt">${esc(r.brIpa)}</span></div>
+        <div class="ipa am" dir="ltr"><span class="ipa-lbl">AmE</span><span class="ipa-txt">${esc(r.amIpa)}</span></div>
+        <div class="tiny muted" dir="auto">${esc(L(r.note))}</div>
+        ${tts.hasRecording(r.en) ? '' : `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل الأمريكي لسه مش متاح — النطق مكتوب فقط' : 'American audio not available yet — text only')}</div>`}
+      </div>`).join('')}</div>` : '';
+
+  const drills = (m.drills || []).map((q, qi) => {
+    const pick = accState.picks[qi];
+    const opts = q.opts.map((o, oi) => {
+      let cls = 'opt';
+      if (pick) { cls += ' locked'; if (oi === q.a) cls += ' correct'; else if (oi === pick.pick) cls += ' wrong'; }
+      const latin = /^[A-Za-z0-9 \/\u0250-\u02FFˈˌː().,]+$/.test(o);
+      return `<button class="${cls}" data-aq="${qi}" data-ao="${oi}" ${pick ? 'disabled' : ''} dir="${latin ? 'ltr' : 'auto'}"><span class="key">${'ABCD'[oi]}</span><span class="otxt">${esc(o)}</span></button>`;
+    }).join('');
+    const ex = pick ? `<div class="explain ${pick.ok ? 'ok' : 'bad'}" dir="auto"><span class="tag">${pick.ok ? '✓ ' + esc(t('practice.correct')) : '✕ ' + esc(t('practice.wrong')) + ' — ' + esc(q.opts[q.a])}</span>${esc(L(q.exp))}</div>` : '';
+    return `<div class="qcard"><div class="qmeta"><span class="qnum num">${qi + 1} / ${(m.drills || []).length}</span></div>
+      <div class="qtext">${esc(L(q.q))}</div><div class="opts">${opts}</div>${ex}</div>`;
+  }).join('');
+
+  v.innerHTML = `
+    <a class="small muted" href="#/level/${esc(levelId)}">← ${esc(L((lv && lv.title) || { ar: levelId, en: levelId }))}</a>
+    <div class="page-head" style="margin-top:10px">
+      <div class="chip-row" style="margin-bottom:8px"><span class="chip accent">${esc((lv && lv.code) || levelId)}</span><span class="chip">${esc(isAr() ? 'بريطاني × أمريكي' : 'British × American')}</span></div>
+      <h1>${esc(L(m.title))}</h1>
+      <p>${esc(L(m.intro))}</p>
+    </div>
+    ${sounds}
+    ${vocab}
+    ${spelling}
+    ${usage}
+    ${listen}
+    <div class="card card-flat" style="margin-bottom:12px">
+      <div class="gram-title" style="margin-bottom:4px"><span class="chip accent">${esc(isAr() ? 'تمارين' : 'Drills')}</span><span class="chip num" id="accCount">${Object.keys(accState.picks).length} / ${(m.drills || []).length}</span></div>
+      <p class="tiny muted" style="margin:0">${esc(isAr() ? 'اختار الإجابة الصح. الغلط بيشرح لك الفرق.' : 'Choose the right answer. A wrong pick explains the difference.')}</p>
+    </div>
+    <div class="qwrap">${drills}</div>`;
+
+  $$('[data-say]').forEach(b => b.addEventListener('click', () => { tts.speak(b.dataset.say); }));
+  $$('[data-aq]').forEach(b => b.addEventListener('click', () => {
+    const qi = +b.dataset.aq, oi = +b.dataset.ao;
+    if (accState.picks[qi]) return;
+    const q = m.drills[qi];
+    accState.picks[qi] = { pick: oi, ok: oi === q.a };
+    store.addXp(oi === q.a ? 2 : 1);
+    store.touchStreak();
+    store.save();
+    renderAccent(routeToken, levelId);
+  }));
 }
 
 window.addEventListener('hashchange', route);
