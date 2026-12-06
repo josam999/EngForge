@@ -222,9 +222,9 @@ p{margin:0 0 10px}
 .lc-pct{font-size:12px;font-weight:800;color:var(--muted);min-width:34px;text-align:end}
 
 /* ---------- unit list ---------- */
-.unit-list{display:grid;gap:10px}
+.unit-list{display:grid;gap:10px;min-width:0}
 .unit-row{
-  display:flex;align-items:center;gap:12px;padding:13px 14px;
+  display:flex;align-items:center;gap:12px;padding:13px 14px;min-width:0;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
   transition:border-color .15s;
 }
@@ -235,8 +235,8 @@ p{margin:0 0 10px}
 }
 .unit-row.done .unit-num{background:var(--ok-soft);color:var(--ok)}
 .unit-main{min-width:0;flex:1}
-.unit-title{font-weight:700;font-size:15px;line-height:1.3}
-.unit-sub{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.unit-title{display:block;font-weight:700;font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+.unit-sub{display:block;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .unit-go{color:var(--muted);font-size:18px;flex:0 0 auto}
 .unit-row.done .unit-go{color:var(--ok)}
 
