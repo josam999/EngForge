@@ -1,11 +1,12 @@
 /* EngForge — app */
 import * as store from './store.js';
 import * as tts from './tts.js';
+import { listeningBank } from './listening.js';
 
 /* ============================== i18n ============================== */
 const STR = {
   ar: {
-    'nav.home': 'الرئيسية', 'nav.review': 'مراجعة', 'nav.test': 'تحديد المستوى', 'nav.settings': 'إعدادات',
+    'nav.home': 'الرئيسية', 'nav.listening': 'استماع', 'nav.review': 'مراجعة', 'nav.test': 'تحديد المستوى', 'nav.settings': 'إعدادات',
     'app.tagline': 'من صفر لـ C2، بالعربي خطوة بخطوة',
     'home.start': 'ابدأ من هنا', 'home.startDesc': 'مش عارف تبدأ منين؟ امتحان قصير (24 سؤال) يقولك مستواك ويحدد لك نقطة البداية.',
     'home.zero': 'أو ابدأ من الصفر', 'home.continue': 'كمّل من حيث وقفت', 'home.levels': 'المستويات',
@@ -44,7 +45,7 @@ const STR = {
     'x': ''
   },
   en: {
-    'nav.home': 'Home', 'nav.review': 'Review', 'nav.test': 'Placement', 'nav.settings': 'Settings',
+    'nav.home': 'Home', 'nav.listening': 'Listening', 'nav.review': 'Review', 'nav.test': 'Placement', 'nav.settings': 'Settings',
     'app.tagline': 'Zero to C2, step by step',
     'home.start': 'Start here', 'home.startDesc': 'Not sure where you stand? A short 24-question test sets your starting point.',
     'home.zero': 'Or start from zero', 'home.continue': 'Continue where you stopped', 'home.levels': 'Levels',
@@ -256,6 +257,7 @@ async function route() {
     else if (parts[0] === 'level' && parts[1]) { await renderLevel(my, parts[1]); }
     else if (parts[0] === 'unit' && parts[1] && parts[2]) { await renderUnit(my, parts[1], parts[2], parts[3] || 'situation'); }
     else if (parts[0] === 'test') { await renderTest(my); }
+    else if (parts[0] === 'listening') { await renderListening(my); }
     else if (parts[0] === 'review') { await renderReview(my); }
     else if (parts[0] === 'settings') { await renderSettings(my); }
     else { v.innerHTML = `<div class="empty"><div class="big">404</div><p>404</p><a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`; }
@@ -269,7 +271,7 @@ async function route() {
 }
 
 function setTab(name) {
-  const map = { '': 'home', level: 'home', unit: 'home', review: 'review', test: 'test', settings: 'settings' };
+  const map = { '': 'home', level: 'home', unit: 'home', listening: 'listening', review: 'review', test: 'test', settings: 'settings' };
   const active = map[name] || '';
   $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === active));
 }
@@ -967,6 +969,142 @@ document.addEventListener('click', (e) => {
   const link = e.target.closest('a[href^="#"]');
   if (link) { /* router handles via hashchange */ }
 });
+
+/* ============================== listening test ============================== */
+const listen = { bank: null, levelId: null, phase: 'pick', items: [], i: 0, picks: [], el: null, seed: 1 };
+
+function listenStop() {
+  if (listen.el) { try { listen.el.pause(); listen.el.currentTime = 0; } catch (e) {} listen.el = null; }
+}
+
+function listenPlay(path) {
+  if (!path) return;
+  listenStop();
+  try {
+    listen.el = new Audio(path);
+    const pr = listen.el.play();
+    if (pr && pr.catch) pr.catch(() => {});
+  } catch (e) {}
+}
+
+function listenShuffle(arr, seed) {
+  let x = (seed >>> 0) || 1;
+  const rnd = () => { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x / 4294967296; };
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+
+function listenStart(bank, levelId) {
+  const cur = bank.find(b => b.id === levelId) || bank[0];
+  listen.levelId = cur.id;
+  listen.seed = (Date.now() % 100000) + 1;
+  listen.items = listenShuffle(cur.items, listen.seed).slice(0, 10);
+  listen.i = 0;
+  listen.picks = [];
+  listen.phase = 'run';
+}
+
+async function renderListening(my) {
+  const v = view();
+  listenStop();
+  if (!listen.bank) {
+    v.innerHTML = `<div class="card"><p class="muted">${esc(isAr() ? 'بنجهز اختبار الاستماع…' : 'Preparing the listening test…')}</p></div>`;
+    const bank = await listeningBank();
+    if (my !== routeToken) return;
+    listen.bank = bank;
+  }
+  const bank = listen.bank || [];
+  if (!bank.length) {
+    v.innerHTML = `<div class="empty"><div class="big">🎧</div><p>${esc(isAr() ? 'مفيش جُمل مسجّلة كفاية لسه.' : 'Not enough recordings yet.')}</p>
+      <a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`;
+    return;
+  }
+  if (!listen.levelId || !bank.some(b => b.id === listen.levelId)) listen.levelId = bank[0].id;
+
+  if (listen.phase === 'pick') {
+    const chips = bank.map(b => `<button class="chip ${b.id === listen.levelId ? 'accent' : ''}" data-lv="${esc(b.id)}" style="cursor:pointer">${esc(b.code === '0' ? 'Starter' : b.code)} · ${esc(b.items.length)}</button>`).join(' ');
+    const cur = bank.find(b => b.id === listen.levelId) || bank[0];
+    v.innerHTML = `
+      <div class="card">
+        <h2>${esc(isAr() ? 'اختبار الاستماع' : 'Listening test')}</h2>
+        <p class="muted small">${esc(isAr()
+          ? 'بتسمع جملة أو كلمة من التسجيلات اللي في الكورس، وبعدين تختار معناها. مفيش جملة بتتكرر، والأسئلة بتزيد لوحدها لما مستويات جديدة تتسجل.'
+          : 'You hear a sentence or a word from the course recordings, then choose its meaning. No recording is used twice, and new levels appear on their own once they are recorded.')}</p>
+        <div class="gram-title" style="margin:14px 0 8px"><span class="chip">${esc(isAr() ? 'المستوى' : 'Level')}</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">${chips}</div>
+        <p class="tiny muted" style="margin:12px 0 0">${esc(isAr()
+          ? ('فيه ' + cur.items.length + ' أسئلة في المستوى ده، وهتلعب ' + Math.min(10, cur.items.length) + ' منها.')
+          : (cur.items.length + ' questions available here; you will play ' + Math.min(10, cur.items.length) + '.'))}</p>
+        <button class="btn btn-primary btn-block" data-start style="margin-top:14px">${esc(isAr() ? 'ابدأ الاختبار' : 'Start')}</button>
+      </div>`;
+    $$('[data-lv]').forEach(b => b.addEventListener('click', () => { listen.levelId = b.dataset.lv; renderListening(routeToken); }));
+    const st = $('[data-start]');
+    if (st) st.addEventListener('click', () => { listenStart(bank, listen.levelId); renderListening(routeToken); });
+    return;
+  }
+
+  if (listen.phase === 'done') {
+    const okN = listen.picks.filter(p => p && p.ok).length;
+    const tot = listen.items.length;
+    const pct = tot ? Math.round((okN / tot) * 100) : 0;
+    v.innerHTML = `
+      <div class="card">
+        <div class="gram-title" style="margin-bottom:6px"><span class="chip accent">${esc(isAr() ? 'النتيجة' : 'Result')}</span>
+          <span class="chip ${pct >= 70 ? 'ok' : ''} num">${okN} / ${tot}</span></div>
+        <h2>${esc(pct >= 70 ? (isAr() ? 'سمعك كويس' : 'Good ear') : (isAr() ? 'محتاج تسمع أكتر' : 'Keep listening'))}</h2>
+        <p class="muted small">${esc(isAr() ? ('جبت ' + pct + '٪ في مستوى ' + (bank.find(b => b.id === listen.levelId) || {}).code + '.') : (pct + '% at this level.'))}</p>
+        <button class="btn btn-primary btn-block" data-again style="margin-top:10px">${esc(isAr() ? 'جرّب تاني' : 'Try again')}</button>
+        <button class="btn btn-block" data-pick style="margin-top:8px">${esc(isAr() ? 'غيّر المستوى' : 'Change level')}</button>
+      </div>`;
+    const ag = $('[data-again]');
+    if (ag) ag.addEventListener('click', () => { listenStart(bank, listen.levelId); renderListening(routeToken); });
+    const pk = $('[data-pick]');
+    if (pk) pk.addEventListener('click', () => { listen.phase = 'pick'; renderListening(routeToken); });
+    return;
+  }
+
+  /* running: one question at a time */
+  const q = listen.items[listen.i];
+  const picked = listen.picks[listen.i];
+  const opts = q.opts.map((o, oi) => {
+    let cls = 'opt';
+    if (picked) { cls += ' locked'; if (oi === q.a) cls += ' correct'; else if (oi === picked.pick) cls += ' wrong'; }
+    return `<button class="${cls}" data-o="${oi}" ${picked ? 'disabled' : ''} dir="${q.optsEn ? 'ltr' : 'auto'}">
+      <span class="key">${'ABCD'[oi]}</span><span class="otxt">${esc(o)}</span></button>`;
+  }).join('');
+  v.innerHTML = `
+    <div class="card card-flat" style="margin-bottom:12px">
+      <div class="gram-title" style="margin-bottom:4px"><span class="chip accent">${esc(isAr() ? 'استماع' : 'Listening')}</span>
+        <span class="chip num">${listen.i + 1} / ${listen.items.length}</span></div>
+      <p class="tiny muted" style="margin:0">${esc(L(q.q))}</p>
+    </div>
+    <div class="qcard">
+      <button class="btn btn-primary btn-block" data-play>🔊 ${esc(isAr() ? 'اسمع' : 'Play')}</button>
+      <div class="opts" style="margin-top:12px">${opts}</div>
+      <div id="lexp">${picked ? `<div class="explain ${picked.ok ? 'ok' : 'bad'}" dir="auto"><span class="tag">${picked.ok ? '✓ ' + esc(t('practice.correct')) : '✕ ' + esc(t('practice.wrong')) + ' — ' + esc(q.opts[q.a])}</span>${esc(L(q.exp))}</div>` : ''}</div>
+      <div id="lnext">${picked ? `<button class="btn btn-primary btn-block" data-next style="margin-top:12px">${esc(listen.i >= listen.items.length - 1 ? (isAr() ? 'النتيجة' : 'See score') : (isAr() ? 'السؤال اللي بعده' : 'Next question'))}</button>` : ''}</div>
+    </div>`;
+  listenPlay(q.path);
+  const pb = $('[data-play]');
+  if (pb) pb.addEventListener('click', () => listenPlay(q.path));
+  $$('[data-o]').forEach(b => b.addEventListener('click', () => {
+    if (listen.picks[listen.i]) return;
+    const oi = +b.dataset.o;
+    const ok = oi === q.a;
+    listen.picks[listen.i] = { pick: oi, ok };
+    store.addXp(ok ? 2 : 1);
+    store.touchStreak();
+    store.save();
+    renderListening(routeToken);
+  }));
+  const nx = $('[data-next]');
+  if (nx) nx.addEventListener('click', () => {
+    if (listen.i >= listen.items.length - 1) listen.phase = 'done';
+    else listen.i += 1;
+    renderListening(routeToken);
+  });
+}
 
 window.addEventListener('hashchange', route);
 
