@@ -1,35 +1,885 @@
 {
-  "version": 1,
-  "questions": [
-    ["___ am from Egypt.", ["I", "You", "He", "She"], 0, "مع am بنستخدم I.", "am goes with I.", "starter"],
-    ["This is ___ apple.", ["a", "an", "the", "two"], 1, "apple بتبدأ بصوت متحرك: an.", "apple takes an.", "starter"],
-    ["What time ___ it?", ["is", "are", "am", "be"], 0, "it معاها is.", "it takes is.", "starter"],
-    ["___ are students.", ["I", "He", "We", "She"], 2, "are مع we / they / you.", "are goes with we.", "starter"],
-
-    ["She ___ to work every day.", ["go", "goes", "going", "gone"], 1, "she + الفعل + s.", "she + verb-s.", "a1"],
-    ["___ the flight leave at ten?", ["Do", "Does", "Is", "Are"], 1, "the flight = it، فالسؤال بـ does.", "it takes does.", "a1"],
-    ["I would like ___ water, please.", ["any", "some", "a", "many"], 1, "الطلب المؤدب: some.", "Offers and requests: some.", "a1"],
-    ["You ___ rest today. You look tired.", ["should", "should to", "are should", "do should"], 0, "النصيحة: should + فعل.", "Advice: should + base.", "a1"],
-
-    ["I ___ ten flats last week.", ["visit", "visited", "visiting", "visits"], 1, "last week = ماضي بسيط.", "last week = past simple.", "a2"],
-    ["While I ___ for the bus, it started to rain.", ["wait", "waited", "was waiting", "am waiting"], 2, "بعد while ماضي مستمر.", "while + past continuous.", "a2"],
-    ["First class is the ___ comfortable option.", ["more", "most", "much", "many"], 1, "التفضيل: the most comfortable.", "Superlative: the most.", "a2"],
-    ["I ___ going to study Power BI next month.", ["am", "is", "are", "do"], 0, "I am going to.", "I am going to.", "a2"],
-
-    ["The air conditioning ___ worked since last night.", ["hasn't", "didn't", "don't", "isn't"], 0, "since = مضارع تام.", "since = present perfect.", "b1"],
-    ["If the weather ___ good, we will go to Dahab.", ["is", "will be", "was", "be"], 0, "بعد if مضارع بسيط.", "After if: present simple.", "b1"],
-    ["If I ___ more time, I would check everything.", ["have", "had", "will have", "having"], 1, "شرط تاني: if + ماضي بسيط.", "Second conditional: past simple.", "b1"],
-    ["The order ___ placed three weeks ago.", ["was", "were", "is", "has"], 0, "ماضي مجهول: was placed.", "Past passive: was placed.", "b1"],
-
-    ["If we had known, we ___ asked earlier.", ["would have", "would", "had", "will have"], 0, "شرط تالت: would have + تصريف تالت.", "Third conditional.", "b2"],
-    ["I ___ been using SQL for four years.", ["have", "has", "am", "was"], 0, "I have been + ing.", "I have been.", "b2"],
-    ["Most people ___ work from home say they are more productive.", ["which", "who", "where", "whose"], 1, "who للناس.", "who for people.", "b2"],
-    ["It ___ be a system error. I am not sure.", ["must", "may", "can't", "should"], 1, "مش متأكد: may.", "Not sure: may.", "b2"],
-
-    ["Rarely ___ we seen such a strong quarter.", ["have", "has", "did", "do"], 0, "القلب بعد rarely: have we seen.", "Inversion: have we seen.", "c1"],
-    ["It is recommended that the budget ___ increased.", ["be", "is", "will be", "was"], 0, "subjunctive بعد recommend that.", "Subjunctive: be.", "c1"],
-
-    ["Never ___ we seen such results.", ["had", "have", "did", "has"], 0, "القلب بعد never: had we seen.", "Inversion: had we seen.", "c2"],
-    ["By Friday, they ___ finished the report.", ["will have", "will", "have", "would have"], 0, "مستقبل تام: will have + تصريف تالت.", "Future perfect.", "c2"]
-  ]
+"version": 2,
+"areas": [
+{
+"id": "tenses_present",
+"ar": "المضارع البسيط والمستمر",
+"en": "Present simple and continuous",
+"links": [
+{
+"level": "a1",
+"unit": "a1-u1",
+"title": "Present simple and do / does questions"
+},
+{
+"level": "a1",
+"unit": "a1-u5",
+"title": "Present simple vs present continuous"
+},
+{
+"level": "a1",
+"unit": "a1-u7",
+"title": "Present simple questions, and how much / how many"
+}
+]
+},
+{
+"id": "tenses_past",
+"ar": "الماضي البسيط والمستمر",
+"en": "Past simple and continuous",
+"links": [
+{
+"level": "a1",
+"unit": "a1-u10",
+"title": "The past simple with regular verbs"
+},
+{
+"level": "a2",
+"unit": "a2-u1",
+"title": "Past simple: -ed and irregular verbs"
+},
+{
+"level": "a2",
+"unit": "a2-u2",
+"title": "Past continuous with while and when"
+}
+]
+},
+{
+"id": "perfect",
+"ar": "المضارع التام",
+"en": "Present perfect",
+"links": [
+{
+"level": "b1",
+"unit": "b1-u1",
+"title": "Present perfect vs past simple"
+},
+{
+"level": "b1",
+"unit": "b1-u8",
+"title": "Present perfect with just, already, yet, never"
+},
+{
+"level": "b2",
+"unit": "b2-u2",
+"title": "Present perfect continuous and work passives"
+}
+]
+},
+{
+"id": "conditionals",
+"ar": "الجمل الشرطية",
+"en": "Conditionals",
+"links": [
+{
+"level": "b1",
+"unit": "b1-u2",
+"title": "First conditional"
+},
+{
+"level": "b1",
+"unit": "b1-u3",
+"title": "Second conditional and polite requests"
+},
+{
+"level": "b1",
+"unit": "b1-u9",
+"title": "First and second conditionals"
+}
+]
+},
+{
+"id": "passive",
+"ar": "المبني للمجهول",
+"en": "The passive",
+"links": [
+{
+"level": "b1",
+"unit": "b1-u4",
+"title": "The passive and formal email"
+},
+{
+"level": "b1",
+"unit": "b1-u7",
+"title": "The passive voice"
+},
+{
+"level": "b2",
+"unit": "b2-u2",
+"title": "Present perfect continuous and work passives"
+}
+]
+},
+{
+"id": "relative",
+"ar": "جمل الوصل",
+"en": "Relative clauses",
+"links": [
+{
+"level": "b1",
+"unit": "b1-u6",
+"title": "Reported speech and relative clauses"
+},
+{
+"level": "b2",
+"unit": "b2-u3",
+"title": "Concession and relative clauses"
+},
+{
+"level": "b2",
+"unit": "b2-u7",
+"title": "Non-defining relative clauses"
+}
+]
+},
+{
+"id": "articles",
+"ar": "a / an / the",
+"en": "Articles",
+"links": [
+{
+"level": "starter",
+"unit": "starter-u4",
+"title": "a / an, this / that, there is / there are"
+},
+{
+"level": "a1",
+"unit": "a1-u9",
+"title": "a, an, the, and countable nouns"
+}
+]
+},
+{
+"id": "prepositions",
+"ar": "حروف الجر",
+"en": "Prepositions",
+"links": [
+{
+"level": "starter",
+"unit": "starter-u8",
+"title": "it is + weather, and prepositions with days"
+},
+{
+"level": "a1",
+"unit": "a1-u4",
+"title": "Imperatives and prepositions of place"
+},
+{
+"level": "a1",
+"unit": "a1-u8",
+"title": "Imperatives and prepositions of movement"
+}
+]
+},
+{
+"id": "word_order",
+"ar": "ترتيب الكلمات والقلب",
+"en": "Word order and inversion",
+"links": [
+{
+"level": "c1",
+"unit": "c1-u1",
+"title": "Inversion and cleft sentences for emphasis"
+},
+{
+"level": "c1",
+"unit": "c1-u2",
+"title": "Formal conditionals with inversion"
+},
+{
+"level": "c1",
+"unit": "c1-u7",
+"title": "Inversion after negative adverbials"
+}
+]
+},
+{
+"id": "vocab",
+"ar": "الكلمات في السياق",
+"en": "Vocabulary in context",
+"links": [
+{
+"href": "#/review",
+"title": "بطاقات الكلمات",
+"titleEn": "Word review"
+}
+]
+},
+{
+"id": "reading",
+"ar": "القراءة",
+"en": "Reading",
+"links": [
+{
+"href": "#/level/{level}",
+"title": "وحدات المستوى (فيها قراءة)",
+"titleEn": "Level units (with reading)"
+}
+]
+},
+{
+"id": "listening",
+"ar": "الاستماع",
+"en": "Listening",
+"links": [
+{
+"href": "#/listening",
+"title": "اختبار الاستماع",
+"titleEn": "Listening test"
+}
+]
+},
+{
+"id": "register",
+"ar": "الأسلوب الرسمي والتهذيب",
+"en": "Register and politeness",
+"links": [
+{
+"level": "b1",
+"unit": "b1-u4",
+"title": "The passive and formal email"
+},
+{
+"level": "b2",
+"unit": "b2-u1",
+"title": "Third conditional and hedging"
+},
+{
+"level": "b2",
+"unit": "b2-u4",
+"title": "Nominalisation and the passive"
+}
+]
+}
+],
+"questions": [
+{
+"area": "tenses_present",
+"level": "a1",
+"q": "She ___ to work every day.",
+"opts": [
+"go",
+"goes",
+"going",
+"gone"
+],
+"a": 1,
+"exp": {
+"ar": "she معاها الفعل + s.",
+"en": "she + verb-s."
+}
+},
+{
+"area": "tenses_present",
+"level": "a1",
+"q": "Look! The bus ___.",
+"opts": [
+"comes",
+"is coming",
+"come",
+"came"
+],
+"a": 1,
+"exp": {
+"ar": "Look! لحظة دلوقتي = مضارع مستمر.",
+"en": "Look! = present continuous."
+}
+},
+{
+"area": "tenses_present",
+"level": "a1",
+"q": "___ he play tennis on Fridays?",
+"opts": [
+"Do",
+"Does",
+"Is",
+"Are"
+],
+"a": 1,
+"exp": {
+"ar": "he = does في السؤال.",
+"en": "he takes does."
+}
+},
+{
+"area": "tenses_past",
+"level": "a2",
+"q": "I ___ ten flats last week.",
+"opts": [
+"visit",
+"visited",
+"visiting",
+"visits"
+],
+"a": 1,
+"exp": {
+"ar": "last week = ماضي بسيط.",
+"en": "last week = past simple."
+}
+},
+{
+"area": "tenses_past",
+"level": "a2",
+"q": "While I ___ for the bus, it started to rain.",
+"opts": [
+"wait",
+"waited",
+"was waiting",
+"am waiting"
+],
+"a": 2,
+"exp": {
+"ar": "بعد while فعل مستمر في الماضي.",
+"en": "while + past continuous."
+}
+},
+{
+"area": "tenses_past",
+"level": "a2",
+"q": "They ___ to Alexandria three days ago.",
+"opts": [
+"go",
+"went",
+"gone",
+"going"
+],
+"a": 1,
+"exp": {
+"ar": "three days ago = ماضي بسيط.",
+"en": "ago = past simple."
+}
+},
+{
+"area": "perfect",
+"level": "b1",
+"q": "The air conditioning ___ worked since last night.",
+"opts": [
+"hasn't",
+"didn't",
+"don't",
+"isn't"
+],
+"a": 0,
+"exp": {
+"ar": "since = مضارع تام.",
+"en": "since = present perfect."
+}
+},
+{
+"area": "perfect",
+"level": "b1",
+"q": "I ___ just finished the report.",
+"opts": [
+"have",
+"has",
+"am",
+"did"
+],
+"a": 0,
+"exp": {
+"ar": "I have just + تصريف تالت.",
+"en": "I have just + past participle."
+}
+},
+{
+"area": "perfect",
+"level": "b1",
+"q": "He ___ in Cairo for six years now.",
+"opts": [
+"lives",
+"is living",
+"has lived",
+"lived"
+],
+"a": 2,
+"exp": {
+"ar": "for + مدة مع المضارع التام.",
+"en": "for + length of time takes the present perfect."
+}
+},
+{
+"area": "conditionals",
+"level": "b1",
+"q": "If the weather ___ good, we will go to Dahab.",
+"opts": [
+"is",
+"will be",
+"was",
+"be"
+],
+"a": 0,
+"exp": {
+"ar": "بعد if مضارع بسيط مش will.",
+"en": "After if: present simple, not will."
+}
+},
+{
+"area": "conditionals",
+"level": "b1",
+"q": "If I ___ more time, I would check everything.",
+"opts": [
+"have",
+"had",
+"will have",
+"having"
+],
+"a": 1,
+"exp": {
+"ar": "شرط تاني: if + ماضي بسيط.",
+"en": "Second conditional: if + past simple."
+}
+},
+{
+"area": "conditionals",
+"level": "b2",
+"q": "If we had known, we ___ asked earlier.",
+"opts": [
+"would have",
+"would",
+"had",
+"will have"
+],
+"a": 0,
+"exp": {
+"ar": "شرط تالت: would have + تصريف تالت.",
+"en": "Third conditional: would have + past participle."
+}
+},
+{
+"area": "passive",
+"level": "b1",
+"q": "The order ___ placed three weeks ago.",
+"opts": [
+"was",
+"were",
+"is",
+"has"
+],
+"a": 0,
+"exp": {
+"ar": "the order مفرد + ماضي مجهول.",
+"en": "Singular subject, past passive: was placed."
+}
+},
+{
+"area": "passive",
+"level": "b1",
+"q": "The report ___ by the manager tomorrow.",
+"opts": [
+"will check",
+"will be checked",
+"is checking",
+"checks"
+],
+"a": 1,
+"exp": {
+"ar": "المستقبل المجهول: will be + تصريف تالت.",
+"en": "Future passive: will be + past participle."
+}
+},
+{
+"area": "passive",
+"level": "b2",
+"q": "The data ___ every week.",
+"opts": [
+"reviews",
+"is reviewed",
+"reviewing",
+"review"
+],
+"a": 1,
+"exp": {
+"ar": "data + مضارع مجهول.",
+"en": "Present passive: is reviewed."
+}
+},
+{
+"area": "relative",
+"level": "b1",
+"q": "The book ___ I bought yesterday is excellent.",
+"opts": [
+"who",
+"which",
+"whose",
+"where"
+],
+"a": 1,
+"exp": {
+"ar": "للأشياء بنستخدم which.",
+"en": "which for things."
+}
+},
+{
+"area": "relative",
+"level": "b1",
+"q": "The man ___ called you is my uncle.",
+"opts": [
+"which",
+"who",
+"whose",
+"where"
+],
+"a": 1,
+"exp": {
+"ar": "للأشخاص who.",
+"en": "who for people."
+}
+},
+{
+"area": "relative",
+"level": "b2",
+"q": "My manager, ___ office is on the fifth floor, is in a meeting.",
+"opts": [
+"who",
+"which",
+"whose",
+"that"
+],
+"a": 2,
+"exp": {
+"ar": "الملكية: whose.",
+"en": "Possession: whose."
+}
+},
+{
+"area": "articles",
+"level": "starter",
+"q": "This is ___ apple.",
+"opts": [
+"a",
+"an",
+"the",
+"two"
+],
+"a": 1,
+"exp": {
+"ar": "apple بتبدأ بصوت متحرك: an.",
+"en": "apple starts with a vowel sound: an."
+}
+},
+{
+"area": "articles",
+"level": "a1",
+"q": "I bought ___ umbrella and ___ hat.",
+"opts": [
+"a / an",
+"an / a",
+"the / the",
+"a / a"
+],
+"a": 1,
+"exp": {
+"ar": "umbrella بمتحرك و hat بساكن.",
+"en": "an umbrella, a hat."
+}
+},
+{
+"area": "articles",
+"level": "a1",
+"q": "___ Nile is the longest river in Africa.",
+"opts": [
+"A",
+"An",
+"The",
+"—"
+],
+"a": 2,
+"exp": {
+"ar": "أسماء الأنهار بـ the.",
+"en": "Rivers take the."
+}
+},
+{
+"area": "prepositions",
+"level": "starter",
+"q": "The keys are ___ the table.",
+"opts": [
+"in",
+"on",
+"at",
+"of"
+],
+"a": 1,
+"exp": {
+"ar": "فوق السطح = on.",
+"en": "On a surface: on."
+}
+},
+{
+"area": "prepositions",
+"level": "a2",
+"q": "We arrived ___ Cairo at six.",
+"opts": [
+"to",
+"in",
+"at",
+"on"
+],
+"a": 1,
+"exp": {
+"ar": "arrive in + مدينة.",
+"en": "arrive in + city."
+}
+},
+{
+"area": "prepositions",
+"level": "b1",
+"q": "I'm good ___ solving problems.",
+"opts": [
+"in",
+"at",
+"on",
+"for"
+],
+"a": 1,
+"exp": {
+"ar": "good at + ing.",
+"en": "good at + -ing."
+}
+},
+{
+"area": "word_order",
+"level": "a1",
+"q": "Which question is correct?",
+"opts": [
+"Where you are going?",
+"Where are you going?",
+"Where going you are?",
+"You are going where?"
+],
+"a": 1,
+"exp": {
+"ar": "السؤال: أداة الاستفهام + الفعل المساعد + الفاعل.",
+"en": "Question order: wh-word + auxiliary + subject."
+}
+},
+{
+"area": "word_order",
+"level": "a2",
+"q": "Which sentence is correct?",
+"opts": [
+"She always is late.",
+"She is always late.",
+"Always she is late.",
+"She is late always."
+],
+"a": 1,
+"exp": {
+"ar": "ظرف التكرار بعد is.",
+"en": "Frequency adverb goes after be."
+}
+},
+{
+"area": "word_order",
+"level": "c1",
+"q": "Never ___ such a mess.",
+"opts": [
+"I have seen",
+"have I seen",
+"I saw",
+"did I saw"
+],
+"a": 1,
+"exp": {
+"ar": "بعد Never بنقلب الفعل المساعد.",
+"en": "After never: inversion."
+}
+},
+{
+"area": "vocab",
+"level": "a2",
+"q": "She was ___ about the result.",
+"opts": [
+"delighted",
+"delighting",
+"delight",
+"delights"
+],
+"a": 0,
+"exp": {
+"ar": "delighted = مبسوط جدًا.",
+"en": "delighted = very pleased."
+}
+},
+{
+"area": "vocab",
+"level": "b1",
+"q": "I need to ___ a complaint about the noise.",
+"opts": [
+"make",
+"do",
+"take",
+"give"
+],
+"a": 0,
+"exp": {
+"ar": "make a complaint = تعبير ثابت.",
+"en": "make a complaint."
+}
+},
+{
+"area": "vocab",
+"level": "b2",
+"q": "The company had to ___ 20 staff last month.",
+"opts": [
+"lay off",
+"lay on",
+"lay out",
+"lay by"
+],
+"a": 0,
+"exp": {
+"ar": "lay off = يسّرح من الشغل.",
+"en": "lay off = make redundant."
+}
+},
+{
+"area": "reading",
+"level": "a2",
+"q": "Read: \"The office wifi is down until Thursday. Staff can use the meeting room on the second floor, which has its own connection.\" What can staff do before Thursday?",
+"opts": [
+"Work from the meeting room",
+"Use the office wifi",
+"Go home early",
+"Call the provider"
+],
+"a": 0,
+"exp": {
+"ar": "الغرفة فيها اتصال خاص.",
+"en": "The meeting room has its own connection."
+}
+},
+{
+"area": "reading",
+"level": "b1",
+"q": "Read: \"Omar books a flight for 7 a.m. The airline emails him at 10 p.m. to move it to 9 a.m. He changes his airport taxi to 6:30 a.m.\" Why does Omar change his taxi?",
+"opts": [
+"Because the flight is later",
+"Because the airport closed",
+"Because he missed the flight",
+"Because the taxi was late"
+],
+"a": 0,
+"exp": {
+"ar": "الرحلة اتأخرت ساعتين.",
+"en": "The flight moved two hours later."
+}
+},
+{
+"area": "reading",
+"level": "c1",
+"q": "Read: \"The report says sales rose 4% in June, but the writer warns that the rise came from one large order and may not continue.\" What worries the writer?",
+"opts": [
+"That the rise may not last",
+"That sales fell in June",
+"That the order was small",
+"That June was a short month"
+],
+"a": 0,
+"exp": {
+"ar": "التحذير إن الزيادة مش مستمرة.",
+"en": "The warning is that the rise may not continue."
+}
+},
+{
+"area": "register",
+"level": "b1",
+"q": "In a formal email, which opening is best?",
+"opts": [
+"Hey,",
+"Dear Sir or Madam,",
+"Hiya,",
+"Yo,"
+],
+"a": 1,
+"exp": {
+"ar": "الافتتاح الرسمي: Dear Sir or Madam.",
+"en": "Formal opening: Dear Sir or Madam."
+}
+},
+{
+"area": "register",
+"level": "c1",
+"q": "Which is the most formal way to ask for a refund?",
+"opts": [
+"Give me my money back.",
+"I want a refund now.",
+"I would be grateful for a refund.",
+"Refund, please."
+],
+"a": 2,
+"exp": {
+"ar": "التهذيب الرسمي: I would be grateful.",
+"en": "Most formal: I would be grateful."
+}
+},
+{
+"area": "register",
+"level": "c2",
+"q": "Which sentence is the most diplomatic?",
+"opts": [
+"You are wrong.",
+"That is not correct.",
+"I am afraid I see it differently.",
+"You do not know what you are talking about."
+],
+"a": 2,
+"exp": {
+"ar": "الدبلوماسية: I am afraid I see it differently.",
+"en": "Diplomatic hedge."
+}
+},
+{
+"area": "listening",
+"level": "a2",
+"q": "اسمع الجملة واختار معناها.",
+"audio": "How was your flat hunt last month?",
+"opts": [
+"البحث عن الشقة كان إيه الشهر اللي فات؟",
+"أهلاً! أنا سارة.",
+"مساء الخير. أقدر أساعدك؟",
+"صباح الخير يا جماعة."
+],
+"a": 0,
+"exp": {
+"ar": "اللي سمعته: البحث عن الشقة كان إيه الشهر اللي فات؟",
+"en": "You heard: البحث عن الشقة كان إيه الشهر اللي فات؟"
+}
+},
+{
+"area": "listening",
+"level": "b1",
+"q": "اسمع الجملة واختار معناها.",
+"audio": "Good evening. I have a problem with my room.",
+"opts": [
+"مساء الخير. عندي مشكلة في أوضتي.",
+"أنا من مصر. وانتي؟",
+"شكراً. ده بخمسين جنيه.",
+"بتهجى اسمك إزاي؟"
+],
+"a": 0,
+"exp": {
+"ar": "اللي سمعته: مساء الخير. عندي مشكلة في أوضتي.",
+"en": "You heard: مساء الخير. عندي مشكلة في أوضتي."
+}
+},
+{
+"area": "listening",
+"level": "b2",
+"q": "اسمع الجملة واختار معناها.",
+"audio": "Our price is 40,000 pounds for the year.",
+"opts": [
+"سعرنا 40 ألف جنيه في السنة.",
+"أيوه. أشوفك بعدين!",
+"حلوة. ده إيه؟",
+"دي سارة. هي طالبة."
+],
+"a": 0,
+"exp": {
+"ar": "اللي سمعته: سعرنا 40 ألف جنيه في السنة.",
+"en": "You heard: سعرنا 40 ألف جنيه في السنة."
+}
+}
+]
 }
