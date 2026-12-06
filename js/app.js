@@ -893,7 +893,7 @@ async function renderSettings(my) {
         <div class="seg"><button data-tr="1" class="${s.settings.translations ? 'on' : ''}">${isAr() ? 'شغال' : 'On'}</button><button data-tr="0" class="${!s.settings.translations ? 'on' : ''}">${isAr() ? 'مقفول' : 'Off'}</button></div>
       </div>
       <div class="setting-row">
-        <div class="sr-main"><div class="sr-title">${esc(t('settings.voice'))}</div><div class="sr-sub">${esc(isAr() ? 'تسجيلات جاهزة (Alice). مفيش صوت آلي.' : 'Ready-made recordings (Alice). No device voice.')}</div></div>
+        <div class="sr-main"><div class="sr-title">${esc(t('settings.voice'))}</div><div class="sr-sub">${esc(isAr() ? 'تسجيلات جاهزة بصوت الكورس. مفيش صوت آلي.' : 'Ready-made course recordings. No device voice.')}</div></div>
       </div>
       <div class="setting-row">
         <div class="sr-main"><div class="sr-title">${esc(t('settings.rate'))}</div><div class="sr-sub"><span id="rateVal">${(s.settings.rate || 0.9).toFixed(1)}</span>×</div></div>
@@ -1145,7 +1145,7 @@ function ipaBox(label, ipa, cls) {
 
 function accSpeakBtn(text) {
   if (!tts.hasRecording(text)) return '';
-  return `<button class="spk" data-say="${esc(text)}" title="${esc(isAr() ? 'اسمع التسجيل البريطاني' : 'Play the British recording')}" aria-label="play">🔊</button>`;
+  return `<button class="spk" data-say="${esc(text)}" title="${esc(isAr() ? 'اسمع التسجيل (صوت الكورس الأمريكي)' : 'Play the recording (American course voice)')}" aria-label="play">🔊</button>`;
 }
 
 async function renderAccent(my, levelId) {
@@ -1198,8 +1198,8 @@ async function renderAccent(my, levelId) {
         <div class="ipa am" dir="ltr"><span class="ipa-lbl">AmE</span><span class="ipa-txt">${esc(r.amIpa)}</span></div>
         <div class="tiny muted" dir="auto">${esc(L(r.note))}</div>
         ${tts.hasRecording(r.en)
-          ? `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل ده بريطاني — الصوت الأمريكي لسه مش متاح' : 'Recording is British — American audio not available yet')}</div>`
-          : `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل الأمريكي لسه مش متاح — النطق مكتوب فقط' : 'American audio not available yet — text only')}</div>`}
+          ? `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل بصوت الكورس الأمريكي — النسخة البريطانية مكتوبة فقط' : 'Recording is the American course voice — British audio is text only')}</div>`
+          : `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل لسه مش متاح — النطق مكتوب فقط' : 'Recording not available yet — text only')}</div>`}
       </div>`).join('')}</div>` : '';
 
   const drills = (m.drills || []).map((q, qi) => {
