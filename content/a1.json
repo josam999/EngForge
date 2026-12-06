@@ -1,415 +1,2564 @@
 {
-  "id": "a1",
-  "code": "A1",
-  "title": { "ar": "المبتدئ", "en": "Beginner" },
-  "desc": { "ar": "ست مواقف من الحياة اليومية: المطار، المطعم، السوق، الشارع، أول يوم شغل، والدكتور. مع كل موقف قاعدة جديدة وأسئلة عليها.", "en": "Six everyday situations, each with a grammar point and practice." },
-  "units": [
+ "id": "a1",
+ "code": "A1",
+ "title": {
+  "ar": "المبتدئ",
+  "en": "Beginner"
+ },
+ "desc": {
+  "ar": "ست مواقف من الحياة اليومية: المطار، المطعم، السوق، الشارع، أول يوم شغل، والدكتور. مع كل موقف قاعدة جديدة وأسئلة عليها.",
+  "en": "Six everyday situations, each with a grammar point and practice."
+ },
+ "units": [
+  {
+   "id": "a1-u1",
+   "title": {
+    "ar": "في المطار",
+    "en": "At the airport"
+   },
+   "sub": {
+    "ar": "تسافر وتسأل عن الطيارة والبوابة",
+    "en": "Flying out: check-in, bags and gates"
+   },
+   "situation": {
+    "ar": "عمر مسافر من القاهرة لإسطنبول. واقف عند كاونتر الشيك إن، معاه شنطة واحدة، وبيسأل عن ميعاد الطيارة والبوابة.",
+    "en": "Omar is flying from Cairo to Istanbul. He is at the check-in counter with one bag, asking about the flight time and the gate."
+   },
+   "dialogue": [
+    [
+     "Agent",
+     "Good morning. Where are you flying to today?",
+     "صباح الخير. حضرتك مسافر فين النهارده؟"
+    ],
+    [
+     "Omar",
+     "I am flying to Istanbul.",
+     "مسافر إسطنبول."
+    ],
+    [
+     "Agent",
+     "May I see your passport, please?",
+     "ممكن أشوف جواز السفر لو سمحت؟"
+    ],
+    [
+     "Omar",
+     "Here you are. Do I need to show my boarding pass?",
+     "اتفضل. محتاج أوري بطاقة الصعود؟"
+    ],
+    [
+     "Agent",
+     "Yes. Do you have any bags to check in?",
+     "أيوه. عندك شنط هتتشحن؟"
+    ],
+    [
+     "Omar",
+     "One bag, please. What time does the flight leave?",
+     "شنطة واحدة لو سمحت. الطيارة بتقوم الساعة كام؟"
+    ],
+    [
+     "Agent",
+     "It leaves at ten fifteen. The gate is B12.",
+     "بتقوم الساعة عشرة وربع. البوابة B12."
+    ]
+   ],
+   "vocab": [
+    [
+     "passport",
+     "جواز سفر",
+     "n",
+     "May I see your passport?"
+    ],
+    [
+     "boarding pass",
+     "بطاقة الصعود",
+     "n",
+     "Show your boarding pass at the gate."
+    ],
+    [
+     "flight",
+     "رحلة جوية",
+     "n",
+     "The flight leaves at ten."
+    ],
+    [
+     "gate",
+     "بوابة",
+     "n",
+     "The gate is B12."
+    ],
+    [
+     "luggage",
+     "شنط / أمتعة",
+     "n",
+     "I have one bag of luggage."
+    ],
+    [
+     "check in",
+     "يسجل ويشحن الشنط",
+     "v",
+     "I check in online."
+    ],
+    [
+     "leave",
+     "يغادر / يقوم",
+     "v",
+     "The flight leaves at ten."
+    ],
+    [
+     "arrive",
+     "يوصل",
+     "v",
+     "We arrive in Istanbul at one."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع البسيط وأسئلة do / does",
+     "en": "Present simple and do / does questions"
+    },
+    "ar": "المضارع البسيط بنستخدمه للحقائق والمواعيد المتكررة:\nThe flight leaves at ten. — الطيارة بتقوم الساعة عشرة.\nمع he / she / it بنزود s على الفعل: leaves, arrives, flies.\nالسؤال: بنحط Do أو Does في الأول والفعل يرجع من غير s:\nDo you have a bag? — Yes, I do.\nDoes the flight leave at ten? — Yes, it does.\nالنفي: I don't have a bag. / She doesn't have a bag.\nبعد may و can الفعل بيجي من غير to: May I see your passport?",
+    "en": "Present simple for facts and schedules. Add s with he/she/it. Questions with do/does + base verb. Negatives: don't / doesn't.",
+    "table": [
+     [
+      "الجملة",
+      "السؤال",
+      "النفي"
+     ],
+     [
+      "The flight leaves at ten.",
+      "Does the flight leave at ten?",
+      "The flight doesn't leave at ten."
+     ],
+     [
+      "You have a bag.",
+      "Do you have a bag?",
+      "You don't have a bag."
+     ],
+     [
+      "He flies to Istanbul.",
+      "Does he fly to Istanbul?",
+      "He doesn't fly to Istanbul."
+     ]
+    ],
+    "examples": [
+     [
+      "What time does the flight leave?",
+      "الطيارة بتقوم الساعة كام؟"
+     ],
+     [
+      "Do you have any bags to check in?",
+      "عندك شنط هتتشحن؟"
+     ],
+     [
+      "The gate is B12 and it opens at nine.",
+      "البوابة B12 وبتفتح الساعة تسعة."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "أول ما تدخل does الفعل بيرجع لأصله: Does he fly؟ مش Does he flies.",
+      "en": "After does, the verb loses its s: Does he fly?"
+     }
+    ]
+   },
+   "questions": [
+    [
+     "Where ___ you flying to?",
+     [
+      "is",
+      "are",
+      "do",
+      "does"
+     ],
+     1,
+     "مع you بنستخدم are في المضارع المستمر.",
+     "you + are in the present continuous."
+    ],
+    [
+     "___ the flight leave at ten?",
+     [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+     ],
+     1,
+     "الطيارة = it، فالسؤال بـ Does.",
+     "The flight is it, so Does."
+    ],
+    [
+     "I ___ any bags.",
+     [
+      "don't have",
+      "doesn't have",
+      "not have",
+      "haven't got"
+     ],
+     0,
+     "مع I بنستخدم don't.",
+     "I takes don't."
+    ],
+    [
+     "She ___ to Istanbul every month.",
+     [
+      "fly",
+      "flies",
+      "flying",
+      "is fly"
+     ],
+     1,
+     "she معاها الفعل + s، و fly بتبقى flies.",
+     "she + verb-s: flies."
+    ],
+    [
+     "May I ___ your passport?",
+     [
+      "see",
+      "saw",
+      "seeing",
+      "sees"
+     ],
+     0,
+     "بعد may الفعل بيجي من غير to ومن غير s.",
+     "After may, use the base verb."
+    ],
+    [
+     "The gate ___ B12.",
+     [
+      "are",
+      "is",
+      "do",
+      "does"
+     ],
+     1,
+     "بوابة واحدة = it، فبنستخدم is.",
+     "One gate: is."
+    ]
+   ],
+   "writing": [
     {
-      "id": "a1-u1",
-      "title": { "ar": "في المطار", "en": "At the airport" },
-      "sub": { "ar": "تسافر وتسأل عن الطيارة والبوابة", "en": "Flying out: check-in, bags and gates" },
-      "situation": {
-        "ar": "عمر مسافر من القاهرة لإسطنبول. واقف عند كاونتر الشيك إن، معاه شنطة واحدة، وبيسأل عن ميعاد الطيارة والبوابة.",
-        "en": "Omar is flying from Cairo to Istanbul. He is at the check-in counter with one bag, asking about the flight time and the gate."
-      },
-      "dialogue": [
-        ["Agent", "Good morning. Where are you flying to today?", "صباح الخير. حضرتك مسافر فين النهارده؟"],
-        ["Omar", "I am flying to Istanbul.", "مسافر إسطنبول."],
-        ["Agent", "May I see your passport, please?", "ممكن أشوف جواز السفر لو سمحت؟"],
-        ["Omar", "Here you are. Do I need to show my boarding pass?", "اتفضل. محتاج أوري بطاقة الصعود؟"],
-        ["Agent", "Yes. Do you have any bags to check in?", "أيوه. عندك شنط هتتشحن؟"],
-        ["Omar", "One bag, please. What time does the flight leave?", "شنطة واحدة لو سمحت. الطيارة بتقوم الساعة كام؟"],
-        ["Agent", "It leaves at ten fifteen. The gate is B12.", "بتقوم الساعة عشرة وربع. البوابة B12."]
-      ],
-      "vocab": [
-        ["passport", "جواز سفر", "n", "May I see your passport?"],
-        ["boarding pass", "بطاقة الصعود", "n", "Show your boarding pass at the gate."],
-        ["flight", "رحلة جوية", "n", "The flight leaves at ten."],
-        ["gate", "بوابة", "n", "The gate is B12."],
-        ["luggage", "شنط / أمتعة", "n", "I have one bag of luggage."],
-        ["check in", "يسجل ويشحن الشنط", "v", "I check in online."],
-        ["leave", "يغادر / يقوم", "v", "The flight leaves at ten."],
-        ["arrive", "يوصل", "v", "We arrive in Istanbul at one."]
-      ],
-      "grammar": {
-        "title": { "ar": "المضارع البسيط وأسئلة do / does", "en": "Present simple and do / does questions" },
-        "ar": "المضارع البسيط بنستخدمه للحقائق والمواعيد المتكررة:\nThe flight leaves at ten. — الطيارة بتقوم الساعة عشرة.\nمع he / she / it بنزود s على الفعل: leaves, arrives, flies.\nالسؤال: بنحط Do أو Does في الأول والفعل يرجع من غير s:\nDo you have a bag? — Yes, I do.\nDoes the flight leave at ten? — Yes, it does.\nالنفي: I don't have a bag. / She doesn't have a bag.\nبعد may و can الفعل بيجي من غير to: May I see your passport?",
-        "en": "Present simple for facts and schedules. Add s with he/she/it. Questions with do/does + base verb. Negatives: don't / doesn't.",
-        "table": [
-          ["الجملة", "السؤال", "النفي"],
-          ["The flight leaves at ten.", "Does the flight leave at ten?", "The flight doesn't leave at ten."],
-          ["You have a bag.", "Do you have a bag?", "You don't have a bag."],
-          ["He flies to Istanbul.", "Does he fly to Istanbul?", "He doesn't fly to Istanbul."]
-        ],
-        "examples": [
-          ["What time does the flight leave?", "الطيارة بتقوم الساعة كام؟"],
-          ["Do you have any bags to check in?", "عندك شنط هتتشحن؟"],
-          ["The gate is B12 and it opens at nine.", "البوابة B12 وبتفتح الساعة تسعة."]
-        ],
-        "tips": [
-          { "ar": "أول ما تدخل does الفعل بيرجع لأصله: Does he fly؟ مش Does he flies.", "en": "After does, the verb loses its s: Does he fly?" }
-        ]
-      },
-      "questions": [
-        ["Where ___ you flying to?", ["is", "are", "do", "does"], 1, "مع you بنستخدم are في المضارع المستمر.", "you + are in the present continuous."],
-        ["___ the flight leave at ten?", ["Do", "Does", "Is", "Are"], 1, "الطيارة = it، فالسؤال بـ Does.", "The flight is it, so Does."],
-        ["I ___ any bags.", ["don't have", "doesn't have", "not have", "haven't got"], 0, "مع I بنستخدم don't.", "I takes don't."],
-        ["She ___ to Istanbul every month.", ["fly", "flies", "flying", "is fly"], 1, "she معاها الفعل + s، و fly بتبقى flies.", "she + verb-s: flies."],
-        ["May I ___ your passport?", ["see", "saw", "seeing", "sees"], 0, "بعد may الفعل بيجي من غير to ومن غير s.", "After may, use the base verb."],
-        ["The gate ___ B12.", ["are", "is", "do", "does"], 1, "بوابة واحدة = it، فبنستخدم is.", "One gate: is."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل عن رحلة جوية: انت مسافر فين، الطيارة بتقوم امتى، والبوابة كام.", "en": "Write 3 sentences about a flight: where you are flying, when it leaves, and the gate." },
-          "hint": { "ar": "I am flying to ... / It leaves at ... / The gate is ...", "en": "I am flying to ... / It leaves at ... / The gate is ..." },
-          "sample": "I am flying to Istanbul today. The flight leaves at ten fifteen. The gate is B12."
-        },
-        {
-          "prompt": { "ar": "اكتب سؤالين تسألهم لموظف الشيك إن.", "en": "Write two questions for the check-in agent." },
-          "hint": { "ar": "What time ...? / Do I need ...?", "en": "What time ...? / Do I need ...?" },
-          "sample": "What time does the flight leave? Do I need to check in my bag?"
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب 3 جمل عن رحلة جوية: انت مسافر فين، الطيارة بتقوم امتى، والبوابة كام.",
+      "en": "Write 3 sentences about a flight: where you are flying, when it leaves, and the gate."
+     },
+     "hint": {
+      "ar": "I am flying to ... / It leaves at ... / The gate is ...",
+      "en": "I am flying to ... / It leaves at ... / The gate is ..."
+     },
+     "sample": "I am flying to Istanbul today. The flight leaves at ten fifteen. The gate is B12."
     },
     {
-      "id": "a1-u2",
-      "title": { "ar": "في المطعم", "en": "At a restaurant" },
-      "sub": { "ar": "تطلب أكل بأسلوب مؤدب وتطلب الحساب", "en": "Ordering politely and asking for the bill" },
-      "situation": {
-        "ar": "عمر وسارة في مطعم في وسط القاهرة. الجرسون جاب المنيو، وعمر بيسأل عن الشوربة، وفي الآخر طلبوا الحساب.",
-        "en": "Omar and Sara are at a restaurant in downtown Cairo. The waiter brings the menu, Omar asks about soup, and at the end they ask for the bill."
-      },
-      "dialogue": [
-        ["Waiter", "Good evening. A table for two?", "مساء الخير. ترابيزة لاتنين؟"],
-        ["Omar", "Yes, please. Can we see the menu?", "أيوه لو سمحت. ممكن نشوف المنيو؟"],
-        ["Waiter", "Of course. Are you ready to order?", "طبعاً. حضرتك جاهز تطلب؟"],
-        ["Omar", "I would like grilled chicken and some rice.", "عايز فراخ مشوية وشوية رز."],
-        ["Sara", "And I would like a salad. Is there any soup?", "وأنا عايزة سلطة. فيه شوربة؟"],
-        ["Waiter", "Yes, we have lentil soup. Would you like some bread?", "أيوه، عندنا شوربة عدس. تحبوا عيش؟"],
-        ["Omar", "No, thank you. Can we have the bill, please?", "لا شكراً. ممكن الحساب لو سمحت؟"]
-      ],
-      "vocab": [
-        ["menu", "قائمة الطعام", "n", "Can we see the menu?"],
-        ["order", "يطلب", "v", "Are you ready to order?"],
-        ["grilled", "مشوي", "adj", "I would like grilled chicken."],
-        ["rice", "رز", "n", "Some rice, please."],
-        ["salad", "سلطة", "n", "I would like a salad."],
-        ["soup", "شوربة", "n", "Is there any soup?"],
-        ["bread", "عيش", "n", "Would you like some bread?"],
-        ["bill", "الحساب", "n", "Can we have the bill?"]
-      ],
-      "grammar": {
-        "title": { "ar": "would like و some / any", "en": "would like and some / any" },
-        "ar": "would like = عايز، لكن بأسلوب مؤدب:\nI would like chicken. — عايز فراخ.\nWould you like some bread? — تحب عيش؟\nالفرق عن want: want مباشرة، would like أرقى وأدب.\nsome في الإثبات والعرض: some rice, some bread.\nany في النفي والسؤال: Is there any soup? / We don't have any soup.\nأسماء زي rice و bread و water مش بتتعد، فمفيش منها جمع وبنقول some rice.",
-        "en": "would like is the polite form of want. some in positive sentences and offers; any in questions and negatives. Uncountable nouns take some, not a/an.",
-        "table": [
-          ["النوع", "مثال", "ملاحظة"],
-          ["إثبات", "I would like some rice.", "some"],
-          ["سؤال", "Is there any soup?", "any"],
-          ["نفي", "We don't have any bread.", "any"],
-          ["عرض", "Would you like some bread?", "some حتى في السؤال لأنه عرض"]
-        ],
-        "examples": [
-          ["I would like grilled chicken, please.", "عايز فراخ مشوية لو سمحت."],
-          ["Is there any soup today?", "فيه شوربة النهارده؟"],
-          ["Would you like some water?", "تحب شوية مية؟"]
-        ],
-        "tips": [
-          { "ar": "لو بتعرض حاجة على حد، استخدم some حتى لو الجملة سؤال: Would you like some tea?", "en": "In offers, use some even in questions." }
-        ]
-      },
-      "questions": [
-        ["I ___ like a coffee, please.", ["would", "will", "am", "do"], 0, "الأدب في الطلب: I would like.", "Polite ordering: I would like."],
-        ["Would you like ___ bread?", ["some", "any", "a", "many"], 0, "في العرض بنستخدم some.", "Offers take some."],
-        ["We don't have ___ soup today.", ["some", "any", "a", "many"], 1, "في النفي بنستخدم any.", "Negatives take any."],
-        ["There ___ some rice on the table.", ["is", "are", "be", "have"], 0, "rice مش بتتعد، فبنعاملها كمفرد.", "rice is uncountable, so it takes is."],
-        ["Can we ___ the bill, please?", ["have", "has", "having", "had"], 0, "بعد can الفعل من غير to.", "After can, use the base verb."],
-        ["How ___ sugar do you want?", ["many", "much", "some", "any"], 1, "sugar مش بتتعد، فالسؤال بـ how much.", "sugar is uncountable: how much."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب طلبك في مطعم: نوع الأكل، مشروب، وطلب الحساب في الآخر.", "en": "Write your restaurant order: a main dish, a drink, and asking for the bill." },
-          "hint": { "ar": "I would like ... / Can I have ...? / The bill, please.", "en": "I would like ... / Can I have ...? / The bill, please." },
-          "sample": "I would like grilled chicken and some rice, please. Can I have some water too? And can we have the bill, please?"
-        },
-        {
-          "prompt": { "ar": "اكتب سؤالين للجرسون عن حاجة في المنيو.", "en": "Write two questions for the waiter about something on the menu." },
-          "hint": { "ar": "Is there any ...? / What is ...?", "en": "Is there any ...? / What is ...?" },
-          "sample": "Is there any soup today? What is in the salad?"
-        }
-      ]
-    },
-    {
-      "id": "a1-u3",
-      "title": { "ar": "في السوق", "en": "Shopping for clothes" },
-      "sub": { "ar": "تسأل عن السعر والمقاس وتفاصل", "en": "Prices, sizes, trying things on" },
-      "situation": {
-        "ar": "عمر في سوق في القاهرة بيدور على قميص. لقى واحد عاجبه، بس السعر غالي، فسأل على أرخص وقاسه.",
-        "en": "Omar is at a Cairo market looking for a shirt. He likes one but the price is high, so he asks for a cheaper one and tries it on."
-      },
-      "dialogue": [
-        ["Seller", "Welcome! What are you looking for?", "أهلاً! بتدور على إيه؟"],
-        ["Omar", "I am looking for a shirt. How much is this one?", "بدور على قميص. ده بكام؟"],
-        ["Seller", "This one is three hundred pounds.", "ده بتلاتمية جنيه."],
-        ["Omar", "That is expensive. Do you have a cheaper one?", "ده غالي. عندك أرخص؟"],
-        ["Seller", "Yes, these are two hundred. What size do you wear?", "أيوه، دول بميتين. بتلبس مقاس كام؟"],
-        ["Omar", "Medium, please. Can I try it on?", "ميديم لو سمحت. ممكن أقيسه؟"],
-        ["Seller", "Sure. The fitting room is over there.", "أكيد. غرفة القياس هناك."]
-      ],
-      "vocab": [
-        ["shirt", "قميص", "n", "I am looking for a shirt."],
-        ["size", "مقاس", "n", "What size do you wear?"],
-        ["cheap", "رخيص", "adj", "Do you have a cheaper one?"],
-        ["expensive", "غالي", "adj", "That is expensive."],
-        ["try on", "يقيس (هدوم)", "v", "Can I try it on?"],
-        ["fitting room", "غرفة القياس", "n", "The fitting room is over there."],
-        ["price", "سعر", "n", "What is the price?"],
-        ["discount", "خصم", "n", "Is there a discount?"]
-      ],
-      "grammar": {
-        "title": { "ar": "this / these والمقارنة بـ -er", "en": "this / these and comparatives with -er" },
-        "ar": "this = ده / دي (حاجة واحدة).\nthese = دول (أكتر من واحدة).\nالسؤال عن السعر: How much is this? — ده بكام؟ / How much are these? — دول بكام؟\nالصفة بتجي قبل الاسم: a cheap shirt، مش a shirt cheap.\nالمقارنة: بنزود er على الصفة القصيرة + than:\ncheap → cheaper than (أرخص من)\nexpensive → more expensive than (أغلى من)\ngood → better than، bad → worse than.",
-        "en": "this/these for near things. How much is/are ...? Adjectives before nouns. Comparatives: -er than for short adjectives, more ... than for long ones.",
-        "table": [
-          ["الصفة", "المقارنة", "مثال"],
-          ["cheap", "cheaper", "This shirt is cheaper."],
-          ["big", "bigger", "I need a bigger size."],
-          ["expensive", "more expensive", "That one is more expensive."],
-          ["good", "better", "This quality is better."]
-        ],
-        "examples": [
-          ["How much are these shirts?", "القمصان دي بكام؟"],
-          ["Do you have a cheaper one?", "عندك واحد أرخص؟"],
-          ["This jacket is more expensive than that shirt.", "الجاكيت ده أغلى من القميص ده."]
-        ],
-        "tips": [
-          { "ar": "الصفة القصيرة اللي آخرةها ساكن بنضاعف الحرف: big → bigger، hot → hotter.", "en": "Double the final consonant: big → bigger." }
-        ]
-      },
-      "questions": [
-        ["How much ___ these shirts?", ["is", "are", "do", "does"], 1, "these جمع، فبنستخدم are.", "these is plural: are."],
-        ["This shirt is ___ than that one.", ["cheap", "cheaper", "cheapest", "more cheap"], 1, "المقارنة: cheaper than.", "Comparative: cheaper than."],
-        ["Can I ___ it on?", ["try", "tries", "trying", "tried"], 0, "بعد can الفعل من غير to.", "After can, base verb."],
-        ["I am looking ___ a shirt.", ["at", "for", "on", "in"], 1, "look for = يدور على.", "look for = search."],
-        ["That jacket is ___ expensive than this shirt.", ["more", "most", "much", "many"], 0, "الصفة الطويلة بتاخد more.", "Long adjectives take more."],
-        ["What size do you ___?", ["wear", "wears", "wearing", "wore"], 0, "بعد do الفعل من غير s.", "After do, base verb."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب حوار قصير في محل: تسأل عن السعر وتطلب خصم بأدب.", "en": "Write a short shop dialogue: ask the price and ask for a discount politely." },
-          "hint": { "ar": "How much is ...? / Is there a discount? / Can you make it ...?", "en": "How much is ...? / Is there a discount? / Can you make it ...?" },
-          "sample": "How much is this shirt? Three hundred pounds? That is a bit expensive. Is there a discount? Can you make it two hundred and fifty?"
-        },
-        {
-          "prompt": { "ar": "قارن بين حاجتين عندك (مثلاً موبايلك وموبايل صاحبك) في جملتين.", "en": "Compare two things you own in two sentences." },
-          "hint": { "ar": "... is cheaper than ... / ... is better than ...", "en": "... is cheaper than ... / ... is better than ..." },
-          "sample": "My phone is older than my friend's phone. His phone is more expensive than mine, but my battery is better."
-        }
-      ]
-    },
-    {
-      "id": "a1-u4",
-      "title": { "ar": "في الشارع", "en": "Asking for directions" },
-      "sub": { "ar": "تدل حد على الطريق وتسأل عن مكان", "en": "Giving and following directions" },
-      "situation": {
-        "ar": "سايح في وسط البلد وقف عمر يسأله عن محطة المترو. عمر دلّه، والسايح سأل كمان عن صيدلية.",
-        "en": "A tourist stops Omar downtown to ask about the metro station. Omar gives directions, and the tourist also asks about a pharmacy."
-      },
-      "dialogue": [
-        ["Tourist", "Excuse me, where is the metro station?", "لو سمحت، محطة المترو فين؟"],
-        ["Omar", "Go straight and turn left at the bank.", "امشي على طول ولف شمال عند البنك."],
-        ["Tourist", "Is it far?", "هي بعيدة؟"],
-        ["Omar", "No, it is about five minutes on foot.", "لا، حوالي خمس دقايق على رجلك."],
-        ["Tourist", "Is there a pharmacy near here?", "فيه صيدلية قريبة من هنا؟"],
-        ["Omar", "Yes, there is one next to the station.", "أيوه، فيه واحدة جنب المحطة."],
-        ["Tourist", "Thank you so much!", "شكراً جداً!"]
-      ],
-      "vocab": [
-        ["straight", "على طول", "adv", "Go straight for two minutes."],
-        ["turn left", "لف شمال", "v", "Turn left at the bank."],
-        ["turn right", "لف يمين", "v", "Turn right after the school."],
-        ["near", "قريب", "adj", "Is there a pharmacy near here?"],
-        ["far", "بعيد", "adj", "Is it far from here?"],
-        ["next to", "جنب", "prep", "It is next to the station."],
-        ["between", "بين", "prep", "The bank is between the shop and the school."],
-        ["on foot", "على رجلك", "phrase", "It is five minutes on foot."]
-      ],
-      "grammar": {
-        "title": { "ar": "الأمر وحروف المكان", "en": "Imperatives and prepositions of place" },
-        "ar": "الأمر: بنبدأ بالفعل من غير فاعل:\nGo straight. / Turn left. / Take the second street.\nالنفي: Don't turn right.\nحروف المكان:\nnext to = جنب، between = بين (حاجتين)، in front of = قدام، behind = ورا، near = قريب من، opposite = قصاد.\nالسؤال: Where is ...? / Is there a ... near here?",
-        "en": "Imperatives start with the base verb. Prepositions: next to, between, in front of, behind, near, opposite.",
-        "table": [
-          ["الكلمة", "المعنى", "مثال"],
-          ["next to", "جنب", "The pharmacy is next to the station."],
-          ["between", "بين", "The bank is between two shops."],
-          ["opposite", "قصاد", "The café is opposite the metro."],
-          ["behind", "ورا", "The car is behind the building."]
-        ],
-        "examples": [
-          ["Go straight and turn left at the bank.", "امشي على طول ولف شمال عند البنك."],
-          ["Don't turn right, it is a one-way street.", "متلفش يمين، ده شارع اتجاه واحد."],
-          ["The pharmacy is between the bank and the café.", "الصيدلية بين البنك والكافيه."]
-        ],
-        "tips": [
-          { "ar": "between بتيجي مع حاجتين، و mid أو in the middle لو أكتر. لو قلت between المترو والبنك يبقى حاجتين بس.", "en": "between joins two things." }
-        ]
-      },
-      "questions": [
-        ["___ straight and turn left.", ["Go", "Goes", "Going", "Went"], 0, "الأمر بيبدأ بالفعل من غير فاعل.", "Imperative: base verb."],
-        ["The pharmacy is ___ to the station.", ["next", "near", "between", "opposite"], 0, "next to = جنب.", "next to means beside."],
-        ["The bank is ___ the shop and the school.", ["next", "between", "near", "behind"], 1, "بين حاجتين = between.", "between two things."],
-        ["___ turn right. It is a one-way street.", ["Do not", "Not", "No", "Not to"], 0, "نفي الأمر: Do not / Don't.", "Negative imperative: Don't."],
-        ["Is it far? — No, it is five minutes ___ foot.", ["on", "in", "by", "at"], 0, "on foot = على رجلك.", "on foot."],
-        ["There is a metro station ___ here.", ["near", "nearly", "next", "between"], 0, "near here = قريب من هنا.", "near here."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب إزاي توصل من بيتك لأقرب مترو في 3 جمل.", "en": "Write how to get from your home to the nearest metro in 3 sentences." },
-          "hint": { "ar": "Go straight ... / Turn left ... / It is next to ...", "en": "Go straight ... / Turn left ... / It is next to ..." },
-          "sample": "Go straight for two minutes. Turn left at the pharmacy. The metro station is next to the bank."
-        },
-        {
-          "prompt": { "ar": "اكتب سؤالين تسأل بيهم حد في الشارع عن مكان.", "en": "Write two questions you would ask a stranger for a place." },
-          "hint": { "ar": "Excuse me, where is ...? / Is there a ... near here?", "en": "Excuse me, where is ...? / Is there a ... near here?" },
-          "sample": "Excuse me, where is the nearest pharmacy? Is there a bank near here?"
-        }
-      ]
-    },
-    {
-      "id": "a1-u5",
-      "title": { "ar": "أول يوم في الشغل", "en": "First day at work" },
-      "sub": { "ar": "تعرف على الفريق وتفهم شغلك", "en": "Meeting the team and understanding the job" },
-      "situation": {
-        "ar": "عمر أول يوم في شركة جديدة. الـ HR ورّاه مكتبه، وزمانه قابل منى اللي بتشتغل على نفس المشروع، وسألها بتعمل إيه.",
-        "en": "It is Omar's first day at a new company. HR shows him his desk, then he meets Mona, who works on the same project, and asks what she does."
-      },
-      "dialogue": [
-        ["HR", "Welcome to the team. This is your desk.", "أهلاً بيك في الفريق. ده مكتبك."],
-        ["Omar", "Thank you. Who is my manager?", "شكراً. مين مديري؟"],
-        ["HR", "Mr. Hany. He is in a meeting now.", "أ. هاني. هو في اجتماع دلوقتي."],
-        ["Mona", "Hi, I am Mona. I am working on the same project.", "أهلاً، أنا منى. بشتغل على نفس المشروع."],
-        ["Omar", "Nice to meet you. What do you do here?", "تشرفت. بتعملي إيه هنا؟"],
-        ["Mona", "I check the reports every morning.", "براجع التقارير كل صباح."],
-        ["Omar", "And I am learning the system today.", "وأنا بتعلم النظام النهارده."]
-      ],
-      "vocab": [
-        ["desk", "مكتب", "n", "This is your desk."],
-        ["manager", "مدير", "n", "Who is my manager?"],
-        ["meeting", "اجتماع", "n", "He is in a meeting now."],
-        ["project", "مشروع", "n", "I am working on a new project."],
-        ["report", "تقرير", "n", "I check the reports every morning."],
-        ["team", "فريق", "n", "Welcome to the team."],
-        ["colleague", "زميل عمل", "n", "She is my colleague."],
-        ["start", "يبدأ", "v", "I start work at nine."]
-      ],
-      "grammar": {
-        "title": { "ar": "المضارع البسيط مقابل المستمر", "en": "Present simple vs present continuous" },
-        "ar": "المضارع البسيط للحاجة المتكررة أو الثابتة:\nI check the reports every morning. — براجع التقارير كل صباح.\nكلمات بتدل عليه: every day, usually, always, sometimes.\nالمضارع المستمر للحاجة بتحصل دلوقتي أو مؤقتًا:\nI am learning the system today. — بتعلم النظام النهارده.\nشكله: am / is / are + الفعل + ing.\nكلمات بتدل عليه: now, today, this week, at the moment.",
-        "en": "Present simple for routines; present continuous for things happening now or temporarily. Signal words: every day/usually vs now/today.",
-        "table": [
-          ["البسيط", "المستمر", "الفرق"],
-          ["I work here.", "I am working here today.", "دائم / مؤقت"],
-          ["She checks reports.", "She is checking a report now.", "روتين / دلوقتي"],
-          ["They start at nine.", "They are starting a new project.", "موعد ثابت / حاجة جديدة"]
-        ],
-        "examples": [
-          ["I usually start at nine, but today I am starting at ten.", "عادةً ببدأ تسعة، بس النهارده ببدأ عشرة."],
-          ["She is in a meeting now.", "هي في اجتماع دلوقتي."],
-          ["We check the reports every morning.", "بنراجع التقارير كل صباح."]
-        ],
-        "tips": [
-          { "ar": "لو الجملة فيها every day أو usually، متحطش ing. ولو فيها now أو at the moment، لازم ing.", "en": "every day/usually → simple; now/at the moment → continuous." }
-        ]
-      },
-      "questions": [
-        ["She ___ the reports every morning.", ["check", "checks", "checking", "is check"], 1, "she + الفعل + s في المضارع البسيط.", "she + verb-s."],
-        ["I ___ the system today.", ["learn", "learns", "am learning", "learned"], 2, "اليوم = مؤقت، فمضارع مستمر.", "today = temporary: continuous."],
-        ["He is in a meeting ___ .", ["every day", "now", "usually", "always"], 1, "now بتدل على المستمر.", "now signals continuous."],
-        ["What ___ you do here?", ["is", "are", "do", "does"], 2, "السؤال عن الشغل بـ do you.", "do you for the question."],
-        ["They ___ working on a new project this week.", ["is", "are", "do", "does"], 1, "they + are + ing.", "they are + -ing."],
-        ["Mr. Hany ___ to the office at nine every day.", ["come", "comes", "coming", "is come"], 1, "he + الفعل + s.", "he + verb-s."]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل عن روتينك اليومي في الشغل أو الدراسة.", "en": "Write 3 sentences about your daily work or study routine." },
-          "hint": { "ar": "I start at ... / I usually ... / I check ...", "en": "I start at ... / I usually ... / I check ..." },
-          "sample": "I start work at nine every day. I usually check my emails first. I have a meeting at eleven."
-        },
-        {
-          "prompt": { "ar": "اكتب جملتين عن حاجة بتعملها النهارده مختلفة عن روتينك.", "en": "Write two sentences about something you are doing today that is different from your routine." },
-          "hint": { "ar": "Today I am ... / At the moment I am ...", "en": "Today I am ... / At the moment I am ..." },
-          "sample": "Today I am working from home. At the moment I am learning a new system."
-        }
-      ]
-    },
-    {
-      "id": "a1-u6",
-      "title": { "ar": "في الدكتور", "en": "At the doctor" },
-      "sub": { "ar": "توصف تعبك وتفهم النصيحة", "en": "Describing symptoms and understanding advice" },
-      "situation": {
-        "ar": "عمر صاحي بتعب وصداع وحرارة، راح عيادة قريبة. الدكتور سأله عن الكحة، وقاله يرتاح وياخد الدوا مرتين في اليوم.",
-        "en": "Omar wakes up with a headache and a fever and goes to a nearby clinic. The doctor asks about a cough and tells him to rest and take medicine twice a day."
-      },
-      "dialogue": [
-        ["Doctor", "What is the problem?", "المشكلة إيه؟"],
-        ["Omar", "I have a headache and a fever.", "عندي صداع وحرارة."],
-        ["Doctor", "Do you have a cough?", "عندك كحة؟"],
-        ["Omar", "Yes, and I feel very tired.", "أيوه، وحاسس إني تعبان جداً."],
-        ["Doctor", "You should rest and drink a lot of water.", "لازم ترتاح وتشرب مية كتير."],
-        ["Omar", "Do I need medicine?", "محتاج دوا؟"],
-        ["Doctor", "Yes, take this twice a day after food.", "أيوه، خد ده مرتين في اليوم بعد الأكل."]
-      ],
-      "vocab": [
-        ["headache", "صداع", "n", "I have a headache."],
-        ["fever", "حرارة / سخونية", "n", "She has a fever."],
-        ["cough", "كحة", "n", "Do you have a cough?"],
-        ["tired", "تعبان", "adj", "I feel tired."],
-        ["medicine", "دوا", "n", "Do I need medicine?"],
-        ["rest", "يرتاح", "v", "You should rest."],
-        ["twice a day", "مرتين في اليوم", "phrase", "Take it twice a day."],
-        ["appointment", "موعد", "n", "I have an appointment at five."]
-      ],
-      "grammar": {
-        "title": { "ar": "have / has والنصيحة بـ should", "en": "have / has and advice with should" },
-        "ar": "عندي / معايا: I have a headache. She has a fever.\nمع he / she / it بنقول has.\nالنصيحة: should + الفعل من غير to:\nYou should rest. — لازم / الأفضل ترتاح.\nالنفي: You shouldn't work today. — مش المفروض تشتغل النهارده.\nالسؤال: Should I take this before food?\nالفرق عن must: must أقوى وأقرب للأمر، should نصيحة.",
-        "en": "have/has for symptoms. should + base verb for advice; shouldn't for negative advice.",
-        "table": [
-          ["الجملة", "المعنى"],
-          ["I have a headache.", "عندي صداع"],
-          ["She has a fever.", "عندها حرارة"],
-          ["You should rest.", "لازم ترتاح"],
-          ["You shouldn't drink coffee.", "مش المفروض تشرب قهوة"],
-          ["Should I take it now?", "أخده دلوقتي؟"]
-        ],
-        "examples": [
-          ["I have a headache and a fever.", "عندي صداع وحرارة."],
-          ["You should drink a lot of water.", "لازم تشرب مية كتير."],
-          ["You shouldn't go to work today.", "مش المفروض تروح الشغل النهارده."]
-        ],
-        "tips": [
-          { "ar": "بنقول have a headache / have a fever — بـ a. لكن بنقول have flu من غير a.", "en": "have a headache, have a fever, but have flu." }
-        ]
-      },
-      "questions": [
-        ["I ___ a headache.", ["have", "has", "am", "do"], 0, "مع I بنقول have.", "I have."],
-        ["You ___ rest today.", ["should", "should to", "are should", "do should"], 0, "بعد should الفعل من غير to.", "should + base verb."],
-        ["She ___ a fever.", ["have", "has", "having", "is have"], 1, "she معاها has.", "she has."],
-        ["Take the medicine ___ a day.", ["twice", "two", "second", "twice time"], 0, "مرتين في اليوم = twice a day.", "twice a day."],
-        ["You ___ drink cold water. It is bad for your throat.", ["should", "shouldn't", "don't should", "not should"], 1, "نصيحة بالنفي: shouldn't.", "Negative advice: shouldn't."],
-        ["___ I take this before food?", ["Should", "Do", "Am", "Have"], 0, "السؤال بالنصيحة بـ Should I ...?", "Advice question: Should I ...?"]
-      ],
-      "writing": [
-        {
-          "prompt": { "ar": "اكتب 3 جمل توصف فيها تعبك للدكتور.", "en": "Write 3 sentences describing your symptoms to a doctor." },
-          "hint": { "ar": "I have a ... / I feel ... / It started ...", "en": "I have a ... / I feel ... / It started ..." },
-          "sample": "I have a bad headache and a fever. I feel very tired and I have a cough. It started two days ago."
-        },
-        {
-          "prompt": { "ar": "اكتب نصيحتين لصاحبك اللي عنده برد.", "en": "Write two pieces of advice for a friend who has a cold." },
-          "hint": { "ar": "You should ... / You shouldn't ...", "en": "You should ... / You shouldn't ..." },
-          "sample": "You should rest at home and drink a lot of water. You shouldn't go to work today."
-        }
-      ]
+     "prompt": {
+      "ar": "اكتب سؤالين تسألهم لموظف الشيك إن.",
+      "en": "Write two questions for the check-in agent."
+     },
+     "hint": {
+      "ar": "What time ...? / Do I need ...?",
+      "en": "What time ...? / Do I need ...?"
+     },
+     "sample": "What time does the flight leave? Do I need to check in my bag?"
     }
-  ]
+   ]
+  },
+  {
+   "id": "a1-u2",
+   "title": {
+    "ar": "في المطعم",
+    "en": "At a restaurant"
+   },
+   "sub": {
+    "ar": "تطلب أكل بأسلوب مؤدب وتطلب الحساب",
+    "en": "Ordering politely and asking for the bill"
+   },
+   "situation": {
+    "ar": "عمر وسارة في مطعم في وسط القاهرة. الجرسون جاب المنيو، وعمر بيسأل عن الشوربة، وفي الآخر طلبوا الحساب.",
+    "en": "Omar and Sara are at a restaurant in downtown Cairo. The waiter brings the menu, Omar asks about soup, and at the end they ask for the bill."
+   },
+   "dialogue": [
+    [
+     "Waiter",
+     "Good evening. A table for two?",
+     "مساء الخير. ترابيزة لاتنين؟"
+    ],
+    [
+     "Omar",
+     "Yes, please. Can we see the menu?",
+     "أيوه لو سمحت. ممكن نشوف المنيو؟"
+    ],
+    [
+     "Waiter",
+     "Of course. Are you ready to order?",
+     "طبعاً. حضرتك جاهز تطلب؟"
+    ],
+    [
+     "Omar",
+     "I would like grilled chicken and some rice.",
+     "عايز فراخ مشوية وشوية رز."
+    ],
+    [
+     "Sara",
+     "And I would like a salad. Is there any soup?",
+     "وأنا عايزة سلطة. فيه شوربة؟"
+    ],
+    [
+     "Waiter",
+     "Yes, we have lentil soup. Would you like some bread?",
+     "أيوه، عندنا شوربة عدس. تحبوا عيش؟"
+    ],
+    [
+     "Omar",
+     "No, thank you. Can we have the bill, please?",
+     "لا شكراً. ممكن الحساب لو سمحت؟"
+    ]
+   ],
+   "vocab": [
+    [
+     "menu",
+     "قائمة الطعام",
+     "n",
+     "Can we see the menu?"
+    ],
+    [
+     "order",
+     "يطلب",
+     "v",
+     "Are you ready to order?"
+    ],
+    [
+     "grilled",
+     "مشوي",
+     "adj",
+     "I would like grilled chicken."
+    ],
+    [
+     "rice",
+     "رز",
+     "n",
+     "Some rice, please."
+    ],
+    [
+     "salad",
+     "سلطة",
+     "n",
+     "I would like a salad."
+    ],
+    [
+     "soup",
+     "شوربة",
+     "n",
+     "Is there any soup?"
+    ],
+    [
+     "bread",
+     "عيش",
+     "n",
+     "Would you like some bread?"
+    ],
+    [
+     "bill",
+     "الحساب",
+     "n",
+     "Can we have the bill?"
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "would like و some / any",
+     "en": "would like and some / any"
+    },
+    "ar": "would like = عايز، لكن بأسلوب مؤدب:\nI would like chicken. — عايز فراخ.\nWould you like some bread? — تحب عيش؟\nالفرق عن want: want مباشرة، would like أرقى وأدب.\nsome في الإثبات والعرض: some rice, some bread.\nany في النفي والسؤال: Is there any soup? / We don't have any soup.\nأسماء زي rice و bread و water مش بتتعد، فمفيش منها جمع وبنقول some rice.",
+    "en": "would like is the polite form of want. some in positive sentences and offers; any in questions and negatives. Uncountable nouns take some, not a/an.",
+    "table": [
+     [
+      "النوع",
+      "مثال",
+      "ملاحظة"
+     ],
+     [
+      "إثبات",
+      "I would like some rice.",
+      "some"
+     ],
+     [
+      "سؤال",
+      "Is there any soup?",
+      "any"
+     ],
+     [
+      "نفي",
+      "We don't have any bread.",
+      "any"
+     ],
+     [
+      "عرض",
+      "Would you like some bread?",
+      "some حتى في السؤال لأنه عرض"
+     ]
+    ],
+    "examples": [
+     [
+      "I would like grilled chicken, please.",
+      "عايز فراخ مشوية لو سمحت."
+     ],
+     [
+      "Is there any soup today?",
+      "فيه شوربة النهارده؟"
+     ],
+     [
+      "Would you like some water?",
+      "تحب شوية مية؟"
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو بتعرض حاجة على حد، استخدم some حتى لو الجملة سؤال: Would you like some tea?",
+      "en": "In offers, use some even in questions."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ like a coffee, please.",
+     [
+      "would",
+      "will",
+      "am",
+      "do"
+     ],
+     0,
+     "الأدب في الطلب: I would like.",
+     "Polite ordering: I would like."
+    ],
+    [
+     "Would you like ___ bread?",
+     [
+      "some",
+      "any",
+      "a",
+      "many"
+     ],
+     0,
+     "في العرض بنستخدم some.",
+     "Offers take some."
+    ],
+    [
+     "We don't have ___ soup today.",
+     [
+      "some",
+      "any",
+      "a",
+      "many"
+     ],
+     1,
+     "في النفي بنستخدم any.",
+     "Negatives take any."
+    ],
+    [
+     "There ___ some rice on the table.",
+     [
+      "is",
+      "are",
+      "be",
+      "have"
+     ],
+     0,
+     "rice مش بتتعد، فبنعاملها كمفرد.",
+     "rice is uncountable, so it takes is."
+    ],
+    [
+     "Can we ___ the bill, please?",
+     [
+      "have",
+      "has",
+      "having",
+      "had"
+     ],
+     0,
+     "بعد can الفعل من غير to.",
+     "After can, use the base verb."
+    ],
+    [
+     "How ___ sugar do you want?",
+     [
+      "many",
+      "much",
+      "some",
+      "any"
+     ],
+     1,
+     "sugar مش بتتعد، فالسؤال بـ how much.",
+     "sugar is uncountable: how much."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب طلبك في مطعم: نوع الأكل، مشروب، وطلب الحساب في الآخر.",
+      "en": "Write your restaurant order: a main dish, a drink, and asking for the bill."
+     },
+     "hint": {
+      "ar": "I would like ... / Can I have ...? / The bill, please.",
+      "en": "I would like ... / Can I have ...? / The bill, please."
+     },
+     "sample": "I would like grilled chicken and some rice, please. Can I have some water too? And can we have the bill, please?"
+    },
+    {
+     "prompt": {
+      "ar": "اكتب سؤالين للجرسون عن حاجة في المنيو.",
+      "en": "Write two questions for the waiter about something on the menu."
+     },
+     "hint": {
+      "ar": "Is there any ...? / What is ...?",
+      "en": "Is there any ...? / What is ...?"
+     },
+     "sample": "Is there any soup today? What is in the salad?"
+    }
+   ]
+  },
+  {
+   "id": "a1-u3",
+   "title": {
+    "ar": "في السوق",
+    "en": "Shopping for clothes"
+   },
+   "sub": {
+    "ar": "تسأل عن السعر والمقاس وتفاصل",
+    "en": "Prices, sizes, trying things on"
+   },
+   "situation": {
+    "ar": "عمر في سوق في القاهرة بيدور على قميص. لقى واحد عاجبه، بس السعر غالي، فسأل على أرخص وقاسه.",
+    "en": "Omar is at a Cairo market looking for a shirt. He likes one but the price is high, so he asks for a cheaper one and tries it on."
+   },
+   "dialogue": [
+    [
+     "Seller",
+     "Welcome! What are you looking for?",
+     "أهلاً! بتدور على إيه؟"
+    ],
+    [
+     "Omar",
+     "I am looking for a shirt. How much is this one?",
+     "بدور على قميص. ده بكام؟"
+    ],
+    [
+     "Seller",
+     "This one is three hundred pounds.",
+     "ده بتلاتمية جنيه."
+    ],
+    [
+     "Omar",
+     "That is expensive. Do you have a cheaper one?",
+     "ده غالي. عندك أرخص؟"
+    ],
+    [
+     "Seller",
+     "Yes, these are two hundred. What size do you wear?",
+     "أيوه، دول بميتين. بتلبس مقاس كام؟"
+    ],
+    [
+     "Omar",
+     "Medium, please. Can I try it on?",
+     "ميديم لو سمحت. ممكن أقيسه؟"
+    ],
+    [
+     "Seller",
+     "Sure. The fitting room is over there.",
+     "أكيد. غرفة القياس هناك."
+    ]
+   ],
+   "vocab": [
+    [
+     "shirt",
+     "قميص",
+     "n",
+     "I am looking for a shirt."
+    ],
+    [
+     "size",
+     "مقاس",
+     "n",
+     "What size do you wear?"
+    ],
+    [
+     "cheap",
+     "رخيص",
+     "adj",
+     "Do you have a cheaper one?"
+    ],
+    [
+     "expensive",
+     "غالي",
+     "adj",
+     "That is expensive."
+    ],
+    [
+     "try on",
+     "يقيس (هدوم)",
+     "v",
+     "Can I try it on?"
+    ],
+    [
+     "fitting room",
+     "غرفة القياس",
+     "n",
+     "The fitting room is over there."
+    ],
+    [
+     "price",
+     "سعر",
+     "n",
+     "What is the price?"
+    ],
+    [
+     "discount",
+     "خصم",
+     "n",
+     "Is there a discount?"
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "this / these والمقارنة بـ -er",
+     "en": "this / these and comparatives with -er"
+    },
+    "ar": "this = ده / دي (حاجة واحدة).\nthese = دول (أكتر من واحدة).\nالسؤال عن السعر: How much is this? — ده بكام؟ / How much are these? — دول بكام؟\nالصفة بتجي قبل الاسم: a cheap shirt، مش a shirt cheap.\nالمقارنة: بنزود er على الصفة القصيرة + than:\ncheap → cheaper than (أرخص من)\nexpensive → more expensive than (أغلى من)\ngood → better than، bad → worse than.",
+    "en": "this/these for near things. How much is/are ...? Adjectives before nouns. Comparatives: -er than for short adjectives, more ... than for long ones.",
+    "table": [
+     [
+      "الصفة",
+      "المقارنة",
+      "مثال"
+     ],
+     [
+      "cheap",
+      "cheaper",
+      "This shirt is cheaper."
+     ],
+     [
+      "big",
+      "bigger",
+      "I need a bigger size."
+     ],
+     [
+      "expensive",
+      "more expensive",
+      "That one is more expensive."
+     ],
+     [
+      "good",
+      "better",
+      "This quality is better."
+     ]
+    ],
+    "examples": [
+     [
+      "How much are these shirts?",
+      "القمصان دي بكام؟"
+     ],
+     [
+      "Do you have a cheaper one?",
+      "عندك واحد أرخص؟"
+     ],
+     [
+      "This jacket is more expensive than that shirt.",
+      "الجاكيت ده أغلى من القميص ده."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الصفة القصيرة اللي آخرةها ساكن بنضاعف الحرف: big → bigger، hot → hotter.",
+      "en": "Double the final consonant: big → bigger."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "How much ___ these shirts?",
+     [
+      "is",
+      "are",
+      "do",
+      "does"
+     ],
+     1,
+     "these جمع، فبنستخدم are.",
+     "these is plural: are."
+    ],
+    [
+     "This shirt is ___ than that one.",
+     [
+      "cheap",
+      "cheaper",
+      "cheapest",
+      "more cheap"
+     ],
+     1,
+     "المقارنة: cheaper than.",
+     "Comparative: cheaper than."
+    ],
+    [
+     "Can I ___ it on?",
+     [
+      "try",
+      "tries",
+      "trying",
+      "tried"
+     ],
+     0,
+     "بعد can الفعل من غير to.",
+     "After can, base verb."
+    ],
+    [
+     "I am looking ___ a shirt.",
+     [
+      "at",
+      "for",
+      "on",
+      "in"
+     ],
+     1,
+     "look for = يدور على.",
+     "look for = search."
+    ],
+    [
+     "That jacket is ___ expensive than this shirt.",
+     [
+      "more",
+      "most",
+      "much",
+      "many"
+     ],
+     0,
+     "الصفة الطويلة بتاخد more.",
+     "Long adjectives take more."
+    ],
+    [
+     "What size do you ___?",
+     [
+      "wear",
+      "wears",
+      "wearing",
+      "wore"
+     ],
+     0,
+     "بعد do الفعل من غير s.",
+     "After do, base verb."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب حوار قصير في محل: تسأل عن السعر وتطلب خصم بأدب.",
+      "en": "Write a short shop dialogue: ask the price and ask for a discount politely."
+     },
+     "hint": {
+      "ar": "How much is ...? / Is there a discount? / Can you make it ...?",
+      "en": "How much is ...? / Is there a discount? / Can you make it ...?"
+     },
+     "sample": "How much is this shirt? Three hundred pounds? That is a bit expensive. Is there a discount? Can you make it two hundred and fifty?"
+    },
+    {
+     "prompt": {
+      "ar": "قارن بين حاجتين عندك (مثلاً موبايلك وموبايل صاحبك) في جملتين.",
+      "en": "Compare two things you own in two sentences."
+     },
+     "hint": {
+      "ar": "... is cheaper than ... / ... is better than ...",
+      "en": "... is cheaper than ... / ... is better than ..."
+     },
+     "sample": "My phone is older than my friend's phone. His phone is more expensive than mine, but my battery is better."
+    }
+   ]
+  },
+  {
+   "id": "a1-u4",
+   "title": {
+    "ar": "في الشارع",
+    "en": "Asking for directions"
+   },
+   "sub": {
+    "ar": "تدل حد على الطريق وتسأل عن مكان",
+    "en": "Giving and following directions"
+   },
+   "situation": {
+    "ar": "سايح في وسط البلد وقف عمر يسأله عن محطة المترو. عمر دلّه، والسايح سأل كمان عن صيدلية.",
+    "en": "A tourist stops Omar downtown to ask about the metro station. Omar gives directions, and the tourist also asks about a pharmacy."
+   },
+   "dialogue": [
+    [
+     "Tourist",
+     "Excuse me, where is the metro station?",
+     "لو سمحت، محطة المترو فين؟"
+    ],
+    [
+     "Omar",
+     "Go straight and turn left at the bank.",
+     "امشي على طول ولف شمال عند البنك."
+    ],
+    [
+     "Tourist",
+     "Is it far?",
+     "هي بعيدة؟"
+    ],
+    [
+     "Omar",
+     "No, it is about five minutes on foot.",
+     "لا، حوالي خمس دقايق على رجلك."
+    ],
+    [
+     "Tourist",
+     "Is there a pharmacy near here?",
+     "فيه صيدلية قريبة من هنا؟"
+    ],
+    [
+     "Omar",
+     "Yes, there is one next to the station.",
+     "أيوه، فيه واحدة جنب المحطة."
+    ],
+    [
+     "Tourist",
+     "Thank you so much!",
+     "شكراً جداً!"
+    ]
+   ],
+   "vocab": [
+    [
+     "straight",
+     "على طول",
+     "adv",
+     "Go straight for two minutes."
+    ],
+    [
+     "turn left",
+     "لف شمال",
+     "v",
+     "Turn left at the bank."
+    ],
+    [
+     "turn right",
+     "لف يمين",
+     "v",
+     "Turn right after the school."
+    ],
+    [
+     "near",
+     "قريب",
+     "adj",
+     "Is there a pharmacy near here?"
+    ],
+    [
+     "far",
+     "بعيد",
+     "adj",
+     "Is it far from here?"
+    ],
+    [
+     "next to",
+     "جنب",
+     "prep",
+     "It is next to the station."
+    ],
+    [
+     "between",
+     "بين",
+     "prep",
+     "The bank is between the shop and the school."
+    ],
+    [
+     "on foot",
+     "على رجلك",
+     "phrase",
+     "It is five minutes on foot."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الأمر وحروف المكان",
+     "en": "Imperatives and prepositions of place"
+    },
+    "ar": "الأمر: بنبدأ بالفعل من غير فاعل:\nGo straight. / Turn left. / Take the second street.\nالنفي: Don't turn right.\nحروف المكان:\nnext to = جنب، between = بين (حاجتين)، in front of = قدام، behind = ورا، near = قريب من، opposite = قصاد.\nالسؤال: Where is ...? / Is there a ... near here?",
+    "en": "Imperatives start with the base verb. Prepositions: next to, between, in front of, behind, near, opposite.",
+    "table": [
+     [
+      "الكلمة",
+      "المعنى",
+      "مثال"
+     ],
+     [
+      "next to",
+      "جنب",
+      "The pharmacy is next to the station."
+     ],
+     [
+      "between",
+      "بين",
+      "The bank is between two shops."
+     ],
+     [
+      "opposite",
+      "قصاد",
+      "The café is opposite the metro."
+     ],
+     [
+      "behind",
+      "ورا",
+      "The car is behind the building."
+     ]
+    ],
+    "examples": [
+     [
+      "Go straight and turn left at the bank.",
+      "امشي على طول ولف شمال عند البنك."
+     ],
+     [
+      "Don't turn right, it is a one-way street.",
+      "متلفش يمين، ده شارع اتجاه واحد."
+     ],
+     [
+      "The pharmacy is between the bank and the café.",
+      "الصيدلية بين البنك والكافيه."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "between بتيجي مع حاجتين، و mid أو in the middle لو أكتر. لو قلت between المترو والبنك يبقى حاجتين بس.",
+      "en": "between joins two things."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "___ straight and turn left.",
+     [
+      "Go",
+      "Goes",
+      "Going",
+      "Went"
+     ],
+     0,
+     "الأمر بيبدأ بالفعل من غير فاعل.",
+     "Imperative: base verb."
+    ],
+    [
+     "The pharmacy is ___ to the station.",
+     [
+      "next",
+      "near",
+      "between",
+      "opposite"
+     ],
+     0,
+     "next to = جنب.",
+     "next to means beside."
+    ],
+    [
+     "The bank is ___ the shop and the school.",
+     [
+      "next",
+      "between",
+      "near",
+      "behind"
+     ],
+     1,
+     "بين حاجتين = between.",
+     "between two things."
+    ],
+    [
+     "___ turn right. It is a one-way street.",
+     [
+      "Do not",
+      "Not",
+      "No",
+      "Not to"
+     ],
+     0,
+     "نفي الأمر: Do not / Don't.",
+     "Negative imperative: Don't."
+    ],
+    [
+     "Is it far? — No, it is five minutes ___ foot.",
+     [
+      "on",
+      "in",
+      "by",
+      "at"
+     ],
+     0,
+     "on foot = على رجلك.",
+     "on foot."
+    ],
+    [
+     "There is a metro station ___ here.",
+     [
+      "near",
+      "nearly",
+      "next",
+      "between"
+     ],
+     0,
+     "near here = قريب من هنا.",
+     "near here."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب إزاي توصل من بيتك لأقرب مترو في 3 جمل.",
+      "en": "Write how to get from your home to the nearest metro in 3 sentences."
+     },
+     "hint": {
+      "ar": "Go straight ... / Turn left ... / It is next to ...",
+      "en": "Go straight ... / Turn left ... / It is next to ..."
+     },
+     "sample": "Go straight for two minutes. Turn left at the pharmacy. The metro station is next to the bank."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب سؤالين تسأل بيهم حد في الشارع عن مكان.",
+      "en": "Write two questions you would ask a stranger for a place."
+     },
+     "hint": {
+      "ar": "Excuse me, where is ...? / Is there a ... near here?",
+      "en": "Excuse me, where is ...? / Is there a ... near here?"
+     },
+     "sample": "Excuse me, where is the nearest pharmacy? Is there a bank near here?"
+    }
+   ]
+  },
+  {
+   "id": "a1-u5",
+   "title": {
+    "ar": "أول يوم في الشغل",
+    "en": "First day at work"
+   },
+   "sub": {
+    "ar": "تعرف على الفريق وتفهم شغلك",
+    "en": "Meeting the team and understanding the job"
+   },
+   "situation": {
+    "ar": "عمر أول يوم في شركة جديدة. الـ HR ورّاه مكتبه، وزمانه قابل منى اللي بتشتغل على نفس المشروع، وسألها بتعمل إيه.",
+    "en": "It is Omar's first day at a new company. HR shows him his desk, then he meets Mona, who works on the same project, and asks what she does."
+   },
+   "dialogue": [
+    [
+     "HR",
+     "Welcome to the team. This is your desk.",
+     "أهلاً بيك في الفريق. ده مكتبك."
+    ],
+    [
+     "Omar",
+     "Thank you. Who is my manager?",
+     "شكراً. مين مديري؟"
+    ],
+    [
+     "HR",
+     "Mr. Hany. He is in a meeting now.",
+     "أ. هاني. هو في اجتماع دلوقتي."
+    ],
+    [
+     "Mona",
+     "Hi, I am Mona. I am working on the same project.",
+     "أهلاً، أنا منى. بشتغل على نفس المشروع."
+    ],
+    [
+     "Omar",
+     "Nice to meet you. What do you do here?",
+     "تشرفت. بتعملي إيه هنا؟"
+    ],
+    [
+     "Mona",
+     "I check the reports every morning.",
+     "براجع التقارير كل صباح."
+    ],
+    [
+     "Omar",
+     "And I am learning the system today.",
+     "وأنا بتعلم النظام النهارده."
+    ]
+   ],
+   "vocab": [
+    [
+     "desk",
+     "مكتب",
+     "n",
+     "This is your desk."
+    ],
+    [
+     "manager",
+     "مدير",
+     "n",
+     "Who is my manager?"
+    ],
+    [
+     "meeting",
+     "اجتماع",
+     "n",
+     "He is in a meeting now."
+    ],
+    [
+     "project",
+     "مشروع",
+     "n",
+     "I am working on a new project."
+    ],
+    [
+     "report",
+     "تقرير",
+     "n",
+     "I check the reports every morning."
+    ],
+    [
+     "team",
+     "فريق",
+     "n",
+     "Welcome to the team."
+    ],
+    [
+     "colleague",
+     "زميل عمل",
+     "n",
+     "She is my colleague."
+    ],
+    [
+     "start",
+     "يبدأ",
+     "v",
+     "I start work at nine."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع البسيط مقابل المستمر",
+     "en": "Present simple vs present continuous"
+    },
+    "ar": "المضارع البسيط للحاجة المتكررة أو الثابتة:\nI check the reports every morning. — براجع التقارير كل صباح.\nكلمات بتدل عليه: every day, usually, always, sometimes.\nالمضارع المستمر للحاجة بتحصل دلوقتي أو مؤقتًا:\nI am learning the system today. — بتعلم النظام النهارده.\nشكله: am / is / are + الفعل + ing.\nكلمات بتدل عليه: now, today, this week, at the moment.",
+    "en": "Present simple for routines; present continuous for things happening now or temporarily. Signal words: every day/usually vs now/today.",
+    "table": [
+     [
+      "البسيط",
+      "المستمر",
+      "الفرق"
+     ],
+     [
+      "I work here.",
+      "I am working here today.",
+      "دائم / مؤقت"
+     ],
+     [
+      "She checks reports.",
+      "She is checking a report now.",
+      "روتين / دلوقتي"
+     ],
+     [
+      "They start at nine.",
+      "They are starting a new project.",
+      "موعد ثابت / حاجة جديدة"
+     ]
+    ],
+    "examples": [
+     [
+      "I usually start at nine, but today I am starting at ten.",
+      "عادةً ببدأ تسعة، بس النهارده ببدأ عشرة."
+     ],
+     [
+      "She is in a meeting now.",
+      "هي في اجتماع دلوقتي."
+     ],
+     [
+      "We check the reports every morning.",
+      "بنراجع التقارير كل صباح."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "لو الجملة فيها every day أو usually، متحطش ing. ولو فيها now أو at the moment، لازم ing.",
+      "en": "every day/usually → simple; now/at the moment → continuous."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "She ___ the reports every morning.",
+     [
+      "check",
+      "checks",
+      "checking",
+      "is check"
+     ],
+     1,
+     "she + الفعل + s في المضارع البسيط.",
+     "she + verb-s."
+    ],
+    [
+     "I ___ the system today.",
+     [
+      "learn",
+      "learns",
+      "am learning",
+      "learned"
+     ],
+     2,
+     "اليوم = مؤقت، فمضارع مستمر.",
+     "today = temporary: continuous."
+    ],
+    [
+     "He is in a meeting ___ .",
+     [
+      "every day",
+      "now",
+      "usually",
+      "always"
+     ],
+     1,
+     "now بتدل على المستمر.",
+     "now signals continuous."
+    ],
+    [
+     "What ___ you do here?",
+     [
+      "is",
+      "are",
+      "do",
+      "does"
+     ],
+     2,
+     "السؤال عن الشغل بـ do you.",
+     "do you for the question."
+    ],
+    [
+     "They ___ working on a new project this week.",
+     [
+      "is",
+      "are",
+      "do",
+      "does"
+     ],
+     1,
+     "they + are + ing، والضمير بيجي قبل are.",
+     "they are + -ing."
+    ],
+    [
+     "Mr. Hany ___ to the office at nine every day.",
+     [
+      "come",
+      "comes",
+      "coming",
+      "is come"
+     ],
+     1,
+     "he + الفعل + s.",
+     "he + verb-s."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن روتينك اليومي في الشغل أو الدراسة.",
+      "en": "Write 3 sentences about your daily work or study routine."
+     },
+     "hint": {
+      "ar": "I start at ... / I usually ... / I check ...",
+      "en": "I start at ... / I usually ... / I check ..."
+     },
+     "sample": "I start work at nine every day. I usually check my emails first. I have a meeting at eleven."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب جملتين عن حاجة بتعملها النهارده مختلفة عن روتينك.",
+      "en": "Write two sentences about something you are doing today that is different from your routine."
+     },
+     "hint": {
+      "ar": "Today I am ... / At the moment I am ...",
+      "en": "Today I am ... / At the moment I am ..."
+     },
+     "sample": "Today I am working from home. At the moment I am learning a new system."
+    }
+   ]
+  },
+  {
+   "id": "a1-u6",
+   "title": {
+    "ar": "في الدكتور",
+    "en": "At the doctor"
+   },
+   "sub": {
+    "ar": "توصف تعبك وتفهم النصيحة",
+    "en": "Describing symptoms and understanding advice"
+   },
+   "situation": {
+    "ar": "عمر صاحي بتعب وصداع وحرارة، راح عيادة قريبة. الدكتور سأله عن الكحة، وقاله يرتاح وياخد الدوا مرتين في اليوم.",
+    "en": "Omar wakes up with a headache and a fever and goes to a nearby clinic. The doctor asks about a cough and tells him to rest and take medicine twice a day."
+   },
+   "dialogue": [
+    [
+     "Doctor",
+     "What is the problem?",
+     "المشكلة إيه؟"
+    ],
+    [
+     "Omar",
+     "I have a headache and a fever.",
+     "عندي صداع وحرارة."
+    ],
+    [
+     "Doctor",
+     "Do you have a cough?",
+     "عندك كحة؟"
+    ],
+    [
+     "Omar",
+     "Yes, and I feel very tired.",
+     "أيوه، وحاسس إني تعبان جداً."
+    ],
+    [
+     "Doctor",
+     "You should rest and drink a lot of water.",
+     "لازم ترتاح وتشرب مية كتير."
+    ],
+    [
+     "Omar",
+     "Do I need medicine?",
+     "محتاج دوا؟"
+    ],
+    [
+     "Doctor",
+     "Yes, take this twice a day after food.",
+     "أيوه، خد ده مرتين في اليوم بعد الأكل."
+    ]
+   ],
+   "vocab": [
+    [
+     "headache",
+     "صداع",
+     "n",
+     "I have a headache."
+    ],
+    [
+     "fever",
+     "حرارة / سخونية",
+     "n",
+     "She has a fever."
+    ],
+    [
+     "cough",
+     "كحة",
+     "n",
+     "Do you have a cough?"
+    ],
+    [
+     "tired",
+     "تعبان",
+     "adj",
+     "I feel tired."
+    ],
+    [
+     "medicine",
+     "دوا",
+     "n",
+     "Do I need medicine?"
+    ],
+    [
+     "rest",
+     "يرتاح",
+     "v",
+     "You should rest."
+    ],
+    [
+     "twice a day",
+     "مرتين في اليوم",
+     "phrase",
+     "Take it twice a day."
+    ],
+    [
+     "appointment",
+     "موعد",
+     "n",
+     "I have an appointment at five."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "have / has والنصيحة بـ should",
+     "en": "have / has and advice with should"
+    },
+    "ar": "عندي / معايا: I have a headache. She has a fever.\nمع he / she / it بنقول has.\nالنصيحة: should + الفعل من غير to:\nYou should rest. — لازم / الأفضل ترتاح.\nالنفي: You shouldn't work today. — مش المفروض تشتغل النهارده.\nالسؤال: Should I take this before food?\nالفرق عن must: must أقوى وأقرب للأمر، should نصيحة.",
+    "en": "have/has for symptoms. should + base verb for advice; shouldn't for negative advice.",
+    "table": [
+     [
+      "الجملة",
+      "المعنى"
+     ],
+     [
+      "I have a headache.",
+      "عندي صداع"
+     ],
+     [
+      "She has a fever.",
+      "عندها حرارة"
+     ],
+     [
+      "You should rest.",
+      "لازم ترتاح"
+     ],
+     [
+      "You shouldn't drink coffee.",
+      "مش المفروض تشرب قهوة"
+     ],
+     [
+      "Should I take it now?",
+      "أخده دلوقتي؟"
+     ]
+    ],
+    "examples": [
+     [
+      "I have a headache and a fever.",
+      "عندي صداع وحرارة."
+     ],
+     [
+      "You should drink a lot of water.",
+      "لازم تشرب مية كتير."
+     ],
+     [
+      "You shouldn't go to work today.",
+      "مش المفروض تروح الشغل النهارده."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "بنقول have a headache / have a fever — بـ a. لكن بنقول have flu من غير a.",
+      "en": "have a headache, have a fever, but have flu."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ a headache.",
+     [
+      "have",
+      "has",
+      "am",
+      "do"
+     ],
+     0,
+     "مع I بنقول have.",
+     "I have."
+    ],
+    [
+     "You ___ rest today.",
+     [
+      "should",
+      "should to",
+      "are should",
+      "do should"
+     ],
+     0,
+     "بعد should الفعل من غير to.",
+     "should + base verb."
+    ],
+    [
+     "She ___ a fever.",
+     [
+      "have",
+      "has",
+      "having",
+      "is have"
+     ],
+     1,
+     "she معاها has.",
+     "she has."
+    ],
+    [
+     "Take the medicine ___ a day.",
+     [
+      "twice",
+      "two",
+      "second",
+      "twice time"
+     ],
+     0,
+     "مرتين في اليوم = twice a day.",
+     "twice a day."
+    ],
+    [
+     "You ___ drink cold water. It is bad for your throat.",
+     [
+      "should",
+      "shouldn't",
+      "don't should",
+      "not should"
+     ],
+     1,
+     "نصيحة بالنفي: shouldn't.",
+     "Negative advice: shouldn't."
+    ],
+    [
+     "___ I take this before food?",
+     [
+      "Should",
+      "Do",
+      "Am",
+      "Have"
+     ],
+     0,
+     "السؤال بالنصيحة بـ Should I ...?",
+     "Advice question: Should I ...?"
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل توصف فيها تعبك للدكتور.",
+      "en": "Write 3 sentences describing your symptoms to a doctor."
+     },
+     "hint": {
+      "ar": "I have a ... / I feel ... / It started ...",
+      "en": "I have a ... / I feel ... / It started ..."
+     },
+     "sample": "I have a bad headache and a fever. I feel very tired and I have a cough. It started two days ago."
+    },
+    {
+     "prompt": {
+      "ar": "اكتب نصيحتين لصاحبك اللي عنده برد.",
+      "en": "Write two pieces of advice for a friend who has a cold."
+     },
+     "hint": {
+      "ar": "You should ... / You shouldn't ...",
+      "en": "You should ... / You shouldn't ..."
+     },
+     "sample": "You should rest at home and drink a lot of water. You shouldn't go to work today."
+    }
+   ]
+  },
+  {
+   "id": "a1-u7",
+   "title": {
+    "ar": "في البنك",
+    "en": "At the bank"
+   },
+   "sub": {
+    "ar": "افتح حساب واسأل عن الفلوس",
+    "en": "Open an account and ask about money"
+   },
+   "situation": {
+    "ar": "عمر راح البنك يفتح حساب. الموظفة بتسأله أسئلة عن شغله وعنوانه، وبتشرحله المصاريف الشهرية.",
+    "en": "Omar goes to the bank to open an account. The clerk asks him questions about his job and address, and explains the monthly fees."
+   },
+   "dialogue": [
+    [
+     "Clerk",
+     "Good morning. How can I help you?",
+     "صباح الخير. أقدر أساعدك إزاي؟"
+    ],
+    [
+     "Omar",
+     "I want to open a bank account.",
+     "عايز أفتح حساب في البنك."
+    ],
+    [
+     "Clerk",
+     "Do you work in Cairo?",
+     "بتشتغل في القاهرة؟"
+    ],
+    [
+     "Omar",
+     "Yes, I work in a company near the station.",
+     "أيوه، بشتغل في شركة جنب المحطة."
+    ],
+    [
+     "Clerk",
+     "How much do you earn every month?",
+     "بتكسب كام كل شهر؟"
+    ],
+    [
+     "Omar",
+     "About eight thousand pounds.",
+     "حوالي تمنتلاف جنيه."
+    ],
+    [
+     "Clerk",
+     "Do you pay any fees for the account?",
+     "بتدفع مصاريف على الحساب؟"
+    ],
+    [
+     "Omar",
+     "No, the account is free for the first year.",
+     "لأ، الحساب مجاني في السنة الأولى."
+    ],
+    [
+     "Clerk",
+     "Perfect. Please sign here.",
+     "تمام. امضي هنا لو سمحت."
+    ]
+   ],
+   "vocab": [
+    [
+     "bank",
+     "بنك",
+     "n",
+     "The bank opens at nine."
+    ],
+    [
+     "account",
+     "حساب",
+     "n",
+     "I want to open an account."
+    ],
+    [
+     "clerk",
+     "موظف",
+     "n",
+     "The clerk is very helpful."
+    ],
+    [
+     "earn",
+     "يكسب",
+     "v",
+     "How much do you earn?"
+    ],
+    [
+     "pay",
+     "يدفع",
+     "v",
+     "I pay the rent every month."
+    ],
+    [
+     "fees",
+     "مصاريف",
+     "n",
+     "The fees are low."
+    ],
+    [
+     "free",
+     "مجاني",
+     "adj",
+     "The account is free."
+    ],
+    [
+     "sign",
+     "يمضي",
+     "v",
+     "Please sign here."
+    ],
+    [
+     "address",
+     "عنوان",
+     "n",
+     "What is your address?"
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "المضارع البسيط للسؤال، و how much / how many",
+     "en": "Present simple questions, and how much / how many"
+    },
+    "ar": "في السؤال بالمضارع البسيط بنستخدم do أو does في الأول: Do you work here? Does he live in Cairo?\nوبعد do / does الفعل بيرجع لأصله: Does she work? (مش works).\nhow much = للفلوس والحاجات اللي مش بتتعد: How much do you earn?\nhow many = للحاجات اللي بتتعد: How many brothers do you have?",
+    "en": "Form present simple questions with do or does: Do you work here? Does he live in Cairo? After do/does the verb has no s. Use how much for money and uncountable things, how many for things you can count.",
+    "table": [
+     [
+      "السؤال",
+      "الرد"
+     ],
+     [
+      "Do you work here?",
+      "Yes, I do."
+     ],
+     [
+      "Does he live in Cairo?",
+      "No, he does not."
+     ],
+     [
+      "How much do you earn?",
+      "About 8,000 pounds."
+     ],
+     [
+      "How many accounts do you have?",
+      "I have two."
+     ]
+    ],
+    "examples": [
+     [
+      "Do you pay any fees?",
+      "بتدفع مصاريف؟"
+     ],
+     [
+      "How much do you earn every month?",
+      "بتكسب كام كل شهر؟"
+     ],
+     [
+      "Does the bank open on Friday?",
+      "البنك بيفتح يوم الجمعة؟"
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "بعد does الفعل بيرجع لأصله: Does she work? مش Does she works?",
+      "en": "After does the verb loses its s."
+     },
+     {
+      "ar": "how much للفلوس، how many للعدد: How many brothers? How much money?",
+      "en": "how much for money, how many for countable things."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "___ you work in Cairo?",
+     [
+      "Do",
+      "Does",
+      "Are",
+      "Is"
+     ],
+     0,
+     "مع you بنستخدم Do.",
+     "With you the question uses Do."
+    ],
+    [
+     "___ he live near the bank?",
+     [
+      "Does",
+      "Do",
+      "Is",
+      "Are"
+     ],
+     0,
+     "مع he بنستخدم Does.",
+     "With he use Does."
+    ],
+    [
+     "How ___ do you earn every month?",
+     [
+      "much",
+      "many",
+      "long",
+      "old"
+     ],
+     0,
+     "الفلوس مش بتتعد، فبنستخدم much.",
+     "Money is uncountable, so much."
+    ],
+    [
+     "How ___ brothers do you have?",
+     [
+      "many",
+      "much",
+      "long",
+      "old"
+     ],
+     0,
+     "الإخوات بيتعدوا، فبنستخدم many.",
+     "Brothers are countable, so many."
+    ],
+    [
+     "Does she ___ at the bank?",
+     [
+      "work",
+      "works",
+      "working",
+      "worked"
+     ],
+     0,
+     "بعد does الفعل بيرجع لأصله.",
+     "After does the verb has no s."
+    ],
+    [
+     "The account is ___ for the first year.",
+     [
+      "free",
+      "freely",
+      "freedom",
+      "frees"
+     ],
+     0,
+     "بنوصف الحساب بالصفة free.",
+     "The adjective free describes the account."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن حسابك أو شغلك: بتعمل إيه، بتكسب كام، وبندفع إيه.",
+      "en": "Write 3 sentences about your job or account: what you do, how much you earn, and what you pay."
+     },
+     "hint": {
+      "ar": "استخدم: I work ... / I earn ... / I pay ... every month.",
+      "en": "Use: I work ... / I earn ... / I pay ... every month."
+     },
+     "sample": "I work in a small company in Cairo. I earn about eight thousand pounds every month. I pay two thousand pounds for my flat."
+    }
+   ]
+  },
+  {
+   "id": "a1-u8",
+   "title": {
+    "ar": "التاكسي والمواصلات",
+    "en": "Taxis and getting around"
+   },
+   "sub": {
+    "ar": "قول للسواق يوديك فين، وافهم الطريق",
+    "en": "Tell a driver where to go and follow the route"
+   },
+   "situation": {
+    "ar": "سارة راجعة من الشغل متأخرة، وبتاخد تاكسي من الميدان لبيتها. السواق بيسألها عن الطريق، وهي بتوصفله.",
+    "en": "Sara is going home late from work and takes a taxi from the square to her flat. The driver asks about the route and she describes it."
+   },
+   "dialogue": [
+    [
+     "Driver",
+     "Where to?",
+     "رايح فين؟"
+    ],
+    [
+     "Sara",
+     "To Abbas Street, please. Near the pharmacy.",
+     "لشارع عباس لو سمحت. جنب الصيدلية."
+    ],
+    [
+     "Driver",
+     "Go straight or turn right here?",
+     "أروح على طول ولا ألف يمين هنا؟"
+    ],
+    [
+     "Sara",
+     "Go straight, then turn left at the traffic light.",
+     "روح على طول، وبعدين خد شمال عند الإشارة."
+    ],
+    [
+     "Driver",
+     "Is it far from here?",
+     "هو بعيد من هنا؟"
+    ],
+    [
+     "Sara",
+     "No, about ten minutes.",
+     "لأ، حوالي عشر دقايق."
+    ],
+    [
+     "Driver",
+     "Stop here?",
+     "أقف هنا؟"
+    ],
+    [
+     "Sara",
+     "Yes, please stop after the corner.",
+     "أيوه، قف بعد الناصية لو سمحت."
+    ],
+    [
+     "Driver",
+     "That is forty pounds.",
+     "يبقى أربعين جنيه."
+    ]
+   ],
+   "vocab": [
+    [
+     "taxi",
+     "تاكسي",
+     "n",
+     "We took a taxi to the station."
+    ],
+    [
+     "street",
+     "شارع",
+     "n",
+     "I live on a quiet street."
+    ],
+    [
+     "turn",
+     "يلف",
+     "v",
+     "Turn left at the light."
+    ],
+    [
+     "left",
+     "شمال",
+     "n",
+     "Turn left here."
+    ],
+    [
+     "right",
+     "يمين",
+     "n",
+     "The bank is on the right."
+    ],
+    [
+     "straight",
+     "على طول",
+     "adv",
+     "Go straight for two minutes."
+    ],
+    [
+     "corner",
+     "ناصية",
+     "n",
+     "Stop after the corner."
+    ],
+    [
+     "traffic light",
+     "إشارة",
+     "n",
+     "Wait at the traffic light."
+    ],
+    [
+     "far",
+     "بعيد",
+     "adj",
+     "Is it far from here?"
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الأمر وفين، وحروف الحركة",
+     "en": "Imperatives and prepositions of movement"
+    },
+    "ar": "لو عايز تقول لحد يعمل حاجة، استخدم الفعل من غير to: Go straight. Turn left. Stop here.\nوللنفي: Do not turn right. أو Don't turn right.\nوللأدب بنضيف please: Stop here, please.\nحروف الحركة: to = لـ (to the station)، at = عند (at the corner)، from = من (from the bank).",
+    "en": "Give instructions with the verb alone: Go straight. Turn left. Stop here. Negative: Don't turn right. Add please to be polite. Prepositions: to the station, at the corner, from the bank.",
+    "table": [
+     [
+      "الأمر",
+      "المعنى"
+     ],
+     [
+      "Go straight.",
+      "روح على طول."
+     ],
+     [
+      "Turn left.",
+      "خد شمال."
+     ],
+     [
+      "Don't turn right.",
+      "متلفش يمين."
+     ],
+     [
+      "Stop here, please.",
+      "قف هنا لو سمحت."
+     ]
+    ],
+    "examples": [
+     [
+      "Turn left at the traffic light.",
+      "خد شمال عند الإشارة."
+     ],
+     [
+      "Do not turn right after the bridge.",
+      "متلفش يمين بعد الكوبري."
+     ],
+     [
+      "Is it far from the bank?",
+      "هو بعيد من البنك؟"
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "الأمر بيبقى الفعل لوحده من غير to ومن غير s.",
+      "en": "The imperative is the bare verb."
+     },
+     {
+      "ar": "لما تطلب من حد بأدب ضيف please في الآخر.",
+      "en": "Add please at the end to be polite."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "___ straight for two minutes.",
+     [
+      "Go",
+      "Going",
+      "To go",
+      "Goes"
+     ],
+     0,
+     "الأمر بيبقى الفعل لوحده.",
+     "The imperative is the bare verb."
+    ],
+    [
+     "___ left at the light.",
+     [
+      "Turn",
+      "Turning",
+      "Turns",
+      "To turn"
+     ],
+     0,
+     "الأمر من غير s.",
+     "No s in the imperative."
+    ],
+    [
+     "___ turn right. It is a one-way street.",
+     [
+      "Do not",
+      "Not",
+      "No",
+      "Does not"
+     ],
+     0,
+     "النفي في الأمر بـ Do not.",
+     "Negate imperatives with Do not."
+    ],
+    [
+     "The bank is ___ the right.",
+     [
+      "on",
+      "in",
+      "at",
+      "to"
+     ],
+     0,
+     "على اليمين بنقول on the right.",
+     "On the right."
+    ],
+    [
+     "Stop ___ the corner, please.",
+     [
+      "at",
+      "on",
+      "to",
+      "from"
+     ],
+     0,
+     "عند الناصية بنقول at.",
+     "At the corner."
+    ],
+    [
+     "Is it far ___ here?",
+     [
+      "from",
+      "to",
+      "at",
+      "of"
+     ],
+     0,
+     "بعيد من بنقول far from.",
+     "Far from."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل: اوصف الطريق من بيتك لأقرب صيدلية.",
+      "en": "Write 3 sentences describing the way from your home to the nearest pharmacy."
+     },
+     "hint": {
+      "ar": "استخدم: Go straight. / Turn left. / It is next to ...",
+      "en": "Use: Go straight. / Turn left. / It is next to ..."
+     },
+     "sample": "Go straight from my house for two minutes. Turn left at the traffic light. The pharmacy is on the right, next to the bank."
+    }
+   ]
+  },
+  {
+   "id": "a1-u9",
+   "title": {
+    "ar": "في الصيدلية",
+    "en": "At the pharmacy"
+   },
+   "sub": {
+    "ar": "اشتكي من وجع، وخد الدوا صح",
+    "en": "Say what hurts and get the right medicine"
+   },
+   "situation": {
+    "ar": "كريم عنده صداع وكحة من يومين. راح الصيدلية، والصيدلي سأله أسئلة قبل ما يديله دوا ويشرحله الجرعة.",
+    "en": "Karim has had a headache and a cough for two days. He goes to the pharmacy, and the pharmacist asks questions before giving him medicine and explaining the dose."
+   },
+   "dialogue": [
+    [
+     "Pharmacist",
+     "Good evening. How can I help you?",
+     "مساء الخير. أقدر أساعدك إزاي؟"
+    ],
+    [
+     "Karim",
+     "I have a bad headache and a cough.",
+     "عندي صداع جامد وكحة."
+    ],
+    [
+     "Pharmacist",
+     "Do you have a fever?",
+     "عندك سخونية؟"
+    ],
+    [
+     "Karim",
+     "No, but I feel very tired.",
+     "لأ، بس حاسس بإجهاد شديد."
+    ],
+    [
+     "Pharmacist",
+     "Take this medicine twice a day after food.",
+     "خد الدوا ده مرتين في اليوم بعد الأكل."
+    ],
+    [
+     "Karim",
+     "How many tablets do I take?",
+     "آخد كام قرص؟"
+    ],
+    [
+     "Pharmacist",
+     "One tablet in the morning and one at night.",
+     "قرص الصبح وقرص بالليل."
+    ],
+    [
+     "Karim",
+     "Do I need a prescription for this?",
+     "محتاج روشتة للدوا ده؟"
+    ],
+    [
+     "Pharmacist",
+     "No, it is free. Drink a lot of water too.",
+     "لأ، ده من غير روشتة. واشرب مية كتير كمان."
+    ]
+   ],
+   "vocab": [
+    [
+     "pharmacy",
+     "صيدلية",
+     "n",
+     "The pharmacy is open late."
+    ],
+    [
+     "headache",
+     "صداع",
+     "n",
+     "I have a bad headache."
+    ],
+    [
+     "cough",
+     "كحة",
+     "n",
+     "This cough is getting worse."
+    ],
+    [
+     "fever",
+     "سخونية",
+     "n",
+     "She has a high fever."
+    ],
+    [
+     "medicine",
+     "دوا",
+     "n",
+     "Take the medicine after food."
+    ],
+    [
+     "tablet",
+     "قرص",
+     "n",
+     "Take one tablet a day."
+    ],
+    [
+     "prescription",
+     "روشتة",
+     "n",
+     "You need a prescription for this."
+    ],
+    [
+     "twice",
+     "مرتين",
+     "adv",
+     "Take it twice a day."
+    ],
+    [
+     "tired",
+     "مجهد",
+     "adj",
+     "I feel tired today."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "a / an / the واللي بيتعد واللي مش بيتعد",
+     "en": "a, an, the, and countable nouns"
+    },
+    "ar": "a قبل الحاجة اللي بتتعد ومفردة: a headache, a tablet.\nan قبل الحروف المتحركة (a, e, i, o, u): an egg, an hour.\nthe لما بنتكلم عن حاجة معروفة أو ذكرناها قبل كده: Take the medicine.\nوفي حاجات مش بتتعد ومبتاخدش a: water, medicine, bread. بنقول some water أو a lot of water.",
+    "en": "Use a before a singular countable noun (a headache, a tablet) and an before a vowel sound (an egg, an hour). Use the for something already known. Uncountable nouns (water, medicine, bread) take no a: say some water or a lot of water.",
+    "table": [
+     [
+      "القاعدة",
+      "مثال"
+     ],
+     [
+      "a + حاجة بتتعد",
+      "a tablet"
+     ],
+     [
+      "an + حرف متحرك",
+      "an hour"
+     ],
+     [
+      "the + معروف",
+      "the medicine"
+     ],
+     [
+      "مش بيتعد",
+      "water, bread"
+     ]
+    ],
+    "examples": [
+     [
+      "Take one tablet twice a day.",
+      "خد قرص مرتين في اليوم."
+     ],
+     [
+      "Do you have a fever?",
+      "عندك سخونية؟"
+     ],
+     [
+      "Drink a lot of water.",
+      "اشرب مية كتير."
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "an قبل الصوت المتحرك مش الحرف: an hour (الـ h مش بتتنطق).",
+      "en": "an goes before a vowel sound: an hour."
+     },
+     {
+      "ar": "الحاجات اللي مش بتتعد زي water و medicine مبتاخدش a ولا جمع بـ s.",
+      "en": "Uncountable nouns take no a and no plural s."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I have ___ bad headache.",
+     [
+      "a",
+      "an",
+      "the",
+      "some"
+     ],
+     0,
+     "headache مفرد وبيتعد، فبنستخدم a.",
+     "Singular countable: a."
+    ],
+    [
+     "She waited for ___ hour at the clinic.",
+     [
+      "an",
+      "a",
+      "the",
+      "some"
+     ],
+     0,
+     "hour بتبدأ بصوت متحرك، فبنستخدم an.",
+     "Vowel sound takes an."
+    ],
+    [
+     "Take ___ medicine after food.",
+     [
+      "the",
+      "a",
+      "an",
+      "some of"
+     ],
+     0,
+     "بنينا ذكرنا الدوا، فبنستخدم the.",
+     "Already mentioned: the."
+    ],
+    [
+     "Drink ___ water every day.",
+     [
+      "a lot of",
+      "a",
+      "an",
+      "many"
+     ],
+     0,
+     "water مش بتتعد، فبنقول a lot of.",
+     "Uncountable takes a lot of."
+    ],
+    [
+     "Do you have ___ fever?",
+     [
+      "a",
+      "an",
+      "the",
+      "many"
+     ],
+     0,
+     "fever مفرد، فبنستخدم a.",
+     "fever is countable here."
+    ],
+    [
+     "I need two ___ for the pain.",
+     [
+      "tablets",
+      "tablet",
+      "tablet s",
+      "a tablets"
+     ],
+     0,
+     "بعد two الاسم جمع بـ s.",
+     "After two the noun is plural."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل: بتحس بإيه لما تتعب، بتروح فين، وبتاخد إيه.",
+      "en": "Write 3 sentences: how you feel when you are ill, where you go, and what you take."
+     },
+     "hint": {
+      "ar": "استخدم: I have a ... / I go to the pharmacy. / I take a tablet ...",
+      "en": "Use: I have a ... / I go to the pharmacy. / I take a tablet ..."
+     },
+     "sample": "When I am ill, I have a headache and a cough. I go to the pharmacy near my house. I take a tablet twice a day and drink a lot of water."
+    }
+   ]
+  },
+  {
+   "id": "a1-u10",
+   "title": {
+    "ar": "حكاية الويك إند",
+    "en": "Talking about the weekend"
+   },
+   "sub": {
+    "ar": "احكي عن حاجة عملتها الأسبوع اللي فات",
+    "en": "Say what you did last weekend"
+   },
+   "situation": {
+    "ar": "منى بتتصل بندى صباح الأحد، وبتسألها عن الويك إند اللي فات في إسكندرية. ندى بتحكيها عملت إيه بالتفصيل.",
+    "en": "Mona calls Nada on Sunday morning and asks about her weekend in Alexandria. Nada tells her exactly what she did."
+   },
+   "dialogue": [
+    [
+     "Mona",
+     "Hello Nada. How was your weekend?",
+     "أهلا ندى. الويك إند كان عامل إيه؟"
+    ],
+    [
+     "Nada",
+     "It was great. I visited my sister in Alexandria.",
+     "كان جميل. زرت أختي في إسكندرية."
+    ],
+    [
+     "Mona",
+     "What did you do there?",
+     "عملتوا إيه هناك؟"
+    ],
+    [
+     "Nada",
+     "We walked on the corniche and we cooked dinner at home.",
+     "اتمشينا على الكورنيش وطبخنا عشا في البيت."
+    ],
+    [
+     "Mona",
+     "Did you go to the sea?",
+     "روحتوا البحر؟"
+    ],
+    [
+     "Nada",
+     "Yes, we watched the sunset on Saturday evening.",
+     "أيوه، اتفرجنا على الغروب يوم السبت بالليل."
+    ],
+    [
+     "Mona",
+     "Did you take any photos?",
+     "صورتوا صور؟"
+    ],
+    [
+     "Nada",
+     "I took a lot of photos. I will show you tomorrow.",
+     "صورت صور كتير. هوريهملك بكرة."
+    ]
+   ],
+   "vocab": [
+    [
+     "weekend",
+     "ويك إند",
+     "n",
+     "I had a quiet weekend."
+    ],
+    [
+     "visit",
+     "يزور",
+     "v",
+     "I visited my sister."
+    ],
+    [
+     "walk",
+     "يمشي",
+     "v",
+     "We walked on the corniche."
+    ],
+    [
+     "cook",
+     "يطبخ",
+     "v",
+     "She cooked dinner."
+    ],
+    [
+     "watch",
+     "يتفرج",
+     "v",
+     "We watched the sunset."
+    ],
+    [
+     "sunset",
+     "غروب",
+     "n",
+     "The sunset was beautiful."
+    ],
+    [
+     "photo",
+     "صورة",
+     "n",
+     "I took a lot of photos."
+    ],
+    [
+     "last",
+     "اللي فات",
+     "adj",
+     "Last weekend was busy."
+    ],
+    [
+     "great",
+     "جميل / عظيم",
+     "adj",
+     "The trip was great."
+    ]
+   ],
+   "grammar": {
+    "title": {
+     "ar": "الماضي البسيط للأفعال العادية",
+     "en": "The past simple with regular verbs"
+    },
+    "ar": "عشان تحكي عن حاجة خلصت، بناخد الفعل وبنضيف ed: visit → visited, walk → walked, cook → cooked.\nوكل الأفعال (I, you, he, she) بتاخد نفس الشكل في الماضي: she visited, they visited.\nوالسؤال: Did you visit? وبعد did الفعل بيرجع لأصله.\nوالنفي: I did not visit. أو I didn't visit.",
+    "en": "For finished actions add ed: visit → visited, walk → walked, cook → cooked. Every subject takes the same past form: she visited, they visited. Questions use did + base verb, and negatives use did not (didn't) + base verb.",
+    "table": [
+     [
+      "المضارع",
+      "الماضي"
+     ],
+     [
+      "visit",
+      "visited"
+     ],
+     [
+      "walk",
+      "walked"
+     ],
+     [
+      "cook",
+      "cooked"
+     ],
+     [
+      "watch",
+      "watched"
+     ]
+    ],
+    "examples": [
+     [
+      "I visited my sister in Alexandria.",
+      "زرت أختي في إسكندرية."
+     ],
+     [
+      "We walked on the corniche.",
+      "اتمشينا على الكورنيش."
+     ],
+     [
+      "Did you take any photos?",
+      "صورت صور؟"
+     ]
+    ],
+    "tips": [
+     {
+      "ar": "في الماضي مفيش فرق بين he و they: he visited, they visited.",
+      "en": "In the past every subject is the same."
+     },
+     {
+      "ar": "بعد did الفعل بيرجع لأصله: Did you visit? مش Did you visited?",
+      "en": "After did the verb is the base form."
+     }
+    ]
+   },
+   "questions": [
+    [
+     "I ___ my sister last weekend.",
+     [
+      "visited",
+      "visit",
+      "visiting",
+      "visits"
+     ],
+     0,
+     "حاجة خلصت، فبنستخدم الماضي visited.",
+     "Finished action takes the past."
+    ],
+    [
+     "We ___ on the corniche for an hour.",
+     [
+      "walked",
+      "walk",
+      "walking",
+      "walks"
+     ],
+     0,
+     "الماضي بنضيف ed.",
+     "Past: add ed."
+    ],
+    [
+     "___ you go to the sea?",
+     [
+      "Did",
+      "Do",
+      "Does",
+      "Are"
+     ],
+     0,
+     "السؤال في الماضي بـ Did.",
+     "Past questions use Did."
+    ],
+    [
+     "She did not ___ dinner at home.",
+     [
+      "cook",
+      "cooked",
+      "cooking",
+      "cooks"
+     ],
+     0,
+     "بعد did not الفعل بيرجع لأصله.",
+     "After did not use the base verb."
+    ],
+    [
+     "We ___ the sunset on Saturday.",
+     [
+      "watched",
+      "watch",
+      "watching",
+      "watches"
+     ],
+     0,
+     "الماضي watched.",
+     "Past: watched."
+    ],
+    [
+     "They ___ a lot of photos.",
+     [
+      "took",
+      "take",
+      "taked",
+      "taken"
+     ],
+     0,
+     "take فعل شاذ، وماضيه took.",
+     "take is irregular: took."
+    ]
+   ],
+   "writing": [
+    {
+     "prompt": {
+      "ar": "اكتب 3 جمل عن الويك إند اللي فات: عملت إيه، روحت فين، وقعدت مع مين.",
+      "en": "Write 3 sentences about last weekend: what you did, where you went, and who you were with."
+     },
+     "hint": {
+      "ar": "استخدم: I visited ... / I walked ... / I watched ...",
+      "en": "Use: I visited ... / I walked ... / I watched ..."
+     },
+     "sample": "Last weekend I visited my friend in Cairo. We walked in the park and cooked dinner together. I watched a film at night and slept early."
+    }
+   ]
+  }
+ ]
 }
