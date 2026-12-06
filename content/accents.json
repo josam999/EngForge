@@ -306,6 +306,15 @@
    ],
    "listen": [
     {
+     "en": "The class is on Monday.",
+     "brIpa": "/ðə klɑːs ɪz ɒn ˈmʌndeɪ/",
+     "amIpa": "/ðə klæs ɪz ɑːn ˈmʌndeɪ/",
+     "note": {
+      "ar": "دي جملة من التسجيلات الموجودة (بريطاني). اسمع class: بريطاني /ɑː/ وأمريكي /æ/. الصوت الأمريكي لسه مش متسجل.",
+      "en": "A sentence from the existing recordings (British). Listen to class: British /ɑː/, American /æ/. The American audio is not recorded yet."
+     }
+    },
+    {
      "en": "I can't dance after the lesson.",
      "brIpa": "/aɪ kɑːnt dɑːns ˈɑːftə ðə ˈlesn/",
      "amIpa": "/aɪ kænt dæns ˈæftɚ ðə ˈlesn/",
@@ -782,6 +791,15 @@
     }
    ],
    "listen": [
+    {
+     "en": "Would you like some water?",
+     "brIpa": "/wʊdʒə laɪk səm ˈwɔːtə/",
+     "amIpa": "/wʊdʒə laɪk səm ˈwɔːɾɚ/",
+     "note": {
+      "ar": "اسمع water: البريطاني t واضحة، والأمريكي رفة /ɾ/ وبعدها r. واسمع would you بقت /wʊdʒə/.",
+      "en": "Listen to water: British keeps a clear t, American flaps it /ɾ/ and colours the final r. And would you becomes /wʊdʒə/."
+     }
+    },
     {
      "en": "I can't park the car here.",
      "brIpa": "/aɪ kɑːnt pɑːk ðə kɑː hɪə/",
@@ -1334,6 +1352,15 @@
    ],
    "listen": [
     {
+     "en": "How was your flat hunt last month?",
+     "brIpa": "/haʊ wəz jɔː flæt hʌnt lɑːst mʌnθ/",
+     "amIpa": "/haʊ wəz jʊr flæt hʌnt læst mʌnθ/",
+     "note": {
+      "ar": "اسمع last: /ɑː/ بريطاني و/æ/ أمريكي. وكمان your: البريطاني /jɔː/ والأمريكي /jʊr/.",
+      "en": "Listen to last: British /ɑː/, American /æ/. And your: British /jɔː/, American /jʊr/."
+     }
+    },
+    {
      "en": "The lorry stopped at the petrol station.",
      "brIpa": "/ðə ˈlɒri stɒpt ət ðə ˈpetrəl ˈsteɪʃn/",
      "amIpa": "/ðə ˈlɔːri stɑːpt ət ðə ˈɡæs ˈsteɪʃn/",
@@ -1878,6 +1905,15 @@
    ],
    "listen": [
     {
+     "en": "I asked for a refund.",
+     "brIpa": "/aɪ ˈɑːskt fər ə ˈriːfʌnd/",
+     "amIpa": "/aɪ ˈæskt fɚ ə ˈriːfʌnd/",
+     "note": {
+      "ar": "اسمع asked: الحرف a بريطاني /ɑː/ وأمريكي /æ/، والـ k ممكن تختفي في الكلام السريع. وfor بتبقى خفيفة في اللكنتين.",
+      "en": "Listen to asked: British /ɑː/, American /æ/, and the k can drop in fast speech. And for is weak in both accents."
+     }
+    },
+    {
      "en": "I have just sent the report to the office.",
      "brIpa": "/aɪv dʒʌst sent ðə rɪˈpɔːt tə ði ˈɒfɪs/",
      "amIpa": "/aɪv dʒʌst sent ðə rɪˈpɔːrt tə ði ˈɑːfɪs/",
@@ -2040,8 +2076,8 @@
       }
      ],
      "note": {
-      "ar": "الاتنين بينبروا الكلمة المهمة، لكن البريطاني عنده مدى صوتي أوسع وبيطلع وينزل أكتر، والأمريكي أهدى وأقرب لمستوى واحد. الفرق ده في النغمة مش في القواعد.",
-      "en": "Both stress the important word, but British uses a wider pitch range with more ups and downs, while American stays flatter and more level. The difference is in the melody, not in the grammar."
+      "ar": "اللكنتين بينبروا الكلمة المهمة، بس كاتجاه عام البريطاني بيمدّح في الطبقة الصوتية أكتر والأمريكي بيبقى أفلت. الفرق في النغمة مش في القواعد، وبيختلف من منطقة لمتكلم.",
+      "en": "Both stress the important word, but as a tendency British uses a wider pitch range with more ups and downs, while American stays flatter and more level. The difference is in the melody, not in the grammar, and it varies by region and speaker."
      },
      "tip": {
       "ar": "القاعدة العملية: نبر الكلمة اللي بتغيّر المعنى، وسيب الباقي أسرع وأضعف.",
@@ -3188,7 +3224,7 @@
       {
        "w": "twenty",
        "br": "[ˈtwenti]",
-       "am": "[ˈtwʌ̃ni]"
+       "am": "[ˈtwɛ̃ni]"
       },
       {
        "w": "winter",
