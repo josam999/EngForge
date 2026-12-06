@@ -15,6 +15,7 @@ const audioReady = (async () => {
   return audioMap;
 })();
 let audioEl = null;
+export const audioReadyPromise = audioReady;
 
 export function hasRecording(text) {
   return !!(audioMap && text && audioMap[String(text).trim()]);

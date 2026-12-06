@@ -1139,6 +1139,8 @@ async function renderAccent(my, levelId) {
   if (my !== routeToken) return;
   const lv = await loadLevel(levelId).catch(() => null);
   if (my !== routeToken) return;
+  if (tts.audioReadyPromise) await tts.audioReadyPromise;
+  if (my !== routeToken) return;
   const m = (data.levels || {})[levelId];
   if (!m) { v.innerHTML = `<div class="empty"><div class="big">🎧</div><p>${esc(isAr() ? 'مفيش محتوى لكنة للمستوى ده.' : 'No accent module for this level.')}</p><a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`; return; }
   if (accState.levelId !== levelId) { accState.levelId = levelId; accState.picks = {}; }
