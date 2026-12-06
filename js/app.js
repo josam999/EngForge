@@ -189,6 +189,7 @@ function normalizeLevel(raw) {
 }
 function normalizePlacement(raw) {
   return {
+    areas: raw.areas || [],
     questions: (raw.questions || []).map(q => Array.isArray(q)
       ? { q: q[0], opts: q[1], a: q[2], exp: { ar: q[3] || '', en: q[4] || '' }, level: q[5] || 'a1' }
       : Object.assign({}, q, { exp: bi(q.exp) }))
@@ -761,17 +762,19 @@ async function renderTest(my) {
 
   const i = testRun.i;
   const q = qs[i];
-  if (!q) { return renderTestResult(qs); }
+  if (!q) { return renderTestResult(qs, data); }
   const pct = Math.round(i / qs.length * 100);
   view().innerHTML = `
     <div class="test-progress"><span class="tiny muted">${esc(t('test.q', { a: i + 1, b: qs.length }))}</span><span class="bar"><i style="width:${pct}%"></i></span></div>
     <div class="qcard">
       <div class="qmeta"><span class="qnum">${esc(q.level ? q.level.toUpperCase() : '')}</span></div>
+      ${q.audio ? `<div style="margin:4px 0 8px"><button class="btn btn-soft" data-play="${esc(q.audio)}">🔊 ${esc(isAr() ? 'اسمع الجملة' : 'Play the sentence')}</button></div>` : ''}
       <div class="qtext">${esc(q.q)}</div>
       <div class="opts">${q.opts.map((o, oi) => `<button class="opt" data-tq="${oi}"><span class="key">${'ABCD'[oi]}</span><span class="otxt">${esc(o)}</span></button>`).join('')}</div>
     </div>
     <p class="tiny muted center" style="margin-top:12px">${esc(isAr() ? 'مفيش شرح في النص، النتيجة في الآخر.' : 'No feedback during the test. Result at the end.')}</p>`;
 
+  $$('[data-play]').forEach(b => b.addEventListener('click', () => tts.speak(b.dataset.play)));
   $$('[data-tq]').forEach(b => b.addEventListener('click', () => {
     testRun.answers.push(+b.dataset.tq);
     testRun.i++;
@@ -779,41 +782,111 @@ async function renderTest(my) {
   }));
 }
 
-function renderTestResult(qs) {
-  const answers = testRun.answers;
-  const byLevel = {};
-  let score = 0;
+const PLACE_LEVELS = ['starter', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+const PLACE_BLURB = {
+  starter: { ar: 'بتعرف كلمات وجُمل قصيرة، والخطوة الجاية الحروف والأساسيات.', en: 'You know words and short sentences; the next step is the basics.' },
+  a1: { ar: 'بتتكلم في المواقف اليومية البسيطة، زي التعريف بنفسك والطلب في مطعم.', en: 'You handle simple everyday situations: introducing yourself, ordering.' },
+  a2: { ar: 'بتتعامل مع الحياة اليومية: سفر، مواعيد، ومحادثات قصيرة عن نفسك.', en: 'You cope with daily life: travel, appointments, short chats.' },
+  b1: { ar: 'بتشتغل بالإنجليزي: إيميلات، اجتماعات قصيرة، وتعبّر عن رأيك.', en: 'You work in English: emails, short meetings, opinions.' },
+  b2: { ar: 'بتفهم نصوص ومحادثات أطول، وبتناقش وتدافع عن رأيك بثقة.', en: 'You follow longer texts and talks, argue and defend a view.' },
+  c1: { ar: 'بتستخدم الإنجليزي بمرونة في الشغل والدراسة، والفروق الدقيقة بقت في إيدك.', en: 'You use English flexibly at work and study, with fine shades of meaning.' },
+  c2: { ar: 'مستوى قريب من الناطق الأصلي: بتقرأ وبتكتب وبتفهم كل الاختلافات الدقيقة.', en: 'Near-native: you read, write and catch the fine distinctions.' }
+};
+
+function placeStats(qs, answers) {
+  const byArea = {}, byLevel = {};
   qs.forEach((q, i) => {
+    const ok = answers[i] === q.a;
+    const a = q.area || 'other';
+    byArea[a] = byArea[a] || { n: 0, c: 0 };
+    byArea[a].n++; if (ok) byArea[a].c++;
     const lv = q.level || 'a1';
-    byLevel[lv] = byLevel[lv] || { c: 0, n: 0 };
-    byLevel[lv].n++;
-    if (answers[i] === q.a) { byLevel[lv].c++; score++; }
+    byLevel[lv] = byLevel[lv] || { n: 0, c: 0 };
+    byLevel[lv].n++; if (ok) byLevel[lv].c++;
   });
-  const order = ['starter', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
-  let recommend = 'starter';
-  for (const lv of order) {
-    const s = byLevel[lv];
-    if (!s) continue;
-    if (s.c / s.n >= 0.6) recommend = lv; else break;
+  return { byArea, byLevel };
+}
+
+/* the level is the highest one where everything up to and including it is
+   answered well, so a thin bank for one level cannot swing the verdict */
+function placeVerdict(qs, answers) {
+  const order = PLACE_LEVELS;
+  let verdict = 'starter';
+  for (let i = 0; i < order.length; i++) {
+    let n = 0, c = 0;
+    qs.forEach((q, k) => {
+      const lv = q.level || 'a1';
+      if (order.indexOf(lv) <= i) { n++; if (answers[k] === q.a) c++; }
+    });
+    if (n >= 3 && c / n >= 0.7) verdict = order[i];
   }
-  if (recommend === 'starter' && (byLevel.starter ? byLevel.starter.c / byLevel.starter.n >= 0.6 : true) && byLevel.a1 && byLevel.a1.c / byLevel.a1.n >= 0.6) recommend = 'a1';
-  store.get().placement = { level: recommend, score, total: qs.length, at: new Date().toISOString() };
+  return verdict;
+}
+
+function renderTestResult(qs, data) {
+  const answers = testRun.answers;
+  const areas = (data && data.areas) || [];
+  const { byArea } = placeStats(qs, answers);
+  let score = 0;
+  qs.forEach((q, i) => { if (answers[i] === q.a) score++; });
+  const recommend = placeVerdict(qs, answers);
+  const blurb = PLACE_BLURB[recommend] || { ar: '', en: '' };
+
+  const weak = [], strong = [], thin = [];
+  areas.forEach(a => {
+    const s = byArea[a.id];
+    if (!s) return;
+    if (s.n < 3) { thin.push({ a, s }); return; }
+    if (s.c <= s.n - 2) weak.push({ a, s });
+    else if (s.c === s.n) strong.push({ a, s });
+  });
+  weak.sort((x, y) => x.s.c - y.s.c);
+
+  store.get().placement = {
+    level: recommend, score, total: qs.length, at: new Date().toISOString(),
+    weak: weak.map(w => w.a.id), strong: strong.map(s => s.a.id),
+    areas: areas.map(a => ({ id: a.id, c: (byArea[a.id] || {}).c || 0, n: (byArea[a.id] || {}).n || 0 }))
+  };
   store.addXp(5);
   store.touchStreak();
   store.saveNow();
   updateChips();
   testRun = null;
 
-  const rows = order.filter(l => byLevel[l]).map(l => `<div class="kv"><span>${l.toUpperCase()}</span><b class="num">${byLevel[l].c} / ${byLevel[l].n}</b></div>`).join('');
+  const linkChip = (a) => (a.links || []).map(l => {
+    const href = l.href ? l.href.replace('{level}', recommend) : `#/unit/${l.level}/${l.unit}/grammar`;
+    const label = l.href ? L({ ar: l.title, en: l.titleEn || l.title }) : `${l.level.toUpperCase()} · ${l.title}`;
+    return `<a class="btn btn-ghost btn-sm" dir="${l.href ? 'rtl' : 'ltr'}" href="${esc(href)}">${esc(label)}</a>`;
+  }).join('');
+
+  const weakHtml = weak.length ? weak.map(w => `<div class="card" style="margin-bottom:10px">
+      <div class="kv"><b>${esc(L({ ar: w.a.ar, en: w.a.en }))}</b><span class="num">${w.s.c} / ${w.s.n}</span></div>
+      <div class="btn-row" style="margin-top:8px;flex-wrap:wrap">${linkChip(w.a)}</div>
+    </div>`).join('') : `<p class="muted">${esc(isAr() ? 'مفيش نقطة ضعف واضحة في الاختبار ده.' : 'No clear weak area in this run.')}</p>`;
+
+  const strongHtml = strong.length ? `<div class="card"><div class="tiny muted" style="margin-bottom:6px">${esc(isAr() ? 'قوي فيها' : 'Strong in')}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">${strong.slice(0, 6).map(s => `<span class="chip">${esc(L({ ar: s.a.ar, en: s.a.en }))}</span>`).join('')}</div></div>` : '';
+
+  const thinHtml = thin.length ? `<p class="tiny muted">${esc(isAr() ? 'نقط قليلة الأسئلة في النسخة دي، فمش بنحكم عليها: ' : 'Too few questions to judge: ')}${esc(thin.map(x => L({ ar: x.a.ar, en: x.a.en })).join('، '))}</p>` : '';
+
   view().innerHTML = `
-    <div class="page-head"><div class="eyebrow">${esc(t('test.result'))}</div><h1>${score} / ${qs.length}</h1><p>${esc(t('test.saved'))}</p></div>
+    <div class="page-head"><div class="eyebrow">${esc(t('test.result'))}</div><h1>${esc(isAr() ? 'مستواك: ' : 'Your level: ')}${esc(recommend.toUpperCase())}</h1>
+      <p>${esc(L(blurb))}</p></div>
     <div class="hero">
-      <div class="hero-top"><span class="chip accent">${esc(t('test.recommend'))}</span></div>
+      <div class="hero-top"><span class="chip accent">${esc(t('test.recommend'))}</span><span class="num tiny muted">${score} / ${qs.length}</span></div>
       <h2 style="font-size:30px">${esc(recommend.toUpperCase())}</h2>
-      <p>${esc(isAr() ? 'ابدأ من هنا، ولو حسيت إنه سهل انزل لمستوى فوق.' : 'Start here; move up if it feels easy.')}</p>
+      <p>${esc(isAr() ? 'ده المستوى اللي تبدأ منه، وكل نقطة تحت ليها وحدات جاهزة تمشي عليها.' : 'Start here; every point below links to the units that teach it.')}</p>
       <a class="btn btn-primary btn-block" href="#/level/${esc(recommend)}">${esc(t('test.startHere'))}</a>
     </div>
-    <div class="card" style="margin-top:12px">${rows}</div>
+    <div class="card" style="margin-top:12px">
+      <div class="kv"><span>${esc(isAr() ? 'إجابات صح' : 'Correct answers')}</span><b class="num">${score} / ${qs.length}</b></div>
+      <div class="kv"><span>${esc(isAr() ? 'عدد النقط اللي اتقاست' : 'Areas measured')}</span><b class="num">${areas.length}</b></div>
+    </div>
+    <h2 style="margin:16px 0 8px">${esc(isAr() ? 'نقاط تحتاج شغل' : 'What to work on')}</h2>
+    ${weakHtml}
+    ${strongHtml}
+    ${thinHtml}
+    <p class="tiny muted">${esc(isAr() ? 'كل نقطة هنا وراها 3 أسئلة على الأقل، ومفيش نقطة بنحكم عليها من سؤال واحد.' : 'Every area here rests on at least 3 questions; nothing is judged from a single one.')}</p>
     <div class="btn-row"><button class="btn btn-ghost btn-block" data-again="1">${esc(t('test.redo'))}</button></div>`;
   const a = $('[data-again]');
   if (a) a.addEventListener('click', () => { testRun = { i: 0, answers: [] }; renderTest(routeToken); });
