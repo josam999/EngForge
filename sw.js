@@ -1,5 +1,5 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v10';
+const CACHE = 'engforge-v12';
 const ASSETS = [
   './',
   './index.html',
@@ -24,7 +24,8 @@ const ASSETS = [
   './content/b2.json',
   './content/c1.json',
   './content/c2.json',
-  './audio/index.json'
+  './audio/index.json',
+  './content/audio-precache.json'
 ];
 
 self.addEventListener('install', (e) => {
@@ -33,6 +34,14 @@ self.addEventListener('install', (e) => {
     await Promise.all(ASSETS.map(async (u) => {
       try { await cache.add(new Request(u, { cache: 'reload' })); } catch (err) { /* keep going */ }
     }));
+    /* warm the first unit of every level so offline still plays the recordings */
+    try {
+      const r = await fetch('./content/audio-precache.json', { cache: 'reload' });
+      if (r.ok) {
+        const list = ((await r.json()).paths) || [];
+        await Promise.all(list.map(p => cache.add(new Request('./' + p, { cache: 'reload' })).catch(() => {})));
+      }
+    } catch (e) { /* keep going */ }
     self.skipWaiting();
   })());
 });
@@ -76,6 +85,21 @@ self.addEventListener('fetch', (e) => {
         return fresh;
       } catch (err) {
         return (await cache.match(req, { ignoreSearch: true })) || new Response('', { status: 504 });
+      }
+    })());
+    return;
+  }
+
+  // app shell (js, css, content json, manifest): network first, so a fresh page never mixes with stale code
+  if (/\.(js|css|json|webmanifest)$/.test(url.pathname)) {
+    e.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      try {
+        const fresh = await fetch(req);
+        if (fresh && fresh.ok) cache.put(req, fresh.clone());
+        return fresh;
+      } catch (err) {
+        return (await cache.match(req, { ignoreSearch: true })) || new Response('', { status: 504, statusText: 'offline' });
       }
     })());
     return;
