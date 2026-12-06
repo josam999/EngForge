@@ -1180,7 +1180,9 @@ async function renderAccent(my, levelId) {
         <div class="ipa br" dir="ltr"><span class="ipa-lbl">BrE</span><span class="ipa-txt">${esc(r.brIpa)}</span></div>
         <div class="ipa am" dir="ltr"><span class="ipa-lbl">AmE</span><span class="ipa-txt">${esc(r.amIpa)}</span></div>
         <div class="tiny muted" dir="auto">${esc(L(r.note))}</div>
-        ${tts.hasRecording(r.en) ? '' : `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل الأمريكي لسه مش متاح — النطق مكتوب فقط' : 'American audio not available yet — text only')}</div>`}
+        ${tts.hasRecording(r.en)
+          ? `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل ده بريطاني — الصوت الأمريكي لسه مش متاح' : 'Recording is British — American audio not available yet')}</div>`
+          : `<div class="chip" style="margin-top:6px">${esc(isAr() ? 'التسجيل الأمريكي لسه مش متاح — النطق مكتوب فقط' : 'American audio not available yet — text only')}</div>`}
       </div>`).join('')}</div>` : '';
 
   const drills = (m.drills || []).map((q, qi) => {
