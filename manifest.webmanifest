@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "EngForge — إنجليزي من صفر لـ C2",
   "short_name": "EngForge",
   "description": "كورس إنجليزي كامل من الصفر لـ C2 بالعربي: مواقف، مفردات، قواعد، أسئلة وتمارين كتابة. يشتغل أوفلاين.",
@@ -10,10 +11,34 @@
   "orientation": "portrait-primary",
   "background_color": "#070c15",
   "theme_color": "#0b1220",
-  "categories": ["education", "productivity"],
+  "categories": [
+    "education",
+    "productivity"
+  ],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
