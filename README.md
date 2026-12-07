@@ -45,6 +45,23 @@ python3 -m http.server 8000
 
 A server is needed because the app fetches its level files and registers a service worker.
 
+## Keywords
+
+English course from zero to C2 · learn English for Arabic speakers · CEFR levels A1 A2 B1 B2 C1 C2 · English grammar in a deliberate order · English vocabulary with Arabic meaning · placement test · spaced repetition review · offline English course · free English course in the browser · كورس انجليزي من الصفر
+
+## More projects by the same developer
+
+Everything here is free, runs in the browser or on your own machine, and is built by [josam999](https://github.com/josam999).
+
+| Project | What it does | Try it |
+| --- | --- | --- |
+| **FrameForge** | Type a script, get a finished short video. One Go binary, runs on a phone in Termux. | [repo](https://github.com/josam999/frameforge) |
+| **CVForge** | Free ATS-friendly CV builder: 24 templates, ATS score, job-ad keyword match, Word and PDF. | [live](https://josam999.github.io/cvforge/) |
+| **FileForge** | Converts files inside the browser: PDF, Word, Excel, images, OCR, PDF tools. Nothing is uploaded. | [live](https://josam999.github.io/fileforge/) |
+| **EngForge** | English course from zero to C2 for Arabic speakers, offline in the browser. | [live](https://josam999.github.io/EngForge/) |
+| **FrenForge** | French course from zero to C2 for Arabic speakers, with recorded audio. | [live](https://josam999.github.io/FrenForge/) |
+| **DownloadForge** | Paste a video link, get the file in any quality or audio only, with the real size of every option. | [live](https://josam999.github.io/DownloadForge/) |
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
