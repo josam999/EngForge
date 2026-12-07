@@ -1,5 +1,5 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v20';
+const CACHE = 'engforge-v21';
 const ASSETS = [
   './',
   './index.html',
@@ -13,6 +13,7 @@ const ASSETS = [
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
+  './icons/icon-maskable.svg',
   './fonts/cairo-arabic.woff2',
   './fonts/cairo-latin.woff2',
   './content/index.json',
