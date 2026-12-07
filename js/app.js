@@ -113,6 +113,58 @@ function toast(msg) {
   toastTimer = setTimeout(() => el.classList.remove('show'), 1800);
 }
 
+/* ============================== install (PWA) ============================== */
+let deferredPrompt = null;
+let installedNow = false;
+const isStandalone = () => installedNow
+  || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
+  || window.navigator.standalone === true;
+const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent)
+  || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  const btn = $('[data-install]');
+  if (btn) btn.disabled = false;
+});
+window.addEventListener('appinstalled', () => {
+  deferredPrompt = null;
+  installedNow = true;
+  toast(isAr() ? 'تم التثبيت. افتح EngForge من الشاشة الرئيسية.' : 'Installed. Open EngForge from your home screen.');
+  if (location.hash.indexOf('#/settings') === 0) renderSettings(routeToken);
+});
+
+function installHelpHtml() {
+  const ar = isAr();
+  const steps = isIOS()
+    ? (ar ? ['دوس على زرار المشاركة (□↑) في شريط سفاري.',
+             'اختار «إضافة إلى الشاشة الرئيسية».',
+             'دوس «إضافة» فوق على اليمين.']
+          : ['Tap the Share button (□↑) in Safari.',
+             'Choose "Add to Home Screen".',
+             'Tap "Add".'])
+    : (ar ? ['دوس على ⋮ (قائمة المتصفح) فوق على اليمين.',
+             'اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».',
+             'أكد الضغط على «تثبيت».']
+          : ['Tap ⋮ (the browser menu) at the top right.',
+             'Choose "Install app" or "Add to Home screen".',
+             'Confirm "Install".']);
+  return `<ol class="install-steps">${steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
+}
+
+async function installApp() {
+  if (deferredPrompt) {
+    const ev = deferredPrompt;
+    deferredPrompt = null;
+    try { await ev.prompt(); await ev.userChoice; } catch (e) { /* dismissed */ }
+    if (location.hash.indexOf('#/settings') === 0) renderSettings(routeToken);
+    return;
+  }
+  const help = $('#installHelp');
+  if (help) { help.innerHTML = installHelpHtml(); help.hidden = false; }
+}
+
 function modal(html, opts = {}) {
   const m = document.getElementById('modal');
   m.innerHTML = `<div class="modal-box" role="dialog" aria-modal="true">${html}</div>`;
@@ -1019,6 +1071,19 @@ async function renderSettings(my) {
       </span>
       <span class="muted" style="font-size:20px">‹</span>
     </a>
+    <div class="card" data-install-card="1" style="margin-bottom:12px">
+      <div class="setting-row" style="align-items:flex-start">
+        <div class="sr-main">
+          <div class="sr-title">${esc(isAr() ? 'أضف EngForge للشاشة الرئيسية' : 'Add EngForge to your home screen')}</div>
+          <div class="sr-sub">${esc(isAr() ? 'يفتح كتطبيق لوحده من غير شريط المتصفح، وبيشتغل أوفلاين.' : 'Opens as its own app, without the browser bar, and works offline.')}</div>
+        </div>
+      </div>
+      ${isStandalone()
+        ? `<p class="small muted" data-install-done="1">${esc(isAr() ? '✓ التطبيق متثبت، وانت بتستخدمه دلوقتي كتطبيق.' : '✓ Installed — you are using it as an app now.')}</p>`
+        : `<div class="btn-row"><button class="btn btn-primary btn-block" data-install="1">${esc(isAr() ? 'أضف للشاشة الرئيسية' : 'Add to home screen')}</button></div>
+      <div id="installHelp" hidden></div>`}
+    </div>
+
     <div class="card">
       <div class="setting-row">
         <div class="sr-main"><div class="sr-title">${esc(t('settings.lang'))}</div></div>
@@ -1101,6 +1166,8 @@ async function renderSettings(my) {
       r.readAsText(f);
     });
   }
+  const ib = $('[data-install]');
+  if (ib) ib.addEventListener('click', installApp);
   const rs = $('[data-reset]');
   if (rs) rs.addEventListener('click', () => {
     modal(`<h3>${esc(t('settings.reset'))}</h3><p class="small muted">${esc(t('settings.resetConfirm'))}</p>
