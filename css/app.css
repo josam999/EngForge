@@ -474,3 +474,8 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
 .speak-na{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--muted);
   background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;padding:3px 8px;line-height:1.2;white-space:nowrap}
 .speak-na .na-ico{font-size:11px;opacity:.8}
+
+/* ---------- install steps ---------- */
+.install-steps{margin:10px 0 0;padding-inline-start:20px;font-size:13.5px;color:var(--txt-2);line-height:1.7}
+.install-steps li{margin-bottom:6px}
+.install-steps li:last-child{margin-bottom:0}
