@@ -684,7 +684,7 @@ function renderPractice(lv, unit, st) {
         <span class="key">${'ABCD'[oi]}</span><span class="otxt">${esc(o)}</span>
       </button>`;
     }).join('');
-    const ex = a ? `<div class="explain" dir="auto" data-ok="${a.ok}" ? 'ok' : 'bad'}">
+    const ex = a ? `<div class="explain ${a.ok ? 'ok' : 'bad'}" dir="auto">
         <span class="tag">${a.ok ? '✓ ' + esc(t('practice.correct')) : '✕ ' + esc(t('practice.wrong')) + ' — ' + esc(q.opts[q.a])}</span>
         ${bidiLines(L(q.exp))}
       </div>` : '';
