@@ -1,8 +1,9 @@
 /* EngForge service worker — offline-first */
-const CACHE = 'engforge-v21';
+const CACHE = 'engforge-v22';
 const ASSETS = [
   './',
   './index.html',
+  './about.html',
   './css/app.css',
   './js/app.js',
   './js/store.js',
