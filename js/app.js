@@ -8,7 +8,7 @@ const STR = {
   ar: {
     'nav.home': 'الرئيسية', 'nav.listening': 'استماع', 'nav.review': 'مراجعة', 'nav.test': 'المستوى', 'nav.settings': 'إعدادات',
     'app.tagline': 'من صفر لـ C2، بالعربي خطوة بخطوة',
-    'home.start': 'ابدأ من هنا', 'home.startDesc': 'مش عارف تبدأ منين؟ امتحان قصير (24 سؤال) يقولك مستواك ويحدد لك نقطة البداية.',
+    'home.start': 'ابدأ من هنا', 'home.startDesc': 'مش عارف تبدأ منين؟ امتحان قصير يقولك مستواك ويحدد لك نقطة البداية.',
     'home.zero': 'أو ابدأ من الصفر', 'home.continue': 'كمّل من حيث وقفت', 'home.levels': 'المستويات',
     'home.stats': 'تقدمك', 'home.units': 'وحدة', 'home.words': 'كلمة في المراجعة', 'home.answers': 'سؤال محلول', 'home.days': 'يوم متتالي',
     'home.offline': 'يشتغل أوفلاين · تقدمك محفوظ على جهازك · الصوت من متصفحك',
@@ -29,7 +29,7 @@ const STR = {
     'review.noneBody': 'كل البطاقات متظبطة. ارجع بعد شوية أو كمّل وحدات جديدة عشان تزود كلمات.',
     'review.show': 'اظهر الإجابة', 'review.again': 'صعبة', 'review.good': 'تمام', 'review.easy': 'سهلة',
     'review.cards': 'بطاقة', 'review.dueIn': 'أقرب مراجعة', 'review.left': 'فاضل {n}',
-    'test.title': 'امتحان تحديد المستوى', 'test.desc': '24 سؤال من السهل للصعب، من غير شرح في النص. جاوب واعرف تبدأ منين.',
+    'test.title': 'امتحان تحديد المستوى', 'test.desc': '{n} سؤال من السهل للصعب، من غير شرح في النص. جاوب واعرف تبدأ منين.',
     'test.start': 'ابدأ الامتحان', 'test.q': 'سؤال {a} من {b}', 'test.next': 'السؤال اللي بعده', 'test.finish': 'شوف النتيجة',
     'test.result': 'نتيجتك', 'test.recommend': 'ننصحك تبدأ من', 'test.startHere': 'ابدأ من هنا', 'test.redo': 'أعد الامتحان',
     'test.correct': 'إجابات صح', 'test.saved': 'النتيجة اتحفظت في تقدمك',
@@ -47,7 +47,7 @@ const STR = {
   en: {
     'nav.home': 'Home', 'nav.listening': 'Listening', 'nav.review': 'Review', 'nav.test': 'Placement', 'nav.settings': 'Settings',
     'app.tagline': 'Zero to C2, step by step',
-    'home.start': 'Start here', 'home.startDesc': 'Not sure where you stand? A short 24-question test sets your starting point.',
+    'home.start': 'Start here', 'home.startDesc': 'Not sure where you stand? A short test sets your starting point.',
     'home.zero': 'Or start from zero', 'home.continue': 'Continue where you stopped', 'home.levels': 'Levels',
     'home.stats': 'Your progress', 'home.units': 'units', 'home.words': 'cards to review', 'home.answers': 'questions answered', 'home.days': 'day streak',
     'home.offline': 'Works offline · progress saved on your device · audio from your browser',
@@ -68,7 +68,7 @@ const STR = {
     'review.noneBody': 'All cards are scheduled. Come back later or finish more units to add words.',
     'review.show': 'Show answer', 'review.again': 'Hard', 'review.good': 'Good', 'review.easy': 'Easy',
     'review.cards': 'cards', 'review.dueIn': 'Next review', 'review.left': '{n} left',
-    'test.title': 'Placement test', 'test.desc': '24 questions, easy to hard, no feedback during the test. Find your starting level.',
+    'test.title': 'Placement test', 'test.desc': '{n} questions, easy to hard, no feedback during the test. Find your starting level.',
     'test.start': 'Start the test', 'test.q': 'Question {a} of {b}', 'test.next': 'Next question', 'test.finish': 'See result',
     'test.result': 'Your result', 'test.recommend': 'Start at', 'test.startHere': 'Start here', 'test.redo': 'Retake',
     'test.correct': 'correct answers', 'test.saved': 'Saved to your progress',
@@ -858,7 +858,7 @@ async function renderTest(my) {
 
   if (!testRun) {
     view().innerHTML = `
-      <div class="page-head"><div class="eyebrow">Placement</div><h1>${esc(t('test.title'))}</h1><p>${esc(t('test.desc'))}</p></div>
+      <div class="page-head"><div class="eyebrow">Placement</div><h1>${esc(t('test.title'))}</h1><p>${esc(t('test.desc', { n: qs.length }))}</p></div>
       ${prev ? `<div class="card"><div class="kv"><span>${esc(t('test.result'))}</span><b>${esc(prev.level.toUpperCase())}</b></div>
         <div class="kv"><span>${esc(t('test.correct'))}</span><b class="num">${prev.score} / ${prev.total}</b></div>
         <div class="btn-row"><a class="btn btn-primary" href="#/level/${esc(prev.level)}">${esc(t('test.startHere'))}</a>
