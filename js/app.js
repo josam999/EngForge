@@ -1007,6 +1007,28 @@ function renderTestResult(qs, data) {
   if (a) a.addEventListener('click', () => { testRun = { i: 0, answers: [] }; renderTest(routeToken); });
 }
 
+/* how long until the next card is due, in words. Arabic plurals follow the usual
+   rule: one, two, 3-10 plural, 11+ singular. */
+function waitText(ms) {
+  const secs = Math.max(1, Math.round(ms / 1000));
+  if (isAr()) {
+    if (secs < 60) return `${secs} ثانية`;
+    const m = Math.round(secs / 60);
+    if (m < 60) return m === 1 ? 'دقيقة' : m === 2 ? 'دقيقتين' : m <= 10 ? `${m} دقايق` : `${m} دقيقة`;
+    const h = Math.round(m / 60);
+    if (h < 24) return h === 1 ? 'ساعة' : h === 2 ? 'ساعتين' : h <= 10 ? `${h} ساعات` : `${h} ساعة`;
+    const d = Math.round(h / 24);
+    return d === 1 ? 'يوم' : d === 2 ? 'يومين' : d <= 10 ? `${d} أيام` : `${d} يوم`;
+  }
+  if (secs < 60) return `${secs} seconds`;
+  const m = Math.round(secs / 60);
+  if (m < 60) return m === 1 ? '1 minute' : `${m} minutes`;
+  const h = Math.round(m / 60);
+  if (h < 24) return h === 1 ? '1 hour' : `${h} hours`;
+  const d = Math.round(h / 24);
+  return d === 1 ? '1 day' : `${d} days`;
+}
+
 /* ============================== review ============================== */
 async function renderReview(my) {
   const idx = await loadIndex();
@@ -1015,9 +1037,13 @@ async function renderReview(my) {
   const counts = store.reviewCounts();
 
   if (!due.length) {
+    /* right after a practice round the new cards are due in a minute, so say when
+       instead of only saying that everything is scheduled */
+    const next = store.nextDue();
+    const when = next ? `<p class="small">${esc(t('review.dueIn'))}: <b>${esc(waitText(next - Date.now()))}</b></p>` : '';
     view().innerHTML = `
       <div class="page-head"><h1>${esc(t('review.title'))}</h1><p>${counts.total} ${esc(t('review.cards'))}</p></div>
-      <div class="empty"><div class="big" style="color:var(--accent)"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></div><h3>${esc(t('review.none'))}</h3><p class="small">${esc(t('review.noneBody'))}</p>
+      <div class="empty"><div class="big" style="color:var(--accent)"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></div><h3>${esc(t('review.none'))}</h3><p class="small">${esc(t('review.noneBody'))}</p>${when}
       <a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`;
     return;
   }

@@ -187,6 +187,14 @@ export function gradeCard(id, grade) {
   emit();
 }
 
+export function nextDue(now = Date.now()) {
+  let best = null;
+  Object.values(state.srs).forEach(c => {
+    if (c.due > now && (best === null || c.due < best)) best = c.due;
+  });
+  return best;
+}
+
 export function reviewCounts() {
   const now = Date.now();
   let due = 0, total = 0;
