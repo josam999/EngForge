@@ -1014,7 +1014,7 @@ function renderTestResult(qs, data) {
 function waitText(ms) {
   const secs = Math.max(1, Math.round(ms / 1000));
   if (isAr()) {
-    if (secs < 60) return `${secs} ثانية`;
+    if (secs < 60) return secs === 1 ? 'ثانية واحدة' : secs === 2 ? 'ثانيتين' : secs <= 10 ? `${secs} ثواني` : `${secs} ثانية`;
     const m = Math.round(secs / 60);
     if (m < 60) return m === 1 ? 'دقيقة' : m === 2 ? 'دقيقتين' : m <= 10 ? `${m} دقايق` : `${m} دقيقة`;
     const h = Math.round(m / 60);
@@ -1022,7 +1022,7 @@ function waitText(ms) {
     const d = Math.round(h / 24);
     return d === 1 ? 'يوم' : d === 2 ? 'يومين' : d <= 10 ? `${d} أيام` : `${d} يوم`;
   }
-  if (secs < 60) return `${secs} seconds`;
+  if (secs < 60) return secs === 1 ? '1 second' : `${secs} seconds`;
   const m = Math.round(secs / 60);
   if (m < 60) return m === 1 ? '1 minute' : `${m} minutes`;
   const h = Math.round(m / 60);
