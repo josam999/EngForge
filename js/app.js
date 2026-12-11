@@ -29,6 +29,7 @@ const STR = {
     'review.noneBody': 'كل البطاقات متظبطة. ارجع بعد شوية أو كمّل وحدات جديدة عشان تزود كلمات.',
     'review.show': 'اظهر الإجابة', 'review.again': 'صعبة', 'review.good': 'تمام', 'review.easy': 'سهلة',
     'review.cards': 'بطاقة', 'review.dueIn': 'أقرب مراجعة', 'review.left': 'فاضل {n}',
+    'review.cardOne': 'بطاقة واحدة', 'review.dueOne': 'بطاقة واحدة مستحقة',
     'test.title': 'امتحان تحديد المستوى', 'test.desc': '{n} سؤال من السهل للصعب، من غير شرح في النص. جاوب واعرف تبدأ منين.',
     'test.start': 'ابدأ الامتحان', 'test.q': 'سؤال {a} من {b}', 'test.next': 'السؤال اللي بعده', 'test.finish': 'شوف النتيجة',
     'test.result': 'نتيجتك', 'test.recommend': 'ننصحك تبدأ من', 'test.startHere': 'ابدأ من هنا', 'test.redo': 'أعد الامتحان',
@@ -68,6 +69,7 @@ const STR = {
     'review.noneBody': 'All cards are scheduled. Come back later or finish more units to add words.',
     'review.show': 'Show answer', 'review.again': 'Hard', 'review.good': 'Good', 'review.easy': 'Easy',
     'review.cards': 'cards', 'review.dueIn': 'Next review', 'review.left': '{n} left',
+    'review.cardOne': 'card', 'review.dueOne': 'card due',
     'test.title': 'Placement test', 'test.desc': '{n} questions, easy to hard, no feedback during the test. Find your starting level.',
     'test.start': 'Start the test', 'test.q': 'Question {a} of {b}', 'test.next': 'Next question', 'test.finish': 'See result',
     'test.result': 'Your result', 'test.recommend': 'Start at', 'test.startHere': 'Start here', 'test.redo': 'Retake',
@@ -1029,6 +1031,23 @@ function waitText(ms) {
   return d === 1 ? '1 day' : `${d} days`;
 }
 
+/* The review header counts cards, so the noun follows the number: one, two,
+   three to ten, eleven and up each take a different Arabic form. */
+function countedCards(n) {
+  if (!isAr()) return n === 1 ? `1 ${t('review.cardOne')}` : `${n} ${t('review.cards')}`;
+  if (n === 1) return 'بطاقة واحدة';
+  if (n === 2) return 'بطاقتين';
+  if (n >= 3 && n <= 10) return `${n} بطاقات`;
+  return `${n} بطاقة`;
+}
+function countedDue(n) {
+  if (!isAr()) return n === 1 ? `1 ${t('review.dueOne')}` : `${n} ${t('review.due')}`;
+  if (n === 1) return 'بطاقة واحدة مستحقة';
+  if (n === 2) return 'بطاقتين مستحقتين';
+  if (n >= 3 && n <= 10) return `${n} بطاقات مستحقة`;
+  return `${n} بطاقة مستحقة`;
+}
+
 /* ============================== review ============================== */
 async function renderReview(my) {
   const idx = await loadIndex();
@@ -1042,7 +1061,7 @@ async function renderReview(my) {
     const next = store.nextDue();
     const when = next ? `<p class="small">${esc(t('review.dueIn'))}: <b>${esc(waitText(next - Date.now()))}</b></p>` : '';
     view().innerHTML = `
-      <div class="page-head"><h1>${esc(t('review.title'))}</h1><p>${counts.total} ${esc(t('review.cards'))}</p></div>
+      <div class="page-head"><h1>${esc(t('review.title'))}</h1><p>${esc(countedCards(counts.total))}</p></div>
       <div class="empty"><div class="big" style="color:var(--accent)"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></div><h3>${esc(t('review.none'))}</h3><p class="small">${esc(t('review.noneBody'))}</p>${when}
       <a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`;
     return;
@@ -1050,7 +1069,7 @@ async function renderReview(my) {
 
   const card = due[0];
   view().innerHTML = `
-    <div class="page-head"><h1>${esc(t('review.title'))}</h1><p>${due.length} ${esc(t('review.due'))} · ${counts.total} ${esc(t('review.cards'))}</p></div>
+    <div class="page-head"><h1>${esc(t('review.title'))}</h1><p>${esc(countedDue(due.length))} · ${esc(countedCards(counts.total))}</p></div>
     <div class="review-card" id="rc">
       <div class="review-hint">${card.type === 'vocab' ? esc(isAr() ? 'إيه معناها؟' : 'What does it mean?') : esc(isAr() ? 'الإجابة الصح؟' : 'The right answer?')}</div>
       <div class="review-front">${esc(card.front)}</div>
