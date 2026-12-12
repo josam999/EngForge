@@ -486,3 +486,21 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
 .install-steps{margin:10px 0 0;padding-inline-start:20px;font-size:13.5px;color:var(--txt-2);line-height:1.7}
 .install-steps li{margin-bottom:6px}
 .install-steps li:last-child{margin-bottom:0}
+
+/* ---------- desktop: a wide screen gets a wide page ----------
+   The view was capped at 820px, so a 1440 laptop showed a phone-width column with
+   310px of empty space on each side. Width and arrangement only. */
+@media (min-width:1100px){
+  :root{--maxw:1200px}
+  .level-grid{grid-template-columns:repeat(3,1fr)}
+  .tabbar{max-width:var(--maxw);margin-inline:auto}
+  /* The call to action stretched the full card and read as a banner. Same button, its own width,
+     sitting at the start of the text direction. */
+  .hero .btn-block{display:inline-flex;width:auto;min-width:220px;max-width:340px}
+  .hero .btn-row .btn{flex:0 0 auto;min-width:200px;max-width:320px}
+  /* A value and its label 1100px apart stop reading as one thing: four stats across the card,
+     value above its label. */
+  .hero + .card{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+  .hero + .card .kv{flex-direction:column-reverse;align-items:flex-start;justify-content:flex-end;gap:4px;border-bottom:0;padding:0}
+  .hero + .card .kv b{font-size:22px;line-height:1.15}
+}
