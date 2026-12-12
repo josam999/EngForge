@@ -350,6 +350,16 @@ function bidiLines(text) {
     return letters.length >= 3 && letters.length > arabic.length * 2;
   };
   return String(text || '').split('\n').map(line => line.trim()).filter(Boolean).map(line => {
+    /* A "label: word = meaning, word = meaning" line is a glossary list. In an
+       Arabic paragraph the bidi algorithm puts each pair's "=" on the wrong
+       side, so the label keeps its own line and the list is laid out LTR,
+       which is how an Arabic reader expects a word-for-word list to read. */
+    const gl = /^(.*?[:：])\s*(.+)$/.exec(line);
+    if (gl && (gl[2].match(/=/g) || []).length >= 2 && /[A-Za-z]/.test(gl[2])) {
+      const pairs = gl[2].split(/\s*[،,]\s*/).filter(Boolean);
+      return `<span class="gb-line" dir="auto">${esc(gl[1])}</span>` +
+             `<span class="gb-line" dir="ltr">${pairs.map(pr => `<bdi>${esc(pr)}</bdi>`).join('، ')}</span>`;
+    }
     const parts = [];
     line.split(/\s+[—–]\s+|\s+--\s+/).forEach(part => {
       const i = part.lastIndexOf(': ');
@@ -546,6 +556,9 @@ async function renderUnit(my, levelId, unitId, step) {
     ${step === 'practice' && !allAnswered(st) ? `<p class="tiny muted center" id="footHint" style="margin-top:10px">${esc(t('practice.mustAll'))}</p>` : ''}
   `;
 
+  /* the chips are links, so they used to skip the marking that the bottom
+     button does; a unit could then be finished with steps still unmarked */
+  $$('.step').forEach(a => a.addEventListener('click', () => store.markStep(lv.id, unit.id, step)));
   const nextBtn = $('[data-next]');
   if (nextBtn) nextBtn.addEventListener('click', () => {
     store.markStep(lv.id, unit.id, step);
@@ -732,7 +745,13 @@ function wirePractice(lv, unit, st) {
       }
       const answeredCount = Object.keys(st.answers).length;
       const allDone = answeredCount === total;
-      if (allDone) store.markStep(lv.id, unit.id, 'practice');
+      if (allDone) {
+        store.markStep(lv.id, unit.id, 'practice');
+        /* the "answer every question first" hint is drawn with the page; it
+           has to go the moment the last answer lands, not on the next render */
+        const hint = $('#footHint');
+        if (hint) hint.remove();
+      }
       store.save();
 
       // update this card in place (no full re-render, so the page does not jump)
