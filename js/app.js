@@ -327,14 +327,14 @@ function mixParts(text) {
     if (!cur || clash) lines.push({ runs: [r] });
     else cur.runs.push(r);
   }
-  /* the line's direction follows the script that dominates it, not any Arabic
-     at all: an English example carrying one Arabic gloss used to flip to RTL
-     and put its bracket and its stop on the wrong ends */
+  /* the line reads in the direction of its first strong word, which is what a
+     reader does: "مع he / she / it" is an Arabic line, "If necessary (بدل if it
+     is necessary)." is an English one. Going by "any Arabic at all" flipped the
+     English line and put its bracket and its stop on the wrong ends. */
   return lines.map(l => {
     const joined = l.runs.map(r => r.text).join(' ');
-    const lat = (joined.match(/[A-Za-z]/g) || []).length;
-    const arb = (joined.match(/[\u0600-\u06FF]/g) || []).length;
-    const dir = lat >= 3 && lat > arb ? 'ltr' : (l.runs.some(r => r.kind === 'ar' || r.kind === 'mix') ? 'rtl' : 'ltr');
+    const first = l.runs.find(r => r.kind !== 'neu');
+    const dir = first && first.kind === 'en' ? 'ltr' : 'rtl';
     return { dir, html: isoHtml(joined) };
   });
 }
