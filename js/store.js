@@ -288,3 +288,14 @@ if (typeof window !== 'undefined' && window.addEventListener) {
     if (onExternalChange) onExternalChange(state);
   });
 }
+
+/* A tab can be closed or backgrounded before the 60 ms debounce fires, which lost
+   the last answer. Flush the pending write when the page goes away. */
+function flush() {
+  clearTimeout(saveTimer);
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { saveFailed(e); }
+}
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('pagehide', flush);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
+}
