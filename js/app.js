@@ -1584,6 +1584,9 @@ function labelOptions(root) {
 function boot() {
   updateChips();
   applyLangChrome();
+  if (store.wasUnreadable && store.wasUnreadable()) toast(isAr()
+    ? 'تقدمك المحفوظ مقروء غلط، فبدأنا من الأول. النص القديم محفوظ في المتصفح.'
+    : 'Your saved progress could not be read, so the course started fresh. The old text is kept in this browser.');
   const optObserver = new MutationObserver(() => labelOptions(view()));
   optObserver.observe(view(), { childList: true, subtree: true });
   if (!location.hash) location.hash = '#/';

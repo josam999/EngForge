@@ -29,11 +29,18 @@ function migrate(raw) {
 }
 
 let state;
+let stateUnreadable = false;
 try {
-  state = migrate(JSON.parse(localStorage.getItem(KEY) || 'null'));
+  const rawState = localStorage.getItem(KEY);
+  state = migrate(JSON.parse(rawState || 'null'));
+  if (rawState && rawState !== 'null' && (!state || typeof state !== 'object')) stateUnreadable = true;
 } catch (e) {
   state = defaults();
+  stateUnreadable = true;
 }
+export const wasUnreadable = () => stateUnreadable;
+/* keep the raw text so a reset is not a silent deletion */
+if (stateUnreadable) { try { const rawState = localStorage.getItem(KEY); if (rawState) localStorage.setItem(KEY + '.unreadable', rawState); } catch (e) {} }
 if (!state.createdAt) state.createdAt = new Date().toISOString();
 
 const listeners = new Set();
