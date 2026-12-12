@@ -1558,15 +1558,34 @@ function applyLangChrome() {
   document.title = ar
     ? 'EngForge — كورس إنجليزي كامل من الصفر إلى C2 بالعربي | English Course'
     : 'EngForge — a free English course from zero to C2, explained in Arabic';
-  const vh = document.querySelector('h1.vh');
+  const vh = document.querySelector('.vh');
   if (vh) vh.textContent = ar
     ? 'EngForge — كورس إنجليزي من الصفر إلى C2 بالعربي'
     : 'EngForge — a free English course from zero to C2, explained in Arabic';
 }
 
+
+/* Screen readers read the letter key first, so an option announced itself as
+   "A is" instead of "is". The letter stays visible and leaves the accessibility
+   tree; the button's name becomes the answer text alone. */
+function labelOptions(root) {
+  (root || document).querySelectorAll('button').forEach((b) => {
+    const key = b.querySelector('.key, .k');
+    if (!key || b.getAttribute('aria-label')) return;
+    const full = (b.textContent || '').trim();
+    const letter = (key.textContent || '').trim();
+    const text = full.indexOf(letter) === 0 ? full.slice(letter.length).trim() : full;
+    if (!text) return;
+    key.setAttribute('aria-hidden', 'true');
+    b.setAttribute('aria-label', text);
+  });
+}
+
 function boot() {
   updateChips();
   applyLangChrome();
+  const optObserver = new MutationObserver(() => labelOptions(view()));
+  optObserver.observe(view(), { childList: true, subtree: true });
   if (!location.hash) location.hash = '#/';
   route();
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
