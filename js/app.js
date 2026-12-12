@@ -1163,7 +1163,7 @@ async function renderSettings(my) {
       <h3 style="margin-bottom:6px">${esc(t('settings.about'))}</h3>
       <p class="small muted">${esc(t('settings.aboutBody'))}</p>
       <p class="tiny muted">${esc(t('settings.installed'))}</p>
-      <p class="tiny muted">${esc(isAr() ? 'الأصوات المسجلة: ElevenLabs' : 'Recorded voices: ElevenLabs')}</p>
+      <p class="tiny muted">${esc(isAr() ? 'التسجيلات بصوت Kokoro (مفتوح المصدر)' : 'Recorded voices: Kokoro (open source)')}</p>
     </div>`;
 
   $$('[data-lang]').forEach(b => b.addEventListener('click', () => {
