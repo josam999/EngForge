@@ -3,15 +3,23 @@ import { get, save } from './store.js';
 
 /* Recorded audio index: exact sentence -> file. Generated once, no key ships. */
 let audioMap = null;
-const audioReady = (async () => {
-  try {
-    const r = await fetch('audio/index.json', { cache: 'no-cache' });
-    audioMap = r.ok ? ((await r.json()).items || {}) : {};
-  } catch (e) { audioMap = {}; }
-  return audioMap;
-})();
+let indexPromise = null;
+/* The index is 172 KB, the largest single file in the app, and nothing on the
+   first screen needs it. Load it when something actually asks for a recording
+   instead of holding up the first paint. */
+export function ensureIndex() {
+  if (!indexPromise) {
+    indexPromise = fetch('audio/index.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : { items: {} }))
+      .then((j) => { audioMap = j.items || {}; return audioMap; })
+      .catch(() => { audioMap = {}; return audioMap; });
+  }
+  return indexPromise;
+}
 let audioEl = null;
-export const audioReadyPromise = audioReady;
+/* kept for callers that only want to know the index settled; resolves at once
+   because the index is no longer part of the boot path */
+export const audioReadyPromise = Promise.resolve();
 
 export function hasRecording(text) {
   return !!(audioMap && text && audioMap[String(text).trim()]);
@@ -44,7 +52,7 @@ export function speak(text, opts = {}) {
   const rate = opts.rate || get().settings.rate || 0.9;
   if (audioMap && audioMap[t]) return playFile(audioMap[t], rate, opts.onEnd);
   if (!audioMap) {
-    audioReady.then(map => { if (map && map[t]) playFile(map[t], rate, opts.onEnd); });
+    ensureIndex().then(map => { if (map && map[t]) playFile(map[t], rate, opts.onEnd); });
     return true;
   }
   return false; /* no recording: stay silent rather than use the device voice */
@@ -52,10 +60,11 @@ export function speak(text, opts = {}) {
 
 /* Warm the offline cache for the recordings a page needs. */
 export function warm(texts) {
+  if (!audioMap) { ensureIndex().then(() => warm(texts)); return 0; }
   const paths = [];
   for (const t of texts || []) {
     const k = String(t || '').trim();
-    if (k && audioMap && audioMap[k]) paths.push(audioMap[k]);
+    if (k && audioMap[k]) paths.push(audioMap[k]);
   }
   paths.forEach(p => { fetch(p, { cache: 'force-cache' }).catch(() => {}); });
   return paths.length;

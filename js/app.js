@@ -395,7 +395,6 @@ async function route() {
   const parts = hash.split('/').filter(Boolean);
   const v = view();
   tts.stop();
-  if (tts.audioReadyPromise) await tts.audioReadyPromise;
 
   setTab(parts[0] || '');
 
@@ -882,7 +881,23 @@ function finishUnit(lv, unit) {
 }
 
 /* ============================== placement test ============================== */
-let testRun = null;
+/* A 39-question test is 5-10 minutes of work. Keep the run in sessionStorage so
+   a refresh, a pull-to-refresh or a phone call that kills the tab does not throw
+   it away. */
+const TESTRUN_KEY = 'engforge.testrun.v1';
+function loadTestRun() {
+  try {
+    const r = JSON.parse(sessionStorage.getItem(TESTRUN_KEY) || 'null');
+    return r && Array.isArray(r.answers) && typeof r.i === 'number' ? r : null;
+  } catch (e) { return null; }
+}
+function persistTestRun() {
+  try {
+    if (testRun) sessionStorage.setItem(TESTRUN_KEY, JSON.stringify(testRun));
+    else sessionStorage.removeItem(TESTRUN_KEY);
+  } catch (e) {}
+}
+let testRun = loadTestRun();
 
 async function renderTest(my) {
   const data = await loadPlacement();
@@ -903,9 +918,9 @@ async function renderTest(my) {
         <div class="btn-row"><button class="btn btn-primary btn-block" data-start="1">${esc(t('test.start'))}</button></div>
       </div>`;
     const s = $('[data-start]');
-    if (s) s.addEventListener('click', () => { testRun = { i: 0, answers: [] }; renderTest(routeToken); });
+    if (s) s.addEventListener('click', () => { testRun = { i: 0, answers: [] }; persistTestRun(); renderTest(routeToken); });
     const r = $('[data-redo]');
-    if (r) r.addEventListener('click', () => { testRun = { i: 0, answers: [] }; renderTest(routeToken); });
+    if (r) r.addEventListener('click', () => { testRun = { i: 0, answers: [] }; persistTestRun(); renderTest(routeToken); });
     return;
   }
 
@@ -927,6 +942,7 @@ async function renderTest(my) {
   $$('[data-tq]').forEach(b => b.addEventListener('click', () => {
     testRun.answers.push(+b.dataset.tq);
     testRun.i++;
+    persistTestRun();
     renderTest(routeToken);
   }));
 }
@@ -1001,6 +1017,7 @@ function renderTestResult(qs, data) {
   store.saveNow();
   updateChips();
   testRun = null;
+  persistTestRun();
 
   const linkChip = (a) => (a.links || []).map(l => {
     const href = l.href ? l.href.replace('{level}', recommend) : `#/unit/${l.level}/${l.unit}/grammar`;
@@ -1038,7 +1055,7 @@ function renderTestResult(qs, data) {
     <p class="tiny muted">${esc(isAr() ? 'كل نقطة هنا وراها 3 أسئلة على الأقل، ومفيش نقطة بنحكم عليها من سؤال واحد.' : 'Every area here rests on at least 3 questions; nothing is judged from a single one.')}</p>
     <div class="btn-row"><button class="btn btn-ghost btn-block" data-again="1">${esc(t('test.redo'))}</button></div>`;
   const a = $('[data-again]');
-  if (a) a.addEventListener('click', () => { testRun = { i: 0, answers: [] }; renderTest(routeToken); });
+  if (a) a.addEventListener('click', () => { testRun = { i: 0, answers: [] }; persistTestRun(); renderTest(routeToken); });
 }
 
 /* how long until the next card is due, in words. Arabic plurals follow the usual
@@ -1202,6 +1219,7 @@ async function renderSettings(my) {
     store.get().uiLang = b.dataset.lang;
     store.save();
     updateChips();
+    applyLangChrome();
     renderSettings(routeToken);
     toast(t('toast.saved'));
   }));
@@ -1414,6 +1432,7 @@ const accState = { levelId: null, picks: {} };
 
 async function loadAccents() {
   if (accentsCache) return accentsCache;
+  await tts.ensureIndex();
   const r = await fetch('content/accents.json', { cache: 'no-cache' });
   accentsCache = r.ok ? await r.json() : { levels: {} };
   return accentsCache;
@@ -1529,9 +1548,25 @@ async function renderAccent(my, levelId) {
 window.addEventListener('hashchange', route);
 
 store.subscribe(updateChips);
+store.setSaveErrorHandler(() => toast(isAr()
+  ? 'مش قادر أحفظ تقدمك على الجهاز ده: المساحة مليانة أو التخزين مقفول.'
+  : 'Could not save your progress on this device: storage is full or blocked.'));
+store.setExternalChangeHandler(() => updateChips());
+
+function applyLangChrome() {
+  const ar = isAr();
+  document.title = ar
+    ? 'EngForge — كورس إنجليزي كامل من الصفر إلى C2 بالعربي | English Course'
+    : 'EngForge — a free English course from zero to C2, explained in Arabic';
+  const vh = document.querySelector('h1.vh');
+  if (vh) vh.textContent = ar
+    ? 'EngForge — كورس إنجليزي من الصفر إلى C2 بالعربي'
+    : 'EngForge — a free English course from zero to C2, explained in Arabic';
+}
 
 function boot() {
   updateChips();
+  applyLangChrome();
   if (!location.hash) location.hash = '#/';
   route();
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {

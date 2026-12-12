@@ -41,16 +41,26 @@ let saveTimer = null;
 
 export function get() { return state; }
 
+let saveErrorShown = false;
+let onSaveError = null;
+export function setSaveErrorHandler(fn) { onSaveError = fn; }
+
+function saveFailed(e) {
+  if (saveErrorShown) return;
+  saveErrorShown = true;
+  if (onSaveError) onSaveError(e);
+}
+
 export function save() {
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* quota */ }
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { saveFailed(e); }
   }, 60);
 }
 
 export function saveNow() {
   clearTimeout(saveTimer);
-  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { saveFailed(e); }
 }
 
 export function subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); }
@@ -218,4 +228,63 @@ export function importJSON(text) {
   state = migrate(raw);
   saveNow();
   emit();
+}
+
+/* ---------- two tabs on the same course ----------
+   Every tab keeps the whole state in memory and writes it back on the next
+   answer, so without this the tab that writes last erases what the other one
+   did: progress disappears and the XP counter can go backwards. Merge the
+   other tab's state into ours instead, then write the merge once. */
+let onExternalChange = null;
+export function setExternalChangeHandler(fn) { onExternalChange = fn; }
+
+function mergeIncoming(r) {
+  state.xp = Math.max(state.xp || 0, r.xp || 0);
+  const ours = state.streak || { last: null, days: 0 };
+  const theirs = r.streak || { last: null, days: 0 };
+  if (!ours.last || (theirs.last && theirs.last > ours.last)) state.streak = theirs;
+  else if (ours.last === theirs.last) ours.days = Math.max(ours.days || 0, theirs.days || 0);
+  if (r.placement && (!state.placement || String(r.placement.at || '') > String(state.placement.at || ''))) state.placement = r.placement;
+  Object.keys(r.levels || {}).forEach((lvId) => {
+    const mine = state.levels[lvId] || (state.levels[lvId] = { units: {} });
+    mine.units = mine.units || {};
+    Object.keys(r.levels[lvId].units || {}).forEach((uId) => {
+      const theirsU = r.levels[lvId].units[uId];
+      const mineU = mine.units[uId];
+      if (!mineU) { mine.units[uId] = theirsU; return; }
+      const mc = Object.keys(mineU.answers || {}).length;
+      const tc = Object.keys(theirsU.answers || {}).length;
+      const base = tc > mc ? theirsU : mineU;
+      const other = tc > mc ? mineU : theirsU;
+      base.steps = Object.assign({}, other.steps || {}, base.steps || {});
+      base.answers = Object.assign({}, other.answers || {}, base.answers || {});
+      base.drafts = Object.assign({}, other.drafts || {}, base.drafts || {});
+      base.correct = Math.max(base.correct || 0, other.correct || 0);
+      base.total = Math.max(base.total || 0, other.total || 0);
+      base.done = !!(base.done || other.done);
+      mine.units[uId] = base;
+    });
+  });
+  Object.keys(r.srs || {}).forEach((k) => {
+    const mineC = state.srs[k];
+    if (!mineC || (r.srs[k].reps || 0) > (mineC.reps || 0)) state.srs[k] = r.srs[k];
+  });
+  if (r.uiLang) state.uiLang = r.uiLang;
+  if (r.settings) state.settings = Object.assign({}, state.settings, r.settings);
+  if (r.lastUnit && !state.lastUnit) state.lastUnit = r.lastUnit;
+}
+
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('storage', (e) => {
+    if (e.key !== KEY || !e.newValue) return;
+    let raw;
+    try { raw = JSON.parse(e.newValue); } catch (err) { return; }
+    mergeIncoming(migrate(raw));
+    const merged = JSON.stringify(state);
+    /* write only when the merge actually added something: an unconditional
+       write would bounce between the two tabs forever */
+    if (merged !== e.newValue) { try { localStorage.setItem(KEY, merged); } catch (err) { saveFailed(err); } }
+    emit();
+    if (onExternalChange) onExternalChange(state);
+  });
 }
