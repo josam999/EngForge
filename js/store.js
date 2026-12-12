@@ -102,6 +102,8 @@ export function touchStreak() {
   const today = todayKey();
   const s = state.streak;
   if (s.last === today) return false;
+  /* a device clock that jumps backwards must not cost the person a streak they already earned */
+  if (s.last && today < s.last) return false;
   if (s.last && dayDiff(s.last, today) === 1) s.days += 1;
   else s.days = 1;
   s.last = today;
