@@ -58,15 +58,29 @@ function saveFailed(e) {
   if (onSaveError) onSaveError(e);
 }
 
+/* Before writing, take in whatever another tab has stored since we last looked. Merging only
+   when a storage event happens to arrive is a race: the tab that writes second erases the
+   other tab's unit, and nothing says so. Reading the stored copy first makes a write additive. */
+function absorbStored() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return;
+    const incoming = JSON.parse(raw);
+    if (incoming) mergeIncoming(migrate(incoming));
+  } catch (e) {}
+}
+
 export function save() {
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
+    absorbStored();
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { saveFailed(e); }
   }, 60);
 }
 
 export function saveNow() {
   clearTimeout(saveTimer);
+  absorbStored();
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { saveFailed(e); }
 }
 
@@ -246,6 +260,7 @@ let onExternalChange = null;
 export function setExternalChangeHandler(fn) { onExternalChange = fn; }
 
 function mergeIncoming(r) {
+  const before = JSON.stringify(state);
   state.xp = Math.max(state.xp || 0, r.xp || 0);
   const ours = state.streak || { last: null, days: 0 };
   const theirs = r.streak || { last: null, days: 0 };
@@ -263,7 +278,14 @@ function mergeIncoming(r) {
       const tc = Object.keys(theirsU.answers || {}).length;
       const base = tc > mc ? theirsU : mineU;
       const other = tc > mc ? mineU : theirsU;
-      base.steps = Object.assign({}, other.steps || {}, base.steps || {});
+      /* Steps are flags, and both sides carry an explicit false for every step they have not
+         done, so Object.assign with our own map last wrote false over the other tab's true and
+         silently erased that unit's progress. Union the true flags instead. */
+      const steps = {};
+      [other.steps || {}, base.steps || {}].forEach((map) => {
+        Object.keys(map).forEach((k) => { if (map[k]) steps[k] = true; });
+      });
+      base.steps = steps;
       base.answers = Object.assign({}, other.answers || {}, base.answers || {});
       base.drafts = Object.assign({}, other.drafts || {}, base.drafts || {});
       base.correct = Math.max(base.correct || 0, other.correct || 0);
@@ -279,6 +301,7 @@ function mergeIncoming(r) {
   if (r.uiLang) state.uiLang = r.uiLang;
   if (r.settings) state.settings = Object.assign({}, state.settings, r.settings);
   if (r.lastUnit && !state.lastUnit) state.lastUnit = r.lastUnit;
+  return JSON.stringify(state) !== before;
 }
 
 if (typeof window !== 'undefined' && window.addEventListener) {
@@ -286,11 +309,10 @@ if (typeof window !== 'undefined' && window.addEventListener) {
     if (e.key !== KEY || !e.newValue) return;
     let raw;
     try { raw = JSON.parse(e.newValue); } catch (err) { return; }
-    mergeIncoming(migrate(raw));
-    const merged = JSON.stringify(state);
-    /* write only when the merge actually added something: an unconditional
-       write would bounce between the two tabs forever */
-    if (merged !== e.newValue) { try { localStorage.setItem(KEY, merged); } catch (err) { saveFailed(err); } }
+    /* Write only when the merge actually added something. Comparing our own serialised state
+       with the incoming string was meant to do that, but the two tabs order keys differently, so
+       it never converged: two open tabs rewrote each other about 2,700 times a second. */
+    if (mergeIncoming(migrate(raw))) { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (err) { saveFailed(err); } }
     emit();
     if (onExternalChange) onExternalChange(state);
   });
@@ -300,6 +322,7 @@ if (typeof window !== 'undefined' && window.addEventListener) {
    the last answer. Flush the pending write when the page goes away. */
 function flush() {
   clearTimeout(saveTimer);
+  absorbStored();
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { saveFailed(e); }
 }
 if (typeof window !== 'undefined' && window.addEventListener) {
