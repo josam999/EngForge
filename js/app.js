@@ -424,7 +424,7 @@ async function route() {
     if (my === routeToken) tts.warm(Array.from(document.querySelectorAll('[data-speak],[data-say]')).map(b => b.dataset.speak || b.dataset.say));
   } catch (err) {
     if (my !== routeToken) return;
-    v.innerHTML = `<div class="card"><h2>${esc(isAr() ? 'حصلت مشكلة في تحميل المحتوى' : 'Could not load content')}</h2>
+    v.innerHTML = `<div class="card"><h1 style="font-size:20px">${esc(isAr() ? 'حصلت مشكلة في تحميل المحتوى' : 'Could not load content')}</h1>
       <p class="muted small">${esc(String(err && err.message || err))}</p>
       <button class="btn btn-primary" onclick="location.reload()">${esc(isAr() ? 'حاول تاني' : 'Try again')}</button></div>`;
   }
@@ -452,13 +452,13 @@ async function renderHome(my) {
   const hero = nx ? `
     <div class="hero">
       <div class="hero-top"><span class="chip accent">${esc(nx.level.code)}</span><span class="chip">${esc(t('home.continue'))}</span></div>
-      <h2>${mixHtml(L(nx.unit.title))}</h2>
+      <h1 style="font-size:22px;margin-bottom:6px">${mixHtml(L(nx.unit.title))}</h1>
       <p>${mixHtml(L(nx.unit.sub))}</p>
       <a class="btn btn-primary btn-block" href="#/unit/${esc(nx.level.id)}/${esc(nx.unit.id)}">${esc(isAr() ? 'افتح الوحدة' : 'Open unit')} ${ARROW.next()}</a>
     </div>` : `
     <div class="hero">
       <div class="hero-top"><span class="chip accent">${esc(t('home.start'))}</span></div>
-      <h2>${esc(isAr() ? 'إنجليزي من صفر لـ C2' : 'English from zero to C2')}</h2>
+      <h1 style="font-size:22px;margin-bottom:6px">${esc(isAr() ? 'إنجليزي من صفر لـ C2' : 'English from zero to C2')}</h1>
       <p>${esc(t('home.startDesc'))}</p>
       <a class="btn btn-primary btn-block" href="#/test">${esc(t('test.start'))}</a>
       <div class="btn-row"><a class="btn btn-ghost btn-block" href="#/level/starter">${esc(t('home.zero'))}</a></div>
@@ -528,7 +528,7 @@ async function renderLevel(my, levelId) {
     <div class="bar${p.pct === 100 ? ' ok' : ''}" style="margin-bottom:16px"><i style="width:${p.pct}%"></i></div>
     <a class="card" href="#/accent/${esc(lv.id)}" style="display:block;text-decoration:none;margin-bottom:16px">
       <div class="chip-row" style="margin-bottom:6px"><span class="chip accent">🎧 ${esc(isAr() ? 'اللكنات' : 'Accents')}</span><span class="chip">${esc(isAr() ? 'بريطاني × أمريكي' : 'British × American')}</span></div>
-      <h3 style="margin:0 0 4px">${esc(isAr() ? 'الفرق بين اللكنة البريطانية والأمريكية' : 'British versus American accent')}</h3>
+      <h2 style="margin:0 0 4px;font-size:17px">${esc(isAr() ? 'الفرق بين اللكنة البريطانية والأمريكية' : 'British versus American accent')}</h2>
       <p class="muted small" style="margin:0">${esc(isAr() ? 'أصوات، كلمات، إملاء، وتمارين على مستوى الوحدة دي.' : 'Sounds, words, spelling and drills at this level.')}</p>
     </a>
     <div class="unit-list">${rows}</div>`;
@@ -701,7 +701,7 @@ function renderGrammar(unit) {
   const showSecondary = secondary && secondary !== primary && secondary.length > 80;
   return `
     <div class="card">
-      <div class="gram-title"><span class="chip accent">${esc(t('step.grammar'))}</span><h3>${mixHtml(L(g.title))}</h3></div>
+      <div class="gram-title"><span class="chip accent">${esc(t('step.grammar'))}</span><h2 style="font-size:17px">${mixHtml(L(g.title))}</h2></div>
       <div class="gram-body" dir="auto">${bidiLines(primary)}</div>
       ${table}
       ${tips}
@@ -1123,7 +1123,7 @@ async function renderReview(my) {
     const when = next ? `<p class="small">${esc(t('review.dueIn'))}: <b>${esc(waitText(next - Date.now()))}</b></p>` : '';
     view().innerHTML = `
       <div class="page-head"><h1>${esc(t('review.title'))}</h1><p>${esc(countedCards(counts.total))}</p></div>
-      <div class="empty"><div class="big" style="color:var(--accent)"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></div><h3>${esc(t('review.none'))}</h3><p class="small">${esc(t('review.noneBody'))}</p>${when}
+      <div class="empty"><div class="big" style="color:var(--accent)"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></div><h2>${esc(t('review.none'))}</h2><p class="small">${esc(t('review.noneBody'))}</p>${when}
       <a class="btn btn-primary" href="#/">${esc(t('nav.home'))}</a></div>`;
     return;
   }
@@ -1209,7 +1209,7 @@ async function renderSettings(my) {
     </div>
 
     <div class="card" style="margin-top:12px">
-      <h3 style="margin-bottom:10px">${esc(t('settings.data'))}</h3>
+      <h2 style="margin-bottom:10px;font-size:17px">${esc(t('settings.data'))}</h2>
       <div class="kv"><span>XP</span><b>${s.xp || 0}</b></div>
       <div class="kv"><span>${esc(isAr() ? 'بطاقات' : 'Cards')}</span><b>${Object.keys(s.srs).length}</b></div>
       <div class="btn-row">
@@ -1221,7 +1221,7 @@ async function renderSettings(my) {
     </div>
 
     <div class="card card-flat" style="margin-top:12px">
-      <h3 style="margin-bottom:6px">${esc(t('settings.about'))}</h3>
+      <h2 style="margin-bottom:6px;font-size:17px">${esc(t('settings.about'))}</h2>
       <p class="small muted">${esc(t('settings.aboutBody'))}</p>
       <p class="tiny muted">${esc(t('settings.installed'))}</p>
       <p class="tiny muted">${esc(isAr() ? 'التسجيلات بصوت Kokoro (مفتوح المصدر)' : 'Recorded voices: Kokoro (open source)')}</p>
@@ -1358,7 +1358,7 @@ async function renderListening(my) {
     const cur = bank.find(b => b.id === listen.levelId) || bank[0];
     v.innerHTML = `
       <div class="card">
-        <h2>${esc(isAr() ? 'اختبار الاستماع' : 'Listening test')}</h2>
+        <h1>${esc(isAr() ? 'اختبار الاستماع' : 'Listening test')}</h1>
         <p class="muted small">${esc(isAr()
           ? 'بتسمع جملة أو كلمة من التسجيلات اللي في الكورس، وبعدين تختار معناها. مفيش جملة بتتكرر، والأسئلة بتزيد لوحدها لما مستويات جديدة تتسجل.'
           : 'You hear a sentence or a word from the course recordings, then choose its meaning. No recording is used twice, and new levels appear on their own once they are recorded.')}</p>
@@ -1478,7 +1478,7 @@ async function renderAccent(my, levelId) {
         <td class="ipa-txt" dir="ltr">${esc(e.am)}</td></tr>`).join('');
     const hasEx = (s.examples || []).length && String((s.examples[0] || {}).br || '').startsWith('/');
     return `<div class="card" style="margin-bottom:12px">
-      <div class="gram-title" style="margin-bottom:8px"><span class="chip accent">${i + 1}</span><h3 style="margin:0">${mixHtml(L(s.title))}</h3></div>
+      <div class="gram-title" style="margin-bottom:8px"><span class="chip accent">${i + 1}</span><h2 style="margin:0;font-size:17px">${mixHtml(L(s.title))}</h2></div>
       ${ipaBox('BrE', s.br.ipa, 'br')}${ipaBox('AmE', s.am.ipa, 'am')}
       ${hasEx ? `<table class="acc-tbl"><thead><tr><th></th><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th></tr></thead><tbody>${ex}</tbody></table>` : ''}
       <p class="small" style="margin:10px 0 0">${bidiLines(L(s.note))}</p>
@@ -1487,22 +1487,22 @@ async function renderAccent(my, levelId) {
   }).join('');
 
   const vocab = (m.vocab || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h3 style="margin:0 0 8px">${esc(isAr() ? 'كلمات مختلفة لنفس الحاجة' : 'Different words, same thing')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'كلمات مختلفة لنفس الحاجة' : 'Different words, same thing')}</h3>
       <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'بالعربي' : 'Arabic')}</th></tr></thead>
       <tbody>${(m.vocab || []).map(r => `<tr><td dir="ltr">${esc(r.br)}${accSpeakBtn(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table></div>` : '';
 
   const spelling = (m.spelling || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h3 style="margin:0 0 8px">${esc(isAr() ? 'الإملاء' : 'Spelling')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'الإملاء' : 'Spelling')}</h3>
       ${(m.spelling || []).map(r => `<div class="sp-row"><div class="sp-pair" dir="ltr"><b>${esc(r.br)}</b><span class="muted"> → </span><b>${esc(r.am)}</b></div><div class="tiny muted">${bidiLines(L(r.rule))}</div></div>`).join('')}</div>` : '';
 
   const usage = (m.usage || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h3 style="margin:0 0 8px">${esc(isAr() ? 'استخدام وذوق لغوي' : 'Usage and register')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'استخدام وذوق لغوي' : 'Usage and register')}</h3>
       <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'المعنى' : 'Meaning')}</th></tr></thead>
       <tbody>${(m.usage || []).map(r => `<tr><td dir="ltr">${esc(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table>
       ${(m.usage || []).filter(r => L(r.note)).map(r => `<p class="tiny muted" style="margin:6px 0 0">${bidiLines(L(r.note))}</p>`).join('')}</div>` : '';
 
   const listen = (m.listen || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h3 style="margin:0 0 8px">${esc(isAr() ? 'أمثلة للسمع' : 'Listening examples')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'أمثلة للسمع' : 'Listening examples')}</h3>
       ${(m.listen || []).map(r => `<div class="li-row">
         <div class="li-en" dir="ltr">${esc(r.en)} ${accSpeakBtn(r.en)}</div>
         <div class="ipa br" dir="ltr"><span class="ipa-lbl">BrE</span><span class="ipa-txt">${esc(r.brIpa)}</span></div>

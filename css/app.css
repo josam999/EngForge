@@ -511,9 +511,10 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
 }
 
 /* ---------- desktop: prose gets a readable measure ----------
-   Cards and grids stay wide; the running text inside them does not. The dialogue is
-   exempt: those rows alternate sides and need the full width to read as a dialogue. */
+   Cards and grids stay wide; the running text inside them does not. The block starts
+   on the same edge as the heading above it: centring it (margin-inline:auto) left a
+   short paragraph floating in the middle of a card whose heading hugged the edge. */
 @media (min-width:1100px){
-  .view p, .view li, .view h2, .view h3{max-width:var(--measure, 40rem);margin-inline:auto}
+  .view p, .view li, .view h2, .view h3{max-width:var(--measure, 40rem)}
   .dialogue p, .dialogue .bubble, .dialogue .line, .vocab-grid p, .vocab-grid li{max-width:none}
 }
