@@ -1487,22 +1487,22 @@ async function renderAccent(my, levelId) {
   }).join('');
 
   const vocab = (m.vocab || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'كلمات مختلفة لنفس الحاجة' : 'Different words, same thing')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'كلمات مختلفة لنفس الحاجة' : 'Different words, same thing')}</h2>
       <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'بالعربي' : 'Arabic')}</th></tr></thead>
       <tbody>${(m.vocab || []).map(r => `<tr><td dir="ltr">${esc(r.br)}${accSpeakBtn(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table></div>` : '';
 
   const spelling = (m.spelling || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'الإملاء' : 'Spelling')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'الإملاء' : 'Spelling')}</h2>
       ${(m.spelling || []).map(r => `<div class="sp-row"><div class="sp-pair" dir="ltr"><b>${esc(r.br)}</b><span class="muted"> → </span><b>${esc(r.am)}</b></div><div class="tiny muted">${bidiLines(L(r.rule))}</div></div>`).join('')}</div>` : '';
 
   const usage = (m.usage || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'استخدام وذوق لغوي' : 'Usage and register')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'استخدام وذوق لغوي' : 'Usage and register')}</h2>
       <table class="acc-tbl"><thead><tr><th>${esc(isAr() ? 'بريطاني' : 'British')}</th><th>${esc(isAr() ? 'أمريكي' : 'American')}</th><th>${esc(isAr() ? 'المعنى' : 'Meaning')}</th></tr></thead>
       <tbody>${(m.usage || []).map(r => `<tr><td dir="ltr">${esc(r.br)}</td><td dir="ltr">${esc(r.am)}</td><td dir="rtl">${esc(r.ar)}</td></tr>`).join('')}</tbody></table>
       ${(m.usage || []).filter(r => L(r.note)).map(r => `<p class="tiny muted" style="margin:6px 0 0">${bidiLines(L(r.note))}</p>`).join('')}</div>` : '';
 
   const listen = (m.listen || []).length ? `<div class="card" style="margin-bottom:12px">
-      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'أمثلة للسمع' : 'Listening examples')}</h3>
+      <h2 style="margin:0 0 8px;font-size:17px">${esc(isAr() ? 'أمثلة للسمع' : 'Listening examples')}</h2>
       ${(m.listen || []).map(r => `<div class="li-row">
         <div class="li-en" dir="ltr">${esc(r.en)} ${accSpeakBtn(r.en)}</div>
         <div class="ipa br" dir="ltr"><span class="ipa-lbl">BrE</span><span class="ipa-txt">${esc(r.brIpa)}</span></div>
