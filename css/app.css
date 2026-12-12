@@ -491,6 +491,7 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
    The view was capped at 820px, so a 1440 laptop showed a phone-width column with
    310px of empty space on each side. Width and arrangement only. */
 @media (min-width:1100px){
+  :root{--measure:40rem}
   :root{--maxw:1200px}
   .level-grid{grid-template-columns:repeat(3,1fr)}
   .tabbar{max-width:var(--maxw);margin-inline:auto}
@@ -503,4 +504,12 @@ select.sel{background:var(--surface-3);border:1px solid var(--line);border-radiu
   .hero + .card{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
   .hero + .card .kv{flex-direction:column-reverse;align-items:flex-start;justify-content:flex-end;gap:4px;border-bottom:0;padding:0}
   .hero + .card .kv b{font-size:22px;line-height:1.15}
+}
+
+/* ---------- desktop: prose gets a readable measure ----------
+   Cards and grids stay wide; the running text inside them does not. The dialogue is
+   exempt: those rows alternate sides and need the full width to read as a dialogue. */
+@media (min-width:1100px){
+  .view p, .view li, .view h2, .view h3{max-width:var(--measure, 40rem);margin-inline:auto}
+  .dialogue p, .dialogue .bubble, .dialogue .line, .vocab-grid p, .vocab-grid li{max-width:none}
 }
