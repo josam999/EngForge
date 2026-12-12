@@ -23,7 +23,7 @@ const STR = {
     'practice.mustAll': 'جاوب كل الأسئلة الأول', 'practice.restart': 'أعد الأسئلة',
     'writing.title': 'اكتب بنفسك', 'writing.hint': 'اكتب إجابتك بالإنجليزي، وبعدين شوف النموذج وقارن.',
     'writing.showSample': 'شوف النموذج', 'writing.words': 'كلمة', 'writing.done': 'كتبت، كمّل',
-    'unit.completeTitle': 'الوحدة خلصت', 'unit.completeBody': 'أخدت {xp} نقطة. كمّل للوحدة اللي بعدها.',
+    'unit.completeTitle': 'الوحدة خلصت', 'unit.completeBody': 'أخدت {xp} نقاط. كمّل للوحدة اللي بعدها.',
     'unit.nextUnit': 'الوحدة اللي بعدها', 'unit.backLevel': 'رجوع للمستوى', 'unit.close': 'تمام',
     'review.title': 'مراجعة', 'review.due': 'بطاقة مستحقة', 'review.none': 'مفيش مراجعة مستحقة دلوقتي',
     'review.noneBody': 'كل البطاقات متظبطة. ارجع بعد شوية أو كمّل وحدات جديدة عشان تزود كلمات.',
@@ -42,6 +42,8 @@ const STR = {
     'settings.noVoice': 'المتصفح ده مش بيدعم النطق', 'settings.importFail': 'الملف مش صالح',
     'settings.installed': 'ثبّت التطبيق على الشاشة الرئيسية من قائمة المتصفح.',
     'common.back': 'رجوع', 'common.of': 'من', 'common.level': 'المستوى',
+    'foot.about': 'عن EngForge · About EngForge', 'aria.play': 'اسمع',
+    'unit.completeAgain': 'خلصتها قبل كده. كمّل للوحدة اللي بعدها.',
     'toast.saved': 'اتحفظ', 'toast.xp': '+{n} نقطة', 'toast.unitDone': 'الوحدة اكتملت',
     'x': ''
   },
@@ -82,6 +84,8 @@ const STR = {
     'settings.noVoice': 'This browser has no speech support', 'settings.importFail': 'That file is not valid',
     'settings.installed': 'Add the app to your home screen from the browser menu.',
     'common.back': 'Back', 'common.of': 'of', 'common.level': 'Level',
+    'foot.about': 'About EngForge', 'aria.play': 'Play',
+    'unit.completeAgain': 'You finished this one already. On to the next unit.',
     'toast.saved': 'Saved', 'toast.xp': '+{n} XP', 'toast.unitDone': 'Unit complete',
     'x': ''
   }
@@ -299,6 +303,9 @@ function scriptRuns(text) {
   return runs;
 }
 
+/* an arrow points the way the page reads: forward is left in Arabic, right in English */
+const ARROW = { next: () => isAr() ? '←' : '→', prev: () => isAr() ? '→' : '←' };
+
 /* every English run gets its own LTR isolate, so Arabic around it can never
    reorder the English words or move a question mark to the wrong end */
 function isoHtml(text) {
@@ -436,7 +443,7 @@ async function renderHome(my) {
       <div class="hero-top"><span class="chip accent">${esc(nx.level.code)}</span><span class="chip">${esc(t('home.continue'))}</span></div>
       <h2>${mixHtml(L(nx.unit.title))}</h2>
       <p>${mixHtml(L(nx.unit.sub))}</p>
-      <a class="btn btn-primary btn-block" href="#/unit/${esc(nx.level.id)}/${esc(nx.unit.id)}">${esc(isAr() ? 'افتح الوحدة' : 'Open unit')} ←</a>
+      <a class="btn btn-primary btn-block" href="#/unit/${esc(nx.level.id)}/${esc(nx.unit.id)}">${esc(isAr() ? 'افتح الوحدة' : 'Open unit')} ${ARROW.next()}</a>
     </div>` : `
     <div class="hero">
       <div class="hero-top"><span class="chip accent">${esc(t('home.start'))}</span></div>
@@ -477,7 +484,7 @@ async function renderHome(my) {
     ${hero}
     ${statRow}
     <div class="section">
-      <div class="section-head"><h2>${esc(t('home.levels'))}</h2><span class="small muted">${levels.length}</span></div>
+      <div class="section-head" style="justify-content:flex-start;gap:8px"><h2>${esc(t('home.levels'))}</h2><span class="chip">${levels.length}</span></div>
       <div class="level-grid">${cards}</div>
     </div>
     <p class="tiny muted center" style="margin-top:22px">${esc(t('home.offline'))}</p>`;
@@ -555,8 +562,8 @@ async function renderUnit(my, levelId, unitId, step) {
     <div class="stepper">${stepper}</div>
     ${body}
     <div class="btn-row">
-      ${prev ? `<a class="btn btn-ghost" href="#/unit/${esc(lv.id)}/${esc(unit.id)}/${prev}">→ ${esc(t('step.' + prev))}</a>` : `<a class="btn btn-ghost" href="#/level/${esc(lv.id)}">${esc(t('level.back'))}</a>`}
-      ${next ? `<button class="btn btn-primary" data-next="${next}">${esc(t('step.' + next))} ←</button>`
+      ${prev ? `<a class="btn btn-ghost" href="#/unit/${esc(lv.id)}/${esc(unit.id)}/${prev}">${ARROW.prev()} ${esc(t('step.' + prev))}</a>` : `<a class="btn btn-ghost" href="#/level/${esc(lv.id)}">${esc(t('level.back'))}</a>`}
+      ${next ? `<button class="btn btn-primary" data-next="${next}">${esc(t('step.' + next))} ${ARROW.next()}</button>`
              : `<button class="btn btn-primary" data-finish="1" ${allAnswered(st) ? '' : 'disabled'}>${esc(t('unit.finish'))} ✓</button>`}
     </div>
     ${step === 'practice' && !allAnswered(st) ? `<p class="tiny muted center" id="footHint" style="margin-top:10px">${esc(t('practice.mustAll'))}</p>` : ''}
@@ -588,7 +595,7 @@ function speakBtn(text) {
     /* no recording: say so in both languages instead of playing the device voice */
     return `<span class="speak-na" dir="auto"><span class="na-ico">🔇</span><span class="na-txt">${esc(isAr() ? 'التسجيل مش متاح لسه' : 'recording not available yet')}</span></span>`;
   }
-  return `<button class="speak" data-speak="${esc(text)}" aria-label="play"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a8.5 8.5 0 0 1 0 12"/></svg></button>`;
+  return `<button class="speak" data-speak="${esc(text)}" aria-label="${esc(t('aria.play'))}"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a8.5 8.5 0 0 1 0 12"/></svg></button>`;
 }
 
 /* ---------- situation ---------- */
@@ -720,7 +727,7 @@ function renderPractice(lv, unit, st) {
   return `<div id="praczone">
     <div class="card card-flat" style="margin-bottom:12px">
       <div class="gram-title" style="margin-bottom:4px"><span class="chip accent">${esc(t('practice.title'))}</span>
-        <span class="chip ${doneCount === qs.length ? 'ok' : ''}" id="pqCount" class="chip num">${doneCount} / ${qs.length}</span></div>
+        <span class="chip num ${doneCount === qs.length ? 'ok' : ''}" id="pqCount" dir="ltr">${doneCount} / ${qs.length}</span></div>
       <p class="tiny muted" id="practiceHint" style="margin:0">${esc(t('practice.hint'))}</p>
     </div>
     <div class="qwrap">${items}</div>
@@ -792,7 +799,7 @@ function wirePractice(lv, unit, st) {
       }
       const counter = $('#pqCount');
       if (counter) {
-        counter.textContent = answeredCount + ' / ' + total;
+        counter.textContent = answeredCount + ' / ' + total;   // dir=ltr on the chip keeps 0/6 from reading 6/0
         counter.classList.toggle('ok', allDone);
       }
       const fin = $('[data-finish]');
@@ -864,9 +871,9 @@ function finishUnit(lv, unit) {
   const nextLv = nx ? null : null;
   modal(`
     <h3>${esc(t('unit.completeTitle'))} ✓</h3>
-    <p class="muted small">${esc(t('unit.completeBody', { xp: first ? 10 : 0 }))}</p>
+    <p class="muted small">${esc(first ? t('unit.completeBody', { xp: 10 }) : t('unit.completeAgain'))}</p>
     <div class="btn-row">
-      ${nx ? `<a class="btn btn-primary btn-block" href="#/unit/${esc(lv.id)}/${esc(nx.id)}">${esc(t('unit.nextUnit'))} ←</a>` : ''}
+      ${nx ? `<a class="btn btn-primary btn-block" href="#/unit/${esc(lv.id)}/${esc(nx.id)}">${esc(t('unit.nextUnit'))} ${ARROW.next()}</a>` : ''}
       <a class="btn btn-ghost btn-block" href="#/level/${esc(lv.id)}">${esc(t('unit.backLevel'))}</a>
     </div>
     <button class="btn btn-ghost btn-block" style="margin-top:8px" onclick="document.getElementById('modal').hidden=true">${esc(t('unit.close'))}</button>
@@ -1347,7 +1354,7 @@ async function renderListening(my) {
         <div class="gram-title" style="margin-bottom:6px"><span class="chip accent">${esc(isAr() ? 'النتيجة' : 'Result')}</span>
           <span class="chip ${pct >= 70 ? 'ok' : ''} num">${okN} / ${tot}</span></div>
         <h2>${esc(pct >= 70 ? (isAr() ? 'سمعك كويس' : 'Good ear') : (isAr() ? 'محتاج تسمع أكتر' : 'Keep listening'))}</h2>
-        <p class="muted small">${esc(isAr() ? ('جبت ' + pct + '٪ في مستوى ' + (bank.find(b => b.id === listen.levelId) || {}).code + '.') : (pct + '% at this level.'))}</p>
+        <p class="muted small">${esc(isAr() ? ('جبت ' + pct + '٪ في ' + L(((bank.find(b => b.id === listen.levelId) || {}).title) || { ar: 'المستوى ده', en: 'this level' }) + '.') : (pct + '% at ' + L(((bank.find(b => b.id === listen.levelId) || {}).title) || { ar: '', en: 'this level' }) + '.'))}</p>
         <button class="btn btn-primary btn-block" data-again style="margin-top:10px">${esc(isAr() ? 'جرّب تاني' : 'Try again')}</button>
         <button class="btn btn-block" data-pick style="margin-top:8px">${esc(isAr() ? 'غيّر المستوى' : 'Change level')}</button>
       </div>`;
@@ -1418,7 +1425,7 @@ function ipaBox(label, ipa, cls) {
 
 function accSpeakBtn(text) {
   if (!tts.hasRecording(text)) return '';
-  return `<button class="spk" data-say="${esc(text)}" title="${esc(isAr() ? 'اسمع التسجيل (صوت الكورس الأمريكي)' : 'Play the recording (American course voice)')}" aria-label="play">🔊</button>`;
+  return `<button class="spk" data-say="${esc(text)}" title="${esc(isAr() ? 'اسمع التسجيل (صوت الكورس الأمريكي)' : 'Play the recording (American course voice)')}" aria-label="${esc(t('aria.play'))}">🔊</button>`;
 }
 
 async function renderAccent(my, levelId) {

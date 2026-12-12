@@ -634,7 +634,7 @@
 ],
 "a": 1,
 "exp": {
-"ar": "good at + ing.",
+"ar": "بعد good at الفعل بييجي + ing: good at swimming.",
 "en": "good at + -ing."
 }
 },
@@ -844,7 +844,7 @@
 "a": 0,
 "exp": {
 "ar": "اللي سمعته: البحث عن الشقة كان إيه الشهر اللي فات؟",
-"en": "You heard: البحث عن الشقة كان إيه الشهر اللي فات؟"
+"en": "You heard: \"How was the flat search last month?\""
 }
 },
 {
@@ -861,7 +861,7 @@
 "a": 0,
 "exp": {
 "ar": "اللي سمعته: مساء الخير. عندي مشكلة في أوضتي.",
-"en": "You heard: مساء الخير. عندي مشكلة في أوضتي."
+"en": "You heard: \"Good evening. I have a problem with my room.\""
 }
 },
 {
@@ -878,7 +878,7 @@
 "a": 0,
 "exp": {
 "ar": "اللي سمعته: سعرنا 40 ألف جنيه في السنة.",
-"en": "You heard: سعرنا 40 ألف جنيه في السنة."
+"en": "You heard: \"Our price is 40 thousand pounds a year.\""
 }
 }
 ]
