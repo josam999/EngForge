@@ -111,6 +111,18 @@ const view = () => document.getElementById('view');
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let toastTimer;
+/* A save failure and the confirmation for the action that caused it can land in the same
+   second, and the toast holds one message. The warning gets its own line that stays until
+   the page is reloaded, so a tick can never wipe it. */
+function saveBar(msg) {
+  let n = document.getElementById('saveWarn');
+  if (!n) {
+    n = document.createElement('div'); n.id = 'saveWarn';
+    n.style.cssText = 'position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:99;background:#7f1d1d;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)';
+    document.body.appendChild(n);
+  }
+  n.textContent = msg;
+}
 function toast(msg) {
   const el = document.getElementById('toast');
   el.textContent = msg;
@@ -1548,7 +1560,7 @@ async function renderAccent(my, levelId) {
 window.addEventListener('hashchange', route);
 
 store.subscribe(updateChips);
-store.setSaveErrorHandler(() => toast(isAr()
+store.setSaveErrorHandler(() => saveBar(isAr()
   ? 'مش قادر أحفظ تقدمك على الجهاز ده: المساحة مليانة أو التخزين مقفول.'
   : 'Could not save your progress on this device: storage is full or blocked.'));
 store.setExternalChangeHandler(() => updateChips());
