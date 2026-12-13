@@ -118,7 +118,7 @@ function saveBar(msg) {
   let n = document.getElementById('saveWarn');
   if (!n) {
     n = document.createElement('div'); n.id = 'saveWarn';
-    n.style.cssText = 'position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:99;background:#7f1d1d;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)';
+    n.style.cssText = 'position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:99;background:#b42318;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)';
     document.body.appendChild(n);
   }
   n.textContent = msg;
